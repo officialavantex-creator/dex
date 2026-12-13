@@ -316,7 +316,7 @@ describe('configuration: .env.example', () => {
     for (const k of ['SUPABASE_URL', 'SUPABASE_KEY', 'DB_APP_SECRET', 'MASTER_KEY', 'KEY_PEPPER', 'SESSION_SECRET', 'CRON_SECRET']) read.add(k);
     const example = fs.readFileSync(new URL('.env.example', root), 'utf8');
     const listed = new Set([...example.matchAll(/^([A-Z][A-Z0-9_]+)=/gm)].map((m) => m[1]));
-    const platform = ['VERCEL', 'NODE_ENV']; // set by the host, named in a comment only
+    const platform = ['VERCEL', 'NODE_ENV', 'VERCEL_URL', 'VERCEL_PROJECT_PRODUCTION_URL', 'DEX_LICENSE_REQUIRED', 'NODE_TEST_CONTEXT']; // set by the host, named in a comment only
     for (const k of platform) {
       assert.ok(read.has(k) && !listed.has(k), `${k}: set by the platform, not a line to fill in`);
       assert.ok(example.split(/\r?\n/).some((line) => line.startsWith('#') && line.includes(k)), `${k} is not mentioned in .env.example`);

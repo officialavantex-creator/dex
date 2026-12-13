@@ -375,6 +375,25 @@
     }));
   };
 
+  /** 402 license_required from any call (api.js): one full-page notice with the key page link. */
+  CV.licenseBlocked = function (data) {
+    if (view === 'license') return;
+    stopIdle();
+    const el = clearApp();
+    view = 'license';
+    document.title = 'License key needed · ' + BRAND.name;
+    const page = /^https:\/\/[\w.-]+$/.test(String(data && data.keyPage || '')) ? data.keyPage : '';
+    el.appendChild(ui.authCard({
+      wide: true,
+      body: [
+        h('h2', { class: 'cv-lg-title', text: 'License key needed' }),
+        h('p', { class: 'cv-lg-note', text: String(data && data.message || 'This Dex needs a license key.') }),
+        page ? h('p', { class: 'cv-lg-note' }, 'Get your key at ', h('a', { href: page, target: '_blank', rel: 'noopener', text: page.replace(/^https:\/\//, '') }),
+          ' with your course Gmail. Then give it to Claude: it goes into DEX_LICENSE_KEY (in .env and on Vercel), and the site is deployed again.') : null,
+      ],
+    }));
+  };
+
   let locking = false;
   CV.lock = async function (reason) {
     if (locking) return; locking = true;
@@ -469,7 +488,7 @@
   /** Decide what the current hash shows. */
   function route() {
     takeLinkToken();
-    if (view === 'blocked' || view === 'boot') return;
+    if (view === 'blocked' || view === 'license' || view === 'boot') return;
     const pub = publicKey();
     if (pub && (linkTokens[pub] || !authed())) return showPublic(pub);
     if (authed()) return render();
@@ -483,7 +502,7 @@
     let s;
     try { s = await api.get('/api/session', null, { noAuthRedirect: true }); }
     catch (e) {
-      if (e.code === 'workspace_suspended' || e.code === 'workspace_deleted') return;   // the notice is on screen (CV.workspaceBlocked)
+      if (e.code === 'workspace_suspended' || e.code === 'workspace_deleted' || e.status === 402) return;   // the notice is on screen (CV.workspaceBlocked / CV.licenseBlocked)
       if (e.status === 401) s = { authed: false };
       else {
         const root = document.getElementById('app');

@@ -42,6 +42,7 @@ const BLANKS = {
   SUPABASE_URL: '# Your Supabase project URL: Dashboard > Project Settings > API (https://<project-ref>.supabase.co)',
   SUPABASE_KEY: '# The publishable (anon) key of that project. NEVER the service_role / secret key.',
   APP_ORIGIN: '# The public https address of your deployment, no trailing slash. Set it after the first deploy.',
+  DEX_LICENSE_KEY: '# Your license key (DEX-XXXX-XXXX-XXXX) from https://dex-keys.vercel.app, with your course Gmail.',
 };
 
 let text = '';

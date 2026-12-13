@@ -116,3 +116,9 @@ package, and fix or mitigate it in your own install first: you run it, you hold 
 | `CRON_SECRET` | who may start the scheduled jobs | somebody can start them | set a new one |
 | `SETUP_TOKEN` | the first-run setup | nothing, once a workspace exists | not needed after the setup |
 | `SUPABASE_KEY` (publishable) | nothing by itself | nothing by itself | the app cannot reach the database |
+
+## License key check
+
+Dex checks its license key (`DEX_LICENSE_KEY`) with https://dex-keys.vercel.app at most every few hours. It sends
+only the key, a one-way hash of the Supabase project address and the site's host name. No accounts, channels,
+logins or other data ever leave your install. If the key server is down, Dex keeps working.

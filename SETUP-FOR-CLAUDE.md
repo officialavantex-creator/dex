@@ -16,6 +16,8 @@ command from the package folder (the one that holds `package.json` and `schema.s
 - Approve any OAuth or permission screen (Vercel CLI, NexLev connection, a Git provider).
 - Choose and type the password of the first account, and store the recovery code the app shows once.
 - Paste the Supabase publishable key into `.env` (or confirm it before you write it).
+- Get their **license key** at https://dex-keys.vercel.app (they type their course Gmail) and paste it into `.env`.
+  One key works for one Dex. Without it the site only shows "License key needed".
 - Store a copy of `MASTER_KEY` offline (password manager or paper). You only remind them; you never see it.
 - Add their AI keys (Gemini, Claude) and connect NexLev in the app's Settings. Never ask them to paste a key to you.
 - Decide what the legal pages say (they are templates).
@@ -105,7 +107,7 @@ insert into cv_private.app_secret (id, sha256_hex) values (1, '<hash>') on confl
 **HUMAN** pastes it into the SQL Editor and runs it. It holds the sha256 of `DB_APP_SECRET`, not the secret, so
 it is safe to show and to copy. Until this row exists the database answers nothing at all.
 
-## 5. Put the project URL and the publishable key into `.env`
+## 5. Put the project URL, the publishable key and the license key into `.env`
 
 1. Dashboard > **Project Settings** > **API Keys** (or the **Connect** button at the top).
 2. Copy the **Project URL** (`https://<project-ref>.supabase.co`) and the **publishable** key
@@ -115,7 +117,11 @@ it is safe to show and to copy. Until this row exists the database answers nothi
    ```
    SUPABASE_URL=https://<project-ref>.supabase.co
    SUPABASE_KEY=<the publishable / anon key>
+   DEX_LICENSE_KEY=DEX-XXXX-XXXX-XXXX
    ```
+
+   The license key: **HUMAN** opens https://dex-keys.vercel.app, types the Gmail they joined the course with and
+   copies the key it shows. It is not a password, but it should stay private: the first Dex that uses a key owns it.
 
    PowerShell: `notepad .env` · macOS: `open -e .env` · Linux: `nano .env`
 
@@ -150,7 +156,8 @@ or `.env`. The scripts refuse to run with one.
    ```
 
    The first line only lists the names. Expect at least: `SUPABASE_URL`, `SUPABASE_KEY`, `DB_APP_SECRET`,
-   `MASTER_KEY`, `KEY_PEPPER`, `SESSION_SECRET`, `CRON_SECRET`, `SETUP_TOKEN` (`APP_ORIGIN` comes in step 9).
+   `MASTER_KEY`, `KEY_PEPPER`, `SESSION_SECRET`, `CRON_SECRET`, `SETUP_TOKEN`, `DEX_LICENSE_KEY` (`APP_ORIGIN` comes in
+   step 9).
 
    By hand instead, one variable at a time (the CLI asks for the value; nothing is echoed):
    `npx vercel env add MASTER_KEY production`. Or in the dashboard: Project > **Settings** > **Environment
@@ -279,6 +286,21 @@ Run it again after every update of `schema.sql`.
 - [ ] `https://<the address>/privacy.html` shows the template with the company name from `public/brand.js`.
 - [ ] Next morning: Vercel > Project > **Cron Jobs** (or Logs) shows that `/api/cron/housekeeping` ran with
       status 200.
+
+## If the site says "License key needed"
+
+The app checks `DEX_LICENSE_KEY` with the key server (at most every few hours). The page says why:
+
+- **no license key yet / looks wrong**: put the key from https://dex-keys.vercel.app into `.env` and into Vercel
+  (`npx vercel env add DEX_LICENSE_KEY production`, or rerun `node scripts/vercel-env.mjs --env .env`), then
+  deploy again (`npx vercel deploy --prod`).
+- **already used by another Dex**: one key works for one install (one Supabase project). Moving to a new project?
+  The human asks their teacher to reset the key.
+- **switched off**: the human asks their teacher.
+
+What the check sends: the key, a one-way hash of the Supabase address (so the address itself is never sent) and the
+site's host name. No accounts, channels, logins or other data. If the key server cannot be reached, Dex keeps
+working.
 
 ## Scheduled jobs (crons)
 

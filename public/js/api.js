@@ -176,6 +176,10 @@
     if (status === 403 && (err.code === 'workspace_suspended' || err.code === 'workspace_deleted') && !opts.noBlockNotice && !/^\/api\/auth\//.test(path)) {
       if (typeof CV.workspaceBlocked === 'function') CV.workspaceBlocked(err.code);
     }
+    // No valid license key (lib/license.js): every API call answers 402. One full-page notice (app.js).
+    if (status === 402 && data && data.error === 'license_required') {
+      if (typeof CV.licenseBlocked === 'function') CV.licenseBlocked(data);
+    }
     throw err;
   }
   function withQuery(path, query) {

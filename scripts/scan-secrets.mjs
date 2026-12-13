@@ -28,7 +28,8 @@ const RULES = [
   ['jwt', /eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]*/g, fixture],
   ['supabase-key', /sb_(secret|publishable)_[A-Za-z0-9_-]{8,}/g],
   ['supabase-project-host', /(?<![a-z0-9-])[a-z0-9]{20}\.supabase\.(co|in|com)\b/gi],
-  ['vercel-host', /(?<![a-z0-9.-])[a-z0-9<*][a-z0-9-]*>?\.vercel\.app\b/gi, (m) => PLACEHOLDER_HOST.test(m)],
+  // dex-keys.vercel.app is the public license key server (lib/license.js), named on purpose.
+  ['vercel-host', /(?<![a-z0-9.-])[a-z0-9<*][a-z0-9-]*>?\.vercel\.app\b/gi, (m) => PLACEHOLDER_HOST.test(m) || /^dex-keys\.vercel\.app$/i.test(m)],
   ['private-key-block', /-----BEGIN [A-Z ]*PRIVATE KEY-----/g],
   ['vercel-token-or-id', /\b(prj|team|dpl)_[A-Za-z0-9]{20,}\b/g],
 ];

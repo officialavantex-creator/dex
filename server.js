@@ -5,6 +5,7 @@ import path from 'node:path';
 import { loadEnv, ROOT } from './lib/env.js';
 
 loadEnv();
+process.env.DEX_LICENSE_REQUIRED ||= '1'; // npm start checks the license key too (lib/license.js)
 const { handleRequest, json } = await import('./lib/handler.js');
 const { SECURITY_HEADERS } = await import('./lib/headers.js');
 
