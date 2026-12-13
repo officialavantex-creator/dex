@@ -1,0 +1,22 @@
+.vercel
+.env*
+
+# Local-only files: never upload to Vercel
+server.js
+scripts/
+test/
+schema.sql
+README.md
+SETUP-FOR-CLAUDE.md
+SECURITY.md
+LICENSE
+data/
+.env
+.env.*
+*.log
+node_modules/
+# data/ above = local run data, in any folder. public/mock-data/ (the sample files of the local mock preview,
+# ?mock) is NOT one of them and must be deployed: keep these two lines last, and never list a sample file
+# by its bare name (a name without a path matches in every folder).
+!public/mock-data/
+!public/mock-data/**

@@ -1,0 +1,68 @@
+/* Alerts — sleek pass: one lead line, a centred column of one-line rows, action on hover. Prefix cv-al-. */
+.cv-page-inner[data-page="alerts"] { font-size: 13px; }
+/* the banner spans the page like on Channels / Gmails / Review; everything under it keeps the narrow column */
+.cv-page-inner[data-page="alerts"] > :not(.cv-banner) { max-width: 640px; margin-left: auto; margin-right: auto; }
+
+.cv-al-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin: 0 0 22px; }
+.cv-al-lead { margin: 0; font-size: 14px; color: var(--cv-muted); }
+.cv-al-seg button { height: 26px; padding: 0 10px; font-size: 12px; font-weight: 600; }
+.cv-al-segn { color: var(--cv-dim); margin-left: 2px; font-weight: 500; }
+
+/* list: flat card, 40 px one-line rows, inset hairlines */
+.cv-al-list { padding: 4px 0; box-shadow: none; }
+.cv-al-row {
+  position: relative; display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 16px; cursor: default; outline: none; overflow: hidden;
+  transition: background .12s ease, opacity .25s ease, max-height .3s ease;
+}
+.cv-al-row + .cv-al-row::before { content: ''; position: absolute; left: 16px; right: 16px; top: 0; border-top: 1px solid var(--cv-border); }
+.cv-al-row:hover, .cv-al-row:focus-visible { background: var(--cv-card-hover); }
+.cv-al-row:focus-visible { box-shadow: 0 0 0 2px rgba(128, 128, 128, .45) inset; }
+.cv-al-row.is-leaving { opacity: 0; max-height: 0 !important; }
+
+.cv-al-dot { flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--cv-info); }
+.cv-al-row.is-danger .cv-al-dot { background: var(--cv-danger); }
+.cv-al-row.is-warn .cv-al-dot { background: var(--cv-warn); }
+.cv-al-row .cv-avatar { flex: none; }
+.cv-al-name { flex: 0 0 34%; min-width: 0; font-weight: 500; color: var(--cv-text); }
+.cv-al-msg { flex: 1; min-width: 0; color: var(--cv-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* trailing fact (time) is replaced by "Handled" on hover */
+.cv-al-end { flex: none; display: flex; align-items: center; justify-content: flex-end; min-width: 76px; }
+.cv-al-time { font-size: 11.5px; color: var(--cv-dim); white-space: nowrap; }
+.cv-al-done {
+  display: none; align-items: center; gap: 5px; height: 26px; padding: 0 10px; border-radius: 13px; border: 1px solid var(--cv-border-strong);
+  background: transparent; color: var(--cv-text); font-size: 12px; font-weight: 600; cursor: pointer;
+}
+.cv-al-done:hover { background: var(--cv-card-hover); }
+.cv-al-row:hover .cv-al-done, .cv-al-row:focus-within .cv-al-done { display: inline-flex; }
+.cv-al-row:hover .cv-al-done ~ *, .cv-al-row:hover .cv-al-time, .cv-al-row:focus-within .cv-al-time { display: none; }
+.cv-al-row:not(:has(.cv-al-done)):hover .cv-al-time { display: inline; }
+@media (hover: none) { .cv-al-done { display: inline-flex; } .cv-al-time { display: none; } }
+/* 2026-12-10: a row with two actions ("Run review" + "Handled" on a demonetized alert) shows both */
+.cv-al-row:hover .cv-al-done ~ .cv-al-done, .cv-al-row:focus-within .cv-al-done ~ .cv-al-done { display: inline-flex; }
+.cv-al-act { text-decoration: none !important; margin-right: 6px; }
+.cv-al-chip { flex: none; }
+
+/* all clear */
+.cv-al-clear { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 40px 24px; box-shadow: none; }
+.cv-al-clear-badge { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: var(--cv-success); background: var(--cv-success-bg); }
+.cv-al-clear-title { margin: 12px 0 2px; font-size: 15px; font-weight: 600; font-family: var(--cv-font-sans); }
+.cv-al-clear-text { margin: 0; color: var(--cv-muted); font-size: 13px; }
+
+.cv-al-foot { display: flex; align-items: center; gap: 8px; margin: 16px 4px 0; color: var(--cv-dim); font-size: 12px; }
+.cv-al-foot .cv-ico { flex: none; width: 13px; height: 13px; }
+
+@media (max-width: 760px) {
+  .cv-al-name { flex-basis: 40%; }
+  .cv-al-msg { display: none; }
+}
+
+/* folded info alerts (v1.3 calm-up): one line per kind, expands in place */
+.cv-al-fold + .cv-al-row::before, .cv-al-row + .cv-al-fold > .cv-al-row::before, .cv-al-fold + .cv-al-fold > .cv-al-row::before { content: ''; position: absolute; left: 16px; right: 16px; top: 0; border-top: 1px solid var(--cv-border); }
+.cv-al-group { cursor: pointer; }
+.cv-al-gline { color: var(--cv-text); }
+.cv-al-chev { flex: none; display: inline-flex; color: var(--cv-dim); transition: transform .15s ease; }
+.cv-al-group.is-open .cv-al-chev { transform: rotate(90deg); }
+.cv-al-kids { padding-left: 14px; }
+.cv-al-kids[hidden] { display: none; }
+.cv-al-group .cv-al-gline { display: block; flex: 1; }

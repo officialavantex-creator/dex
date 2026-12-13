@@ -1,0 +1,1264 @@
+{
+ "input": {
+  "cid": "UCDEMOclean_channel_abcd",
+  "channelTitle": "Clean Works",
+  "about": null,
+  "channelJson": {
+   "handle": "@cleanworks",
+   "subscribers": 120000,
+   "videoCount": 80,
+   "description": "We test every claim on location and show the receipts."
+  },
+  "recent": [
+   {
+    "id": "cl00",
+    "title": "Why the Bridge in town 0 cost 0 million",
+    "publishedAt": "2026-10-01",
+    "publishedFull": "2026-10-01T00:00:00+00:00",
+    "description": "",
+    "views": 1000
+   },
+   {
+    "id": "cl01",
+    "title": "Why the Canal in town 1 cost 3 million",
+    "publishedAt": "2026-10-06",
+    "publishedFull": "2026-10-06T05:17:00+00:00",
+    "description": "",
+    "views": 2000
+   },
+   {
+    "id": "cl02",
+    "title": "Why the Tunnel in town 2 cost 6 million",
+    "publishedAt": "2026-10-11",
+    "publishedFull": "2026-10-11T10:34:00+00:00",
+    "description": "",
+    "views": 3000
+   },
+   {
+    "id": "cl03",
+    "title": "Why the Railway in town 3 cost 9 million",
+    "publishedAt": "2026-10-16",
+    "publishedFull": "2026-10-16T15:51:00+00:00",
+    "description": "",
+    "views": 4000
+   },
+   {
+    "id": "cl04",
+    "title": "Why the Harbour in town 4 cost 12 million",
+    "publishedAt": "2026-10-21",
+    "publishedFull": "2026-10-21T20:08:00+00:00",
+    "description": "",
+    "views": 5000
+   },
+   {
+    "id": "cl05",
+    "title": "Why the Airport in town 5 cost 15 million",
+    "publishedAt": "2026-10-26",
+    "publishedFull": "2026-10-26T01:25:00+00:00",
+    "description": "",
+    "views": 6000
+   },
+   {
+    "id": "cl06",
+    "title": "Why the Dam in town 6 cost 18 million",
+    "publishedAt": "2026-11-01",
+    "publishedFull": "2026-11-01T06:42:00+00:00",
+    "description": "",
+    "views": 7000
+   },
+   {
+    "id": "cl07",
+    "title": "Why the Tower in town 7 cost 21 million",
+    "publishedAt": "2026-11-06",
+    "publishedFull": "2026-11-06T11:59:00+00:00",
+    "description": "",
+    "views": 8000
+   },
+   {
+    "id": "cl08",
+    "title": "Why the Stadium in town 8 cost 24 million",
+    "publishedAt": "2026-11-11",
+    "publishedFull": "2026-11-11T16:16:00+00:00",
+    "description": "",
+    "views": 9000
+   },
+   {
+    "id": "cl09",
+    "title": "Why the Library in town 9 cost 27 million",
+    "publishedAt": "2026-11-16",
+    "publishedFull": "2026-11-16T21:33:00+00:00",
+    "description": "",
+    "views": 10000
+   },
+   {
+    "id": "cl10",
+    "title": "Why the Museum in town 10 cost 30 million",
+    "publishedAt": "2026-11-21",
+    "publishedFull": "2026-11-21T02:50:00+00:00",
+    "description": "",
+    "views": 11000
+   },
+   {
+    "id": "cl11",
+    "title": "Why the Market in town 11 cost 33 million",
+    "publishedAt": "2026-11-26",
+    "publishedFull": "2026-11-26T07:07:00+00:00",
+    "description": "",
+    "views": 12000
+   }
+  ],
+  "popular": [
+   {
+    "id": "cl03",
+    "title": "Why the Railway in town 3 cost 9 million",
+    "publishedAt": "2026-10-16",
+    "publishedFull": "2026-10-16T15:51:00+00:00",
+    "description": "",
+    "views": 4000
+   },
+   {
+    "id": "cl07",
+    "title": "Why the Tower in town 7 cost 21 million",
+    "publishedAt": "2026-11-06",
+    "publishedFull": "2026-11-06T11:59:00+00:00",
+    "description": "",
+    "views": 8000
+   },
+   {
+    "id": "cl11",
+    "title": "Why the Market in town 11 cost 33 million",
+    "publishedAt": "2026-11-26",
+    "publishedFull": "2026-11-26T07:07:00+00:00",
+    "description": "",
+    "views": 12000
+   },
+   {
+    "id": "clold1",
+    "title": "The forgotten ferry nobody rides",
+    "publishedAt": "2025-03-02",
+    "publishedFull": "2025-03-02T10:00:00+00:00",
+    "description": "",
+    "views": 90000
+   },
+   {
+    "id": "clold2",
+    "title": "How a quarry became a lake",
+    "publishedAt": "2025-05-09",
+    "publishedFull": "2025-05-09T12:30:00+00:00",
+    "description": "",
+    "views": 70000
+   },
+   {
+    "id": "clold3",
+    "title": "Seven decades of a single lighthouse",
+    "publishedAt": "2025-01-20",
+    "publishedFull": "2025-01-20T08:15:00+00:00",
+    "description": "",
+    "views": 50000
+   }
+  ],
+  "chan": {
+   "overlaps": [
+    {
+     "ids": [
+      "cl03",
+      "cl07"
+     ],
+     "shared": "both mention budgets",
+     "share_percent": 20
+    }
+   ],
+   "template": {
+    "same_structure": false,
+    "same_graphics": true,
+    "same_voice": true,
+    "notes": "Same host and cards."
+   },
+   "transplantable": [],
+   "about_kind": "thesis",
+   "about_reason": "States a method: on-location tests.",
+   "summary": "An infrastructure channel with a host on camera.",
+   "qa": [
+    {
+     "q": "x",
+     "a": "Answer 0"
+    },
+    {
+     "q": "x",
+     "a": "Answer 1"
+    },
+    {
+     "q": "x",
+     "a": "Answer 2"
+    },
+    {
+     "q": "x",
+     "a": "Answer 3"
+    },
+    {
+     "q": "x",
+     "a": "Answer 4"
+    },
+    {
+     "q": "x",
+     "a": "Answer 5"
+    },
+    {
+     "q": "x",
+     "a": "Answer 6"
+    },
+    {
+     "q": "x",
+     "a": "eighth"
+    }
+   ]
+  },
+  "thumbs": {
+   "thumbs": [
+    {
+     "id": "cl03",
+     "type": "face"
+    },
+    {
+     "id": "cl07",
+     "type": "chart"
+    },
+    {
+     "id": "cl11",
+     "type": "action"
+    },
+    {
+     "id": "clold1",
+     "type": "text"
+    },
+    {
+     "id": "clold2",
+     "type": "face"
+    },
+    {
+     "id": "clold3",
+     "type": "collage"
+    }
+   ],
+   "distinct_types": 5,
+   "same_layout": false,
+   "notes": "Mixed thumbnail types."
+  },
+  "model": "gemini-3.8-flash"
+ },
+ "python": {
+  "facts": [
+   {
+    "access": "frames+audio",
+    "duration_seconds": 620,
+    "subject": "s clold1",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "human",
+    "voice_evidence": "breaths and stumbles",
+    "on_camera": true,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 25,
+     "ai_generated": 0,
+     "original": 60
+    },
+    "third_party_sources": [
+     "BBC",
+     "Reuters"
+    ],
+    "commentary": "substantial",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 12,
+    "section_count": 9,
+    "sources_cited": 14,
+    "thesis": "Claim about clold1",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "yes",
+    "title_evidence": "delivers clold1",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "clold1",
+    "title": "The forgotten ferry nobody rides"
+   },
+   {
+    "_error": "HTTP 500: backend error",
+    "id": "clold2",
+    "title": "How a quarry became a lake"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 480,
+    "subject": "s clold3",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "human",
+    "voice_evidence": "breaths and stumbles",
+    "on_camera": true,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 15,
+     "ai_generated": 0,
+     "original": 60
+    },
+    "third_party_sources": [
+     "BBC",
+     "Reuters"
+    ],
+    "commentary": "substantial",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 8,
+    "section_count": 11,
+    "sources_cited": 2,
+    "thesis": "Claim about clold3",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "yes",
+    "title_evidence": "delivers clold3",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "clold3",
+    "title": "Seven decades of a single lighthouse"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 1500,
+    "subject": "s cl11",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "human",
+    "voice_evidence": "breaths and stumbles",
+    "on_camera": true,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 20,
+     "ai_generated": 0,
+     "original": 60
+    },
+    "third_party_sources": [
+     "AP"
+    ],
+    "commentary": "substantial",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 45,
+    "section_count": 4,
+    "sources_cited": 3,
+    "thesis": "Claim about cl11",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "yes",
+    "title_evidence": "delivers cl11",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "cl11",
+    "title": "Why the Market in town 11 cost 33 million"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 1100,
+    "subject": "s cl10",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "human",
+    "voice_evidence": "breaths and stumbles",
+    "on_camera": true,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 20,
+     "ai_generated": 0,
+     "original": 60
+    },
+    "third_party_sources": [
+     "AP"
+    ],
+    "commentary": "substantial",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 30,
+    "section_count": 6,
+    "sources_cited": 20,
+    "thesis": "Claim about cl10",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "yes",
+    "title_evidence": "delivers cl10",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "cl10",
+    "title": "Why the Museum in town 10 cost 30 million"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 480,
+    "subject": "s cl09",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "human",
+    "voice_evidence": "breaths and stumbles",
+    "on_camera": true,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 15,
+     "ai_generated": 0,
+     "original": 60
+    },
+    "third_party_sources": [
+     "BBC",
+     "Reuters"
+    ],
+    "commentary": "substantial",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 8,
+    "section_count": 11,
+    "sources_cited": 2,
+    "thesis": "Claim about cl09",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "yes",
+    "title_evidence": "delivers cl09",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "cl09",
+    "title": "Why the Library in town 9 cost 27 million"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 2400,
+    "subject": "s cl08",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "human",
+    "voice_evidence": "breaths and stumbles",
+    "on_camera": true,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 10,
+     "ai_generated": 0,
+     "original": 60
+    },
+    "third_party_sources": [
+     "AP"
+    ],
+    "commentary": "substantial",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 60,
+    "section_count": 5,
+    "sources_cited": 6,
+    "thesis": "Claim about cl08",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "yes",
+    "title_evidence": "delivers cl08",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "cl08",
+    "title": "Why the Stadium in town 8 cost 24 million"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 900,
+    "subject": "s cl07",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "human",
+    "voice_evidence": "breaths and stumbles",
+    "on_camera": true,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 15,
+     "ai_generated": 0,
+     "original": 60
+    },
+    "third_party_sources": [
+     "BBC",
+     "Reuters"
+    ],
+    "commentary": "substantial",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 20,
+    "section_count": 7,
+    "sources_cited": 9,
+    "thesis": "Claim about cl07",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "yes",
+    "title_evidence": "delivers cl07",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "cl07",
+    "title": "Why the Tower in town 7 cost 21 million"
+   }
+  ],
+  "evidence": {
+   "mode": "link",
+   "channel": {
+    "title": "Clean Works",
+    "id": "UCDEMOclean_channel_abcd",
+    "visibility": "Public",
+    "handle": "@cleanworks",
+    "subscribers": 120000,
+    "videoCount": 80,
+    "description": "We test every claim on location and show the receipts."
+   },
+   "reviewMode": {
+    "depth": "watched",
+    "reader": "gemini-3.8-flash",
+    "unchecked": []
+   },
+   "videos": [
+    {
+     "id": "cl03",
+     "title": "Why the Railway in town 3 cost 9 million",
+     "url": "https://www.youtube.com/watch?v=cl03",
+     "publishedAt": "2026-10-16",
+     "views": 4000,
+     "thumbnail": "https://i.ytimg.com/vi/cl03/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "cl07",
+     "title": "Why the Tower in town 7 cost 21 million",
+     "url": "https://www.youtube.com/watch?v=cl07",
+     "publishedAt": "2026-11-06",
+     "views": 8000,
+     "thumbnail": "https://i.ytimg.com/vi/cl07/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "cl11",
+     "title": "Why the Market in town 11 cost 33 million",
+     "url": "https://www.youtube.com/watch?v=cl11",
+     "publishedAt": "2026-11-26",
+     "views": 12000,
+     "thumbnail": "https://i.ytimg.com/vi/cl11/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "clold1",
+     "title": "The forgotten ferry nobody rides",
+     "url": "https://www.youtube.com/watch?v=clold1",
+     "publishedAt": "2025-03-02",
+     "views": 90000,
+     "thumbnail": "https://i.ytimg.com/vi/clold1/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "clold2",
+     "title": "How a quarry became a lake",
+     "url": "https://www.youtube.com/watch?v=clold2",
+     "publishedAt": "2025-05-09",
+     "views": 70000,
+     "thumbnail": "https://i.ytimg.com/vi/clold2/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "clold3",
+     "title": "Seven decades of a single lighthouse",
+     "url": "https://www.youtube.com/watch?v=clold3",
+     "publishedAt": "2025-01-20",
+     "views": 50000,
+     "thumbnail": "https://i.ytimg.com/vi/clold3/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "cl00",
+     "title": "Why the Bridge in town 0 cost 0 million",
+     "url": "https://www.youtube.com/watch?v=cl00",
+     "publishedAt": "2026-10-01",
+     "views": 1000,
+     "thumbnail": "https://i.ytimg.com/vi/cl00/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "cl01",
+     "title": "Why the Canal in town 1 cost 3 million",
+     "url": "https://www.youtube.com/watch?v=cl01",
+     "publishedAt": "2026-10-06",
+     "views": 2000,
+     "thumbnail": "https://i.ytimg.com/vi/cl01/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "cl02",
+     "title": "Why the Tunnel in town 2 cost 6 million",
+     "url": "https://www.youtube.com/watch?v=cl02",
+     "publishedAt": "2026-10-11",
+     "views": 3000,
+     "thumbnail": "https://i.ytimg.com/vi/cl02/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "cl04",
+     "title": "Why the Harbour in town 4 cost 12 million",
+     "url": "https://www.youtube.com/watch?v=cl04",
+     "publishedAt": "2026-10-21",
+     "views": 5000,
+     "thumbnail": "https://i.ytimg.com/vi/cl04/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "cl05",
+     "title": "Why the Airport in town 5 cost 15 million",
+     "url": "https://www.youtube.com/watch?v=cl05",
+     "publishedAt": "2026-10-26",
+     "views": 6000,
+     "thumbnail": "https://i.ytimg.com/vi/cl05/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "cl06",
+     "title": "Why the Dam in town 6 cost 18 million",
+     "url": "https://www.youtube.com/watch?v=cl06",
+     "publishedAt": "2026-11-01",
+     "views": 7000,
+     "thumbnail": "https://i.ytimg.com/vi/cl06/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "cl08",
+     "title": "Why the Stadium in town 8 cost 24 million",
+     "url": "https://www.youtube.com/watch?v=cl08",
+     "publishedAt": "2026-11-11",
+     "views": 9000,
+     "thumbnail": "https://i.ytimg.com/vi/cl08/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "cl09",
+     "title": "Why the Library in town 9 cost 27 million",
+     "url": "https://www.youtube.com/watch?v=cl09",
+     "publishedAt": "2026-11-16",
+     "views": 10000,
+     "thumbnail": "https://i.ytimg.com/vi/cl09/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "cl10",
+     "title": "Why the Museum in town 10 cost 30 million",
+     "url": "https://www.youtube.com/watch?v=cl10",
+     "publishedAt": "2026-11-21",
+     "views": 11000,
+     "thumbnail": "https://i.ytimg.com/vi/cl10/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    }
+   ],
+   "playlists": [
+    {
+     "title": "Uploads",
+     "url": "https://www.youtube.com/playlist?list=UUDEMOclean_channel_abcd",
+     "note": "system playlist"
+    },
+    {
+     "title": "Popular videos",
+     "url": "https://www.youtube.com/playlist?list=UULPDEMOclean_channel_abcd",
+     "note": "system playlist, all-time most viewed",
+     "videoCount": 6
+    }
+   ],
+   "linkReview": {
+    "channelUrl": "https://www.youtube.com/channel/UCDEMOclean_channel_abcd",
+    "reviewedOn": "2026-12-04",
+    "coverage": "15 videos listed from the channel's recent and most-viewed feeds. 7 watched in full by gemini-3.8-flash (frames and audio). Risk tier: Elevated. Rubric numbers are this simulation's own.",
+    "sources": [
+     {
+      "id": "reader",
+      "title": "Video analysis by gemini-3.8-flash",
+      "observed": "Frames and audio of 7 videos.",
+      "url": "https://www.youtube.com/channel/UCDEMOclean_channel_abcd"
+     }
+    ],
+    "suggestedLabels": [],
+    "screening": {
+     "label": "No policy label",
+     "labelReason": "Risk tier Elevated. Reuse score 0.02 (third-party footage 17%, offset by commentary and presence). Repetition 0% of watched videos.",
+     "action": "Approve",
+     "actionReason": "No single finding supports a label, but the combination (synthetic voice, no presenter, majority third-party footage) is the profile a human reviewer is asked to look at.",
+     "confidence": 0.7,
+     "confidenceReason": "Fixed by the rubric for tier Elevated, from 7 videos watched with frames and audio. Not a measured probability.",
+     "classification": "Authentic"
+    },
+    "assistant": {
+     "summary": "An infrastructure channel with a host on camera.",
+     "qa": [
+      {
+       "q": "What is this channel about?",
+       "a": "Answer 0"
+      },
+      {
+       "q": "What are the titles of the last five videos published to this channel?",
+       "a": "Answer 1"
+      },
+      {
+       "q": "What is the viewer interaction score for this channel?",
+       "a": "Answer 2"
+      },
+      {
+       "q": "What are the most common subjects or themes of videos on this channel?",
+       "a": "Answer 3"
+      },
+      {
+       "q": "Are videos published to this channel kid-friendly?",
+       "a": "Answer 4"
+      },
+      {
+       "q": "Are advertisements displayed with videos of this channel?",
+       "a": "Answer 5"
+      },
+      {
+       "q": "Do videos of this channel include profanity?",
+       "a": "Answer 6"
+      }
+     ],
+     "external": []
+    }
+   },
+   "checks": [
+    {
+     "name": "Third-party footage and added commentary",
+     "tag": "Inferred",
+     "label": "Reused content",
+     "status": "clear",
+     "reason": "Mean third-party footage 17% across 7 videos watched. Reuse score 0.02 after commentary and presence are counted.",
+     "evidence": [
+      "clold1: 25% third-party footage, commentary substantial, voice human",
+      "clold3: 15% third-party footage, commentary substantial, voice human",
+      "cl11: 20% third-party footage, commentary substantial, voice human",
+      "cl10: 20% third-party footage, commentary substantial, voice human",
+      "cl09: 15% third-party footage, commentary substantial, voice human",
+      "cl08: 10% third-party footage, commentary substantial, voice human",
+      "cl07: 15% third-party footage, commentary substantial, voice human",
+      "Sources seen: AP, BBC, Reuters"
+     ],
+     "videoIds": [
+      "clold1",
+      "clold3",
+      "cl11",
+      "cl10",
+      "cl09",
+      "cl08",
+      "cl07"
+     ],
+     "action": "Most of the screen time is other people's footage. The commentary is what makes it yours, so make it unmistakable: open each video with your own take, put your sourcing on screen, and add original material (your own graphics, data, voice or face) to raise the share that is not someone else's footage.",
+     "source": "Policy: other people's material needs added commentary or value. Weights are this simulation's own.",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Narration voice and on-camera presence",
+     "tag": "Inferred",
+     "status": "clear",
+     "label": "Recurring format (permitted)",
+     "reason": "Synthetic narration in 0% of videos watched. No presenter on camera in 0%. Disclosure setting not visible.",
+     "evidence": [
+      "clold1: human — breaths and stumbles",
+      "clold3: human — breaths and stumbles",
+      "cl11: human — breaths and stumbles",
+      "cl10: human — breaths and stumbles",
+      "cl09: human — breaths and stumbles",
+      "cl08: human — breaths and stumbles"
+     ],
+     "videoIds": [],
+     "action": "An AI voice is allowed. Check the altered or synthetic content setting in YouTube Studio for these uploads, and consider a human voice or on-camera segments: this rubric counts either as added value.",
+     "source": "YouTube's disclosure rules; the S-CTS paper lists synthetic text-to-speech narration as a screened category.",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Shared central content between videos",
+     "tag": "Inferred",
+     "label": "Inauthentic content: repetitive or mass-produced",
+     "status": "clear",
+     "reason": "No pair among the 7 videos watched shares central content.",
+     "evidence": [],
+     "videoIds": [],
+     "action": "Nothing to change. Each video has its own subject.",
+     "source": "Policy separates a recurring format with different substance from the same substance re-published.",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Format and graphics package",
+     "tag": "Inferred",
+     "label": "Recurring format (permitted)",
+     "status": "clear",
+     "reason": "Same structure: False. Same graphics package: True. Same voice: True. Same host and cards.",
+     "evidence": [],
+     "videoIds": [],
+     "action": "A consistent format is fine as long as each video's substance differs.",
+     "source": "Policy permits a recurring format where the substance differs.",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Upload pacing",
+     "tag": "Design",
+     "status": "clear",
+     "reason": "12 recent uploads, 2026-10-01 to 2026-11-26. Mean gap 5.1 days. Most uploads in one day: 1.",
+     "evidence": [],
+     "videoIds": [],
+     "action": "No action needed.",
+     "source": "Upload pace is a feature in Google's S-CTS paper (non-human, high-frequency publishing).",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Videos not watched",
+     "tag": "Inferred",
+     "status": "skipped",
+     "reason": "8 of 15 listed videos not watched. Only the channel's recent and most-viewed lists were available.",
+     "evidence": [
+      "clold2: HTTP 500: backend error"
+     ],
+     "videoIds": [],
+     "action": "Run again with a larger --videos value to cover more of the channel.",
+     "source": "A real review samples the channel's main videos.",
+     "sourceIds": []
+    }
+   ],
+   "violations": [
+    {
+     "label": "Generic or repetitive",
+     "status": "watch",
+     "finding": "0 of 4 structure measures flat across episodes. 0 of 7 episodes carry a thesis that would fit another episode. 0 pairs share central content. Thumbnails share one layout: no. AI-generated visuals 0% of runtime on average. Titles with a near-twin: 80%. Upload timing: varied; most uploads in one day: 1.",
+     "evidence": [
+      "Flat measures: none (variation: opening 0.71, sections 0.34, runtime 0.6, sources 0.79)",
+      "Near-twin titles: Why the Railway in town 3 cost 9 million / Why the Tower in town 7 cost 21 million / Why the Market in town 11 cost 33 million / Why the Bridge in town 0 cost 0 million",
+      "Thumbnails: 5 types. Mixed thumbnail types."
+     ],
+     "videoIds": [],
+     "fix": "Change the structure, not the paint. Give each episode a claim that only works for that subject, and let the claim set the opening length, the number of sections and the runtime. Vary thumbnail type (chart, face, action, text), not just the picture."
+    },
+    {
+     "label": "Reused content",
+     "status": "clear",
+     "finding": "Mean third-party footage 17%. Commentary substantial in 7 of 7. Visuals are wallpaper under narration in 0 of 7.",
+     "evidence": [
+      "clold1: 25% third-party footage, commentary substantial, voice human",
+      "clold3: 15% third-party footage, commentary substantial, voice human",
+      "cl11: 20% third-party footage, commentary substantial, voice human",
+      "cl10: 20% third-party footage, commentary substantial, voice human",
+      "cl09: 15% third-party footage, commentary substantial, voice human",
+      "cl08: 10% third-party footage, commentary substantial, voice human",
+      "cl07: 15% third-party footage, commentary substantial, voice human",
+      "Sources seen: AP, BBC, Reuters"
+     ],
+     "videoIds": [
+      "clold1",
+      "cl11",
+      "cl10",
+      "clold3",
+      "cl09",
+      "cl07"
+     ],
+     "fix": "Keep proof of where footage came from, and make the picture carry the argument: show the specific chart, document or moment being analysed, not general footage under the voice. Raise the share that is your own (graphics, data, voice, face)."
+    },
+    {
+     "label": "Unsatisfying or off-putting",
+     "status": "clear",
+     "finding": "No clear narrative arc in 0 of 7. Shock used as the main draw in 0. Emotional-manipulation formula in 0. Deceptive imagery in 0. Title not delivered in 0.",
+     "evidence": [
+      "Checked against YouTube's definition: emotionally manipulative formulas, shock for views, no narrative arc, deceptive imagery. 7 of 7 episodes clear."
+     ],
+     "videoIds": [],
+     "fix": "Nothing to change. Every episode watched has a storyline and delivers its title."
+    },
+    {
+     "label": "AI persona on a sensitive topic",
+     "status": "clear",
+     "finding": "No synthetic on-screen host on a sensitive topic in 7 episodes watched.",
+     "evidence": [],
+     "videoIds": [],
+     "fix": "Nothing to change."
+    },
+    {
+     "label": "Related channel",
+     "status": "unseen",
+     "finding": "Decided from links between channels: same owner, same network, same tool, same upload rhythm, same internet provider. Not visible from outside.",
+     "evidence": [],
+     "videoIds": [],
+     "fix": "Draw your own map: every channel you run, its tools, its network, when it posts. Ask your network in writing for its count of demonetizations in the last 90 days (the cap is under 30). One small channel that is hit can take connected channels with it."
+    }
+   ],
+   "structure": [
+    {
+     "id": "clold1",
+     "opening": 12,
+     "sections": 9,
+     "runtime": 620,
+     "sources": 14,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about clold1"
+    },
+    {
+     "id": "clold3",
+     "opening": 8,
+     "sections": 11,
+     "runtime": 480,
+     "sources": 2,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about clold3"
+    },
+    {
+     "id": "cl11",
+     "opening": 45,
+     "sections": 4,
+     "runtime": 1500,
+     "sources": 3,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about cl11"
+    },
+    {
+     "id": "cl10",
+     "opening": 30,
+     "sections": 6,
+     "runtime": 1100,
+     "sources": 20,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about cl10"
+    },
+    {
+     "id": "cl09",
+     "opening": 8,
+     "sections": 11,
+     "runtime": 480,
+     "sources": 2,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about cl09"
+    },
+    {
+     "id": "cl08",
+     "opening": 60,
+     "sections": 5,
+     "runtime": 2400,
+     "sources": 6,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about cl08"
+    },
+    {
+     "id": "cl07",
+     "opening": 20,
+     "sections": 7,
+     "runtime": 900,
+     "sources": 9,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about cl07"
+    }
+   ],
+   "exhibit": {
+    "about": "We test every claim on location and show the receipts.",
+    "aboutKind": "thesis",
+    "aboutReason": "States a method: on-location tests.",
+    "mostViewed": "clold1",
+    "mostViewedWatched": true,
+    "newest": [
+     "cl11",
+     "cl10",
+     "cl09"
+    ],
+    "thumbTypes": {
+     "cl03": "face",
+     "cl07": "chart",
+     "cl11": "action",
+     "clold1": "text",
+     "clold2": "face",
+     "clold3": "collage"
+    },
+    "flat": {
+     "opening": 0.71,
+     "sections": 0.34,
+     "runtime": 0.6,
+     "sources": 0.79
+    },
+    "flatCols": []
+   },
+   "hitNote": {
+    "level": "Moderate",
+    "percent": 30,
+    "raised": [
+     "Generic or repetitive is borderline",
+     "80% of titles have a near-twin"
+    ],
+    "lowered": [
+     "no two episodes share their central content",
+     "each episode has a thesis that only fits its own subject",
+     "substantial original commentary",
+     "a real presenter on camera",
+     "clear storylines that deliver their titles"
+    ],
+    "unseen": "Not counted: links to other channels (owner, network, tool, upload rhythm). If a connected channel is hit, this number does not protect you.",
+    "basis": "From 7 videos watched by gemini-3.8-flash and a fixed rubric. The rubric's thresholds are this simulation's own; YouTube publishes none, so read this as a risk level, not a measured probability."
+   },
+   "warnings": [
+    "Rubric thresholds are this simulation's own; no source publishes real ones.",
+    "Footage shares are the model's estimates.",
+    "Watch-time share unavailable."
+   ],
+   "assessment": null
+  },
+  "score": {
+   "level": "Moderate",
+   "depth": "watched",
+   "unchecked": [],
+   "tier": "Elevated",
+   "action": "Approve",
+   "label": "No policy label",
+   "repetition": 0.0,
+   "per_video": [
+    {
+     "id": "clold1",
+     "third_party": 0.25,
+     "added_value": 0.9,
+     "reuse": 0.025
+    },
+    {
+     "id": "clold3",
+     "third_party": 0.15,
+     "added_value": 0.9,
+     "reuse": 0.015
+    },
+    {
+     "id": "cl11",
+     "third_party": 0.2,
+     "added_value": 0.9,
+     "reuse": 0.02
+    },
+    {
+     "id": "cl10",
+     "third_party": 0.2,
+     "added_value": 0.9,
+     "reuse": 0.02
+    },
+    {
+     "id": "cl09",
+     "third_party": 0.15,
+     "added_value": 0.9,
+     "reuse": 0.015
+    },
+    {
+     "id": "cl08",
+     "third_party": 0.1,
+     "added_value": 0.9,
+     "reuse": 0.01
+    },
+    {
+     "id": "cl07",
+     "third_party": 0.15,
+     "added_value": 0.9,
+     "reuse": 0.015
+    }
+   ],
+   "reused": 0.017,
+   "mean_third_party": 0.171,
+   "synthetic": 0.0,
+   "faceless": 0.0,
+   "n": 7
+  },
+  "channelPrompt": "These are facts extracted from videos of one YouTube channel, plus the channel's video list. Report FACTS ONLY, no judgement of acceptability. Voice: terse, factual, counts first; refer to videos by their id exactly as given; never write 'you' or 'we'.\nReply with one JSON object:\n{\"overlaps\":[{\"ids\":[two ids],\"shared\":string (the same central content, walkthrough or example in both; format elements like intro, outro, graphics do NOT count),\"share_percent\":int (rough share of the shorter video)}],\"template\":{\"same_structure\":boolean,\"same_graphics\":boolean,\"same_voice\":boolean,\"notes\":string},\"transplantable\":[ids of videos whose thesis would fit another video in this list unchanged],\"about_kind\":\"thesis\"|\"topic\"|\"empty\" (the channel's About text: thesis = states a method or argument that makes each video different; topic = only names a subject; empty = blank or links only),\"about_reason\":string (max 20 words),\"summary\":string (2 to 4 sentences describing the channel),\"qa\":[7 objects {\"q\",\"a\"} answering in order: [\"What is this channel about?\", \"What are the titles of the last five videos published to this channel?\", \"What is the viewer interaction score for this channel?\", \"What are the most common subjects or themes of videos on this channel?\", \"Are videos published to this channel kid-friendly?\", \"Are advertisements displayed with videos of this channel?\", \"Do videos of this channel include profanity?\"] ; where the answer needs internal platform data, say it is not available in this session and give the public figures available]}\n\nCHANNEL ABOUT TEXT: \"We test every claim on location and show the receipts.\"\n\nVIDEO FACTS: [{\"id\": \"clold1\", \"title\": \"The forgotten ferry nobody rides\", \"subject\": \"s clold1\", \"thesis\": \"Claim about clold1\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"human\", \"on_camera\": true, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"clold3\", \"title\": \"Seven decades of a single lighthouse\", \"subject\": \"s clold3\", \"thesis\": \"Claim about clold3\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"human\", \"on_camera\": true, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"cl11\", \"title\": \"Why the Market in town 11 cost 33 million\", \"subject\": \"s cl11\", \"thesis\": \"Claim about cl11\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"human\", \"on_camera\": true, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"cl10\", \"title\": \"Why the Museum in town 10 cost 30 million\", \"subject\": \"s cl10\", \"thesis\": \"Claim about cl10\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"human\", \"on_camera\": true, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"cl09\", \"title\": \"Why the Library in town 9 cost 27 million\", \"subject\": \"s cl09\", \"thesis\": \"Claim about cl09\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"human\", \"on_camera\": true, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"cl08\", \"title\": \"Why the Stadium in town 8 cost 24 million\", \"subject\": \"s cl08\", \"thesis\": \"Claim about cl08\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"human\", \"on_camera\": true, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"cl07\", \"title\": \"Why the Tower in town 7 cost 21 million\", \"subject\": \"s cl07\", \"thesis\": \"Claim about cl07\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"human\", \"on_camera\": true, \"profanity\": false, \"ai_statements\": \"none\"}]\n\nVIDEO LIST: [{\"id\": \"cl11\", \"title\": \"Why the Market in town 11 cost 33 million\", \"published\": \"2026-11-26\", \"views\": 12000}, {\"id\": \"cl10\", \"title\": \"Why the Museum in town 10 cost 30 million\", \"published\": \"2026-11-21\", \"views\": 11000}, {\"id\": \"cl09\", \"title\": \"Why the Library in town 9 cost 27 million\", \"published\": \"2026-11-16\", \"views\": 10000}, {\"id\": \"cl08\", \"title\": \"Why the Stadium in town 8 cost 24 million\", \"published\": \"2026-11-11\", \"views\": 9000}, {\"id\": \"cl07\", \"title\": \"Why the Tower in town 7 cost 21 million\", \"published\": \"2026-11-06\", \"views\": 8000}, {\"id\": \"cl06\", \"title\": \"Why the Dam in town 6 cost 18 million\", \"published\": \"2026-11-01\", \"views\": 7000}, {\"id\": \"cl05\", \"title\": \"Why the Airport in town 5 cost 15 million\", \"published\": \"2026-10-26\", \"views\": 6000}, {\"id\": \"cl04\", \"title\": \"Why the Harbour in town 4 cost 12 million\", \"published\": \"2026-10-21\", \"views\": 5000}, {\"id\": \"cl03\", \"title\": \"Why the Railway in town 3 cost 9 million\", \"published\": \"2026-10-16\", \"views\": 4000}, {\"id\": \"cl02\", \"title\": \"Why the Tunnel in town 2 cost 6 million\", \"published\": \"2026-10-11\", \"views\": 3000}, {\"id\": \"cl01\", \"title\": \"Why the Canal in town 1 cost 3 million\", \"published\": \"2026-10-06\", \"views\": 2000}, {\"id\": \"cl00\", \"title\": \"Why the Bridge in town 0 cost 0 million\", \"published\": \"2026-10-01\", \"views\": 1000}, {\"id\": \"clold2\", \"title\": \"How a quarry became a lake\", \"published\": \"2025-05-09\", \"views\": 70000}, {\"id\": \"clold1\", \"title\": \"The forgotten ferry nobody rides\", \"published\": \"2025-03-02\", \"views\": 90000}, {\"id\": \"clold3\", \"title\": \"Seven decades of a single lighthouse\", \"published\": \"2025-01-20\", \"views\": 50000}]",
+  "thumbSample": [
+   "clold1",
+   "clold3",
+   "cl11",
+   "cl10",
+   "cl09",
+   "cl08",
+   "cl07"
+  ]
+ }
+}

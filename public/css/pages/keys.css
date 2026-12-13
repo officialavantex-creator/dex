@@ -1,0 +1,102 @@
+/* Access keys — sleek pass: lead line, centred column of one-line rows, "New key" dialog. Prefix cv-ky-. */
+.cv-page-inner[data-page="keys"] { font-size: 13px; }
+/* the banner spans the page like on Channels / Gmails / Review; everything under it keeps the narrow column */
+.cv-page-inner[data-page="keys"] > :not(.cv-banner) { max-width: 880px; margin-left: auto; margin-right: auto; }
+.cv-ky-lead { margin: 0 0 22px; font-size: 14px; color: var(--cv-muted); }
+
+.cv-ky-tools { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.cv-ky-seg button { height: 26px; padding: 0 10px; font-size: 12px; font-weight: 600; }
+
+/* list: flat card, 40 px rows, inset hairlines; the trailing fact gives way to Revoke on hover */
+.cv-ky-list { padding: 4px 0; box-shadow: none; }
+.cv-ky-row { position: relative; display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 16px; min-width: 0; transition: background .12s ease; }
+.cv-ky-row + .cv-ky-row::before { content: ''; position: absolute; left: 16px; right: 16px; top: 0; border-top: 1px solid var(--cv-border); }
+.cv-ky-row:hover { background: var(--cv-card-hover); }
+.cv-ky-row.is-dead { opacity: .55; }
+.cv-ky-icon { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; color: var(--cv-muted); background: var(--cv-card); }
+.cv-ky-row.is-me .cv-ky-icon { color: var(--cv-accent); }
+.cv-ky-name { flex: 0 1 auto; min-width: 0; max-width: 34%; font-weight: 500; color: var(--cv-text); }
+.cv-ky-row .cv-role-chip { flex: none; height: 17px; font-size: 10.5px; padding: 0 6px; border-radius: 5px; }
+.cv-ky-sub { flex: 1; min-width: 0; font-size: 12px; color: var(--cv-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cv-ky-team { display: inline-flex; align-items: center; gap: 5px; color: var(--cv-dim); text-decoration: none !important; }
+a.cv-ky-team:hover { color: var(--cv-text); }
+.cv-ky-end { flex: none; display: flex; align-items: center; justify-content: flex-end; gap: 8px; min-width: 96px; }
+.cv-ky-used { font-size: 11.5px; color: var(--cv-dim); white-space: nowrap; max-width: 170px; overflow: hidden; text-overflow: ellipsis; }
+.cv-ky-me { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 600; color: var(--cv-accent); white-space: nowrap; }
+.cv-ky-revoke { display: none; }
+.cv-ky-row:hover .cv-ky-revoke, .cv-ky-row:focus-within .cv-ky-revoke { display: inline-flex; }
+.cv-ky-row:hover .cv-ky-used:has(+ .cv-ky-revoke), .cv-ky-row:focus-within .cv-ky-used:has(+ .cv-ky-revoke) { display: none; }
+@media (hover: none) { .cv-ky-revoke { display: inline-flex; } }
+
+.cv-ky-foot { display: flex; align-items: center; gap: 6px; margin: 16px 4px 0; color: var(--cv-dim); font-size: 12px; }
+.cv-ky-foot .cv-ico { flex: none; }
+.cv-ky-small { font-size: 12px; margin-top: 6px; align-self: flex-start; }
+
+/* new key dialog */
+.cv-ky-form { gap: 14px; }
+.cv-ky-perms { display: flex; flex-direction: column; border: 1px solid var(--cv-border); border-radius: 10px; }
+.cv-ky-permrow { position: relative; display: flex; align-items: center; gap: 14px; min-height: 44px; padding: 6px 14px; cursor: pointer; }
+.cv-ky-permrow + .cv-ky-permrow::before { content: ''; position: absolute; left: 14px; right: 14px; top: 0; border-top: 1px solid var(--cv-border); }
+.cv-ky-permtext { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.cv-ky-permlabel { font-size: 13px; font-weight: 500; color: var(--cv-text); }
+.cv-ky-permhelp { font-size: 11px; color: var(--cv-muted); margin-top: 1px; }
+.cv-ky-adminnote { display: flex; gap: 8px; align-items: flex-start; margin: 0; padding: 10px 12px; border-radius: 10px; background: var(--cv-card); font-size: 12.5px; color: var(--cv-muted); }
+.cv-ky-adminnote .cv-ico { flex: none; margin-top: 1px; }
+
+/* key ready modal */
+.cv-ky-ready .cv-modal-head { flex-direction: column; align-items: center; text-align: center; gap: 12px; padding-top: 26px; }
+.cv-ky-ready .cv-modal-title { font-family: var(--cv-font-serif); font-size: 28px; font-weight: 600; }
+.cv-ky-ready .cv-modal-foot { justify-content: center; }
+.cv-ky-ready .cv-modal-foot .cv-btn { min-width: 160px; }
+.cv-ky-readyicon { width: 68px; height: 68px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #FFF3E8; background: radial-gradient(circle at 35% 30%, #E58A5E, #A8441F); box-shadow: 0 10px 26px var(--cv-accent-glow); }
+.cv-ky-readybody { display: flex; flex-direction: column; gap: 14px; }
+.cv-ky-keyrow { display: flex; align-items: center; gap: 10px; padding: 8px 8px 8px 16px; border-radius: 12px; background: var(--cv-input-bg); border: 1px solid var(--cv-border-strong); }
+.cv-ky-raw { flex: 1; min-width: 0; font: 500 19px/1.35 var(--cv-font-mono); letter-spacing: .03em; color: var(--cv-text-strong); word-break: break-all; user-select: all; -webkit-user-select: all; background: none; padding: 0; }
+.cv-ky-raw:focus-visible { outline: 2px solid var(--cv-accent); outline-offset: 4px; border-radius: 4px; }
+.cv-ky-copy { flex: none; }
+.cv-ky-warnbox { display: flex; gap: 10px; align-items: flex-start; padding: 11px 14px; border-radius: 10px; background: var(--cv-accent-soft); border: 1px solid var(--cv-border-accent); font-size: 14px; color: var(--cv-text); }
+.cv-ky-warnbox .cv-ico { flex: none; color: var(--cv-warn); margin-top: 1px; }
+.cv-ky-summary { display: flex; flex-direction: column; }
+.cv-ky-sumrow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; align-items: center; padding: 8px 4px; border-bottom: 1px solid var(--cv-border-subtle); font-size: 14px; }
+.cv-ky-sumrow:last-child { border-bottom: 0; }
+.cv-ky-sumlabel { display: flex; align-items: center; gap: 10px; color: var(--cv-muted); }
+.cv-ky-sumval { color: var(--cv-text-strong); font-weight: 600; overflow-wrap: anywhere; }
+.cv-ky-yes { color: var(--cv-success); font-weight: 700; }
+.cv-ky-no { color: var(--cv-danger); font-weight: 700; }
+
+@media (max-width: 760px) {
+  .cv-ky-row { padding: 0 10px; }
+  .cv-ky-sub { display: none; }
+  .cv-ky-name { max-width: none; flex: 1; }
+  .cv-ky-keyrow { flex-direction: column; align-items: stretch; padding: 12px; }
+  .cv-ky-raw { font-size: 16px; }
+}
+
+/* v1.1: Edit on hover (next to Revoke) */
+.cv-ky-edit { display: none; }
+.cv-ky-row:hover .cv-ky-edit, .cv-ky-row:focus-within .cv-ky-edit { display: inline-flex; }
+.cv-ky-row:hover .cv-ky-used:has(+ .cv-ky-edit), .cv-ky-row:focus-within .cv-ky-used:has(+ .cv-ky-edit) { display: none; }
+@media (hover: none) { .cv-ky-edit { display: inline-flex; } }
+.cv-ky-rolefix { display: flex; align-items: center; gap: 10px; }
+
+
+/* "What did they open?" (v1.3 offboarding) */
+.cv-ky-xlead { margin: 0 0 12px; color: var(--cv-text); font-size: 13.5px; }
+.cv-ky-xttl { margin: 14px 2px 4px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--cv-dim); }
+.cv-ky-xlist { display: flex; flex-direction: column; max-height: 46vh; overflow-y: auto; border: 1px solid var(--cv-border); border-radius: 12px; }
+.cv-ky-xrow { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 12px; color: inherit; text-decoration: none; }
+.cv-ky-xrow + .cv-ky-xrow { border-top: 1px solid var(--cv-border); }
+.cv-ky-xrow:hover { background: var(--cv-card-hover); }
+.cv-ky-xdot { flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--cv-warn); }
+.cv-ky-xdot.is-ok { background: var(--cv-success); }
+.cv-ky-xmain { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.cv-ky-xname { font-size: 13px; color: var(--cv-text); }
+.cv-ky-xsub { font-size: 11.5px; color: var(--cv-dim); }
+.cv-ky-xend { flex: none; font-size: 12px; color: var(--cv-muted); }
+.cv-ky-xconf { margin: 10px 0 0; font-size: 12.5px; color: var(--cv-text); }
+.cv-ky-xconf[hidden] { display: none; }
+
+/* People list: fixed columns so team chips and emails line up (name | team | email | last seen) */
+@media (max-width: 760px) {
+}
+/* Keys list: same fixed columns as People (name | team | details | last used) */

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark light">
+  <title></title>
+  <script>
+    // Apply the saved theme before first paint (no flash).
+    try { var t = localStorage.getItem('cv.theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <link rel="icon" href="img/favicon.ico?v=7" sizes="any">
+  <link rel="apple-touch-icon" href="img/dex_icon_180.png?v=7">
+  <link rel="manifest" href="api/manifest">
+  <meta name="theme-color" content="#3A3A3A">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/tokens.css?v=4">
+  <link rel="stylesheet" href="css/app.css?v=5">
+  <link rel="stylesheet" href="css/celebrate.css?v=4">
+  <!-- Feature styles (one file per page agent). css/theme.css stays the last static sheet. -->
+  <link rel="stylesheet" href="css/pages/auth.css?v=4">
+  <link rel="stylesheet" href="css/pages/finance.css?v=4">
+  <link rel="stylesheet" href="css/pages/integrations.css?v=4">
+  <link rel="stylesheet" href="css/pages/workspace.css?v=4">
+  <link rel="stylesheet" href="css/assistant.css?v=4">
+  <link rel="stylesheet" href="css/theme.css?v=4">
+</head>
+<body>
+  <!-- Boot splash; app.js replaces #app content with the login view or the shell. -->
+  <div id="app" aria-live="polite">
+    <div class="cv-state" style="min-height:100vh;justify-content:center">
+      <span class="cv-skel cv-skel-circle" style="width:56px;height:56px"></span>
+    </div>
+  </div>
+  <noscript><p style="padding:24px">This app needs JavaScript.</p></noscript>
+
+  <!-- Core (order matters: brand -> api -> mock routes -> ui -> palette -> pages -> app boots last) -->
+  <script src="brand.js?v=5"></script>
+  <script src="js/api.js?v=4"></script>
+  <!-- Mock routes, one file per feature (CV.mock.register). Outside mock mode each file returns at its first line. -->
+  <script src="js/mock/account.js?v=4"></script>
+  <script src="js/mock/integrations.js?v=4"></script>
+  <script src="js/mock/finance.js?v=4"></script>
+  <script src="js/mock/workspace.js?v=4"></script>
+  <script src="js/mock/assistant.js?v=4"></script>
+  <script src="js/ui.js?v=4"></script>
+  <script src="js/palette.js?v=4"></script>
+  <script src="js/celebrate.js?v=4"></script>
+
+  <!-- Pages: one file each, register CV.pages[key]. A missing file only logs a 404; the router shows "coming soon". -->
+  <script src="js/pages/login.js?v=4"></script>
+  <script src="js/pages/auth-setup.js?v=4"></script>
+  <script src="js/pages/auth-reset.js?v=4"></script>
+  <script src="js/pages/overview.js?v=4"></script>
+  <script src="js/pages/onboarding.js?v=4"></script>
+  <script src="js/pages/channels.js?v=4"></script>
+  <script src="js/pages/channel.js?v=4"></script>
+  <script src="js/pages/alerts.js?v=4"></script>
+  <script src="js/pages/insights.js?v=4"></script>
+  <script src="js/pages/teams.js?v=4"></script>
+  <script src="js/pages/team.js?v=4"></script>
+  <script src="js/pages/keys.js?v=4"></script>
+  <script src="js/pages/activity.js?v=4"></script>
+  <script src="js/pages/import.js?v=4"></script>
+  <script src="js/pages/gmails.js?v=4"></script>
+  <script src="js/pages/gmail-import.js?v=4"></script>
+  <script src="js/pages/research.js?v=4"></script>
+  <script src="js/pages/review.js?v=4"></script>
+  <script src="js/pages/finance.js?v=4"></script>
+  <!-- Settings: the host + tab "General", then one file per tab (CV.settingsTabs.register) -->
+  <script src="js/pages/settings.js?v=4"></script>
+  <script src="js/pages/settings-account.js?v=4"></script>
+  <script src="js/pages/settings-integrations.js?v=4"></script>
+  <script src="js/pages/settings-usage.js?v=4"></script>
+  <script src="js/pages/settings-workspace.js?v=4"></script>
+  <script src="js/pages/settings-invites.js?v=4"></script>
+
+  <!-- Assistant widget (CV.assistant): app.js mounts it with the shell and removes it on sign-out -->
+  <script src="js/assistant.js?v=4"></script>
+
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index"
+    }
+  ],
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 300
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/cron/housekeeping",
+      "schedule": "15 2 * * *"
+    },
+    {
+      "path": "/api/cron/refresh",
+      "schedule": "0 3 * * *"
+    },
+    {
+      "path": "/api/cron/refresh",
+      "schedule": "0 9 * * *"
+    },
+    {
+      "path": "/api/cron/refresh",
+      "schedule": "0 13 * * *"
+    },
+    {
+      "path": "/api/cron/refresh",
+      "schedule": "0 18 * * *"
+    },
+    {
+      "path": "/api/cron/research",
+      "schedule": "0 5 * * *"
+    },
+    {
+      "path": "/api/cron/policy",
+      "schedule": "30 20 * * *"
+    },
+    {
+      "path": "/api/cron/review",
+      "schedule": "0 21 * * *"
+    },
+    {
+      "path": "/api/cron/review",
+      "schedule": "30 21 * * *"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'sha256-BJnVJkfrXrlPJGBew612s+FMM1e3QBnF+7kfykgVi6I='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://yt3.ggpht.com https://i.ytimg.com https://*.googleusercontent.com https://yt3.googleusercontent.com; connect-src 'self'; manifest-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+/* ==========================================================================
+   Design tokens (base layer). css/theme.css loads last and sets the brand accent, fonts and the light theme.
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Typography */
+  --cv-font-serif: 'Newsreader', 'Instrument Serif', Georgia, serif;
+  --cv-font-sans: 'Nunito Sans', 'Segoe UI', sans-serif;
+  --cv-font-num: var(--cv-font-sans);
+  --cv-font-mono: 'Space Grotesk', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Core Surfaces (Warm Dark #2E2C2B, Cards #3A3735) */
+  --cv-bg: #3A3A3A;
+  --cv-bg-deep: #2C2724;
+  --cv-bg-elevated: #2A2421;
+  --cv-card: rgba(255, 255, 255, .055);
+  --cv-card-hover: rgba(255, 255, 255, .05);
+  --cv-card-alt: rgba(255, 255, 255, .035);
+  --cv-input-bg: rgba(0, 0, 0, .30);
+  --cv-backdrop: rgba(0, 0, 0, .35);
+
+  /* Left Navigation Rail (Brown -> Charcoal gradient + terracotta glow) */
+  --cv-rail-bg: linear-gradient(155deg, rgba(224, 112, 63, .16) 0%, transparent 70%), #3C3938;
+  --cv-rail-glow: radial-gradient(circle at 48px 52px, rgba(226, 102, 56, 0.42) 0%, rgba(194, 85, 47, 0.14) 44%, transparent 72%);
+  --cv-rail-border: rgba(255, 255, 255, .08);
+  --cv-rail-item-color: rgba(243, 233, 221, .78);
+  --cv-rail-item-hover-bg: rgba(255, 255, 255, .05);
+  --cv-rail-item-active-bg: rgba(255, 255, 255, .08);
+  --cv-rail-item-active-text: #F3E9DD;
+  --cv-rail-section-label: #B5A599;
+
+  /* Text Hierarchy (#F3ECE4 primary, #BDB2A8 muted) */
+  --cv-text: #F3E9DD;
+  --cv-text-strong: #FFF6EE;
+  --cv-muted: #A3958A;
+  --cv-dim: #8C8079;
+  --cv-faint: #6E645C;
+
+  /* Borders & Dividers */
+  --cv-border: rgba(255, 255, 255, .08);
+  --cv-border-subtle: rgba(255, 255, 255, .05);
+  --cv-border-strong: rgba(255, 255, 255, .18);
+  --cv-border-accent: rgba(192, 85, 46, .55);
+
+  /* Brand & Accents (Terracotta #C2552F, Teal #4FA3A5, Rose #C77D9B, Violet #8E7CC3) */
+  --cv-accent: #E0703F;
+  --cv-accent-bright: #F0A35E;
+  --cv-accent-hover: #E0703F;
+  --cv-accent-soft: rgba(224, 112, 63, .16);
+  --cv-accent-glow: rgba(194, 85, 47, 0.35);
+  --cv-accent-grad: linear-gradient(90deg, #E0703F, #C0552E);
+
+  /* Tile & Chart Accents */
+  --cv-terracotta: #E07A4F;
+  --cv-teal: #2F8C93;
+  --cv-teal-soft: rgba(79, 163, 165, 0.16);
+  --cv-rose: #C77D9B;
+  --cv-rose-soft: rgba(199, 125, 155, 0.16);
+  --cv-violet: #8E7CC3;
+  --cv-violet-soft: rgba(142, 124, 195, 0.16);
+  --cv-indigo: #9A84D4;
+  --cv-plum: #AD7FB9;
+  --cv-amber: #E5A445;
+  --cv-amber-soft: rgba(229, 164, 69, 0.16);
+
+  /* Semantic Status Colors */
+  --cv-success: #32D74B;
+  --cv-success-bg: rgba(50, 215, 75, 0.16);
+  --cv-success-border: rgba(50, 215, 75, 0.34);
+
+  --cv-warn: #E5A445;
+  --cv-warn-bg: rgba(229, 164, 69, 0.15);
+  --cv-warn-border: rgba(229, 164, 69, 0.32);
+
+  --cv-danger: #FF453A;
+  --cv-danger-bg: rgba(224, 90, 78, 0.16);
+  --cv-danger-border: rgba(224, 90, 78, 0.34);
+
+  --cv-info: #4FA3A5;
+  --cv-info-bg: rgba(79, 163, 165, 0.15);
+  --cv-info-border: rgba(79, 163, 165, 0.32);
+
+  /* Heatmap Terracotta Levels (0..4) */
+  --cv-heat-0: #463A34;
+  --cv-heat-1: #6E4332;
+  --cv-heat-2: #9B5236;
+  --cv-heat-3: #C9653D;
+  --cv-heat-4: #F08652;
+
+  /* Hero Gradient */
+  --cv-hero-bg: linear-gradient(108deg, #7A3821 0%, #B8522D 38%, #D86E3E 70%, #9E4323 100%);
+  --cv-hero-pill-bg: rgba(34, 24, 20, 0.72);
+  --cv-hero-pill-border: rgba(255, 232, 214, 0.14);
+  --cv-hero-team-bg: linear-gradient(100deg, #1F7774 0%, #3A7C74 26%, #7A6A50 58%, #B9582F 86%, #C2552F 100%);
+  --cv-hero-ink: #FFF5EC;
+
+  /* Layout */
+  --cv-rail-w: 200px;
+  --cv-rail-w-collapsed: 60px;
+  --cv-topbar-h: 0px;
+  --cv-page-pad: 28px;
+  --cv-page-max: 1180px;
+
+  /* Spacing scale: use these instead of ad-hoc px so every page breathes the same */
+  --cv-space-1: 4px;
+  --cv-space-2: 6px;
+  --cv-space-3: 10px;
+  --cv-space-4: 14px;
+  --cv-space-5: 18px;
+  --cv-space-6: 24px;
+  --cv-space-7: 36px;
+  --cv-space-8: 48px;
+  --cv-card-pad: 12px 18px;
+  --cv-gap: 14px;
+  --cv-section-gap: 36px;
+
+  /* Rail wordmark (Newsreader cream) */
+  --cv-wordmark: #F4E6D4;
+
+  /* Misc surfaces */
+  --cv-tooltip-bg: rgba(43, 33, 26, .95);
+  --cv-ring-track: rgba(243, 236, 228, 0.12);
+  --cv-meter-track: rgba(243, 236, 228, 0.10);
+  --cv-meter-fill: linear-gradient(90deg, #D9643A 0%, #F08652 100%);
+  --cv-login-glow: radial-gradient(ellipse 58% 72% at 50% 46%, rgba(194, 85, 47, 0.46) 0%, rgba(150, 62, 34, 0.18) 46%, transparent 74%);
+  --cv-focus: rgba(192, 85, 46, .55);
+
+  /* Shadows & Radii */
+  --cv-shadow-sm: none;
+  --cv-shadow-md: 0 10px 30px rgba(0, 0, 0, .45);
+  --cv-shadow-lg: 0 24px 70px rgba(0, 0, 0, .35);
+  --cv-radius-xs: 6px;
+  --cv-radius-sm: 8px;
+  --cv-radius-md: 11px;
+  --cv-radius-lg: 14px;
+  --cv-radius-xl: 18px;
+  --cv-radius-pill: 999px;
+
+  /* Shorthand aliases for cross-page compatibility */
+  --bg: var(--cv-bg);
+  --card: var(--cv-card);
+  --card-hover: var(--cv-card-hover);
+  --text: var(--cv-text);
+  --muted: var(--cv-muted);
+  --border: var(--cv-border);
+  --accent: var(--cv-accent);
+  --teal: var(--cv-teal);
+  --rose: var(--cv-rose);
+  --violet: var(--cv-violet);
+  --success: var(--cv-success);
+  --warn: var(--cv-warn);
+  --danger: var(--cv-danger);
+  --font-serif: var(--cv-font-serif);
+  --font-sans: var(--cv-font-sans);
+  --font-num: var(--cv-font-num);
+
+  /* Type scale, sizes, motion */
+  --cv-fs-base: 13px;
+  --cv-fs-subline: 14px;
+  --cv-fs-label: 10.5px;
+  --cv-ls-label: .9px;
+  --cv-fs-hint: 11px;
+  --cv-fs-list: 12.5px;
+  --cv-fs-btn: 13.5px;
+  --cv-fs-num: 20px;
+  --cv-fs-hero: 30px;
+  --cv-accent-press: #A5421F;
+  --cv-toggle-off: #6A5A4E;
+  --cv-toast-bg: rgba(28, 22, 19, .94);
+  --cv-page-top: 40px;
+  --cv-list-max: 520px;
+  --cv-sheet-w: 440px;
+  --cv-row-h: 44px;
+  --cv-row-h-sm: 36px;
+  --cv-btn-h: 34px;
+  --cv-pill-h: 26px;
+  --cv-icon-btn: 26px;
+  --cv-icon: 13px;
+  --cv-toggle-w: 36px;
+  --cv-toggle-h: 21px;
+  --cv-dur-fast: 150ms;
+  --cv-dur: 180ms;
+  --cv-dur-slow: 250ms;
+  --cv-ease-out: ease-out;
+  --cv-ease-in: ease-in;
+}
+
+/* ==========================================================================
+   Light Theme ([data-theme="light"])
+   ========================================================================== */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --cv-bg: #E4E4E4;
+  --cv-bg-deep: #FBF8F5;
+  --cv-bg-elevated: #FBF8F4;
+  --cv-card: rgba(255, 255, 255, .62);
+  --cv-card-hover: rgba(43, 33, 26, .05);
+  --cv-card-alt: rgba(255, 255, 255, .62);
+  --cv-input-bg: rgba(255, 255, 255, .96);
+  --cv-backdrop: rgba(0, 0, 0, .28);
+
+  --cv-rail-bg: linear-gradient(155deg, rgba(192, 85, 46, .08) 0%, transparent 70%), #E0DFDE;
+  --cv-rail-glow: radial-gradient(circle at 48px 52px, rgba(210, 96, 52, 0.34) 0%, rgba(194, 85, 47, 0.1) 46%, transparent 72%);
+  --cv-rail-border: rgba(43, 33, 26, .09);
+  --cv-rail-item-color: rgba(43, 33, 26, .78);
+  --cv-rail-item-hover-bg: rgba(43, 33, 26, .05);
+  --cv-rail-item-active-bg: rgba(43, 33, 26, .07);
+  --cv-rail-item-active-text: #2B211A;
+  --cv-rail-section-label: #7B685B;
+  --cv-wordmark: #3A281E;
+
+  --cv-text: #2B211A;
+  --cv-text-strong: #1B1512;
+  --cv-muted: #7A6A5C;
+  --cv-dim: #8C7D70;
+  --cv-faint: #A89A8D;
+
+  --cv-border: rgba(43, 33, 26, .09);
+  --cv-border-subtle: rgba(43, 33, 26, .05);
+  --cv-border-strong: rgba(43, 33, 26, .20);
+  --cv-border-accent: rgba(194, 85, 47, 0.48);
+
+  --cv-accent: #C0552E;
+  --cv-accent-bright: #C0552E;
+  --cv-accent-grad: linear-gradient(90deg, #D0643A, #B04C28);
+  --cv-danger-text: #C93E33;
+  --cv-accent-hover: #AE4723;
+  --cv-accent-soft: rgba(192, 85, 46, .13);
+  --cv-accent-glow: rgba(194, 85, 47, 0.22);
+
+  --cv-success: #2D8A4E;
+  --cv-success-bg: rgba(45, 138, 78, 0.12);
+  --cv-success-border: rgba(45, 138, 78, 0.28);
+
+  --cv-warn: #C47D1B;
+  --cv-warn-bg: rgba(196, 125, 27, 0.13);
+  --cv-warn-border: rgba(196, 125, 27, 0.28);
+
+  --cv-danger: #C93E33;
+  --cv-danger-bg: rgba(201, 62, 51, 0.12);
+  --cv-danger-border: rgba(201, 62, 51, 0.28);
+
+  --cv-info: #368486;
+  --cv-info-bg: rgba(54, 132, 134, 0.12);
+  --cv-info-border: rgba(54, 132, 134, 0.28);
+
+  /* Heatmap Terracotta Levels in Light Theme */
+  --cv-heat-0: #EFE2D6;
+  --cv-heat-1: #E7BFAA;
+  --cv-heat-2: #DC9878;
+  --cv-heat-3: #CA6E47;
+  --cv-heat-4: #AC4823;
+
+  --cv-hero-bg: linear-gradient(108deg, #A9482A 0%, #C45D35 40%, #D9794B 72%, #C46A44 100%);
+  --cv-hero-pill-bg: rgba(255, 246, 238, 0.2);
+  --cv-hero-pill-border: rgba(255, 246, 238, 0.32);
+  --cv-tooltip-bg: #FFFBF6;
+  --cv-ring-track: rgba(68, 48, 34, 0.12);
+  --cv-meter-track: rgba(68, 48, 34, 0.10);
+  --cv-login-glow: radial-gradient(ellipse 58% 72% at 50% 46%, rgba(214, 112, 70, 0.34) 0%, rgba(214, 112, 70, 0.12) 48%, transparent 76%);
+  --cv-focus: #C2552F;
+
+  --cv-shadow-sm: none;
+  --cv-shadow-md: 0 10px 30px rgba(43, 33, 26, .18);
+  --cv-shadow-lg: 0 24px 70px rgba(43, 33, 26, .22);
+
+  /* Light: press / toggle */
+  --cv-accent-press: #A5421F;
+  --cv-toggle-off: #C9BDB2;
+}

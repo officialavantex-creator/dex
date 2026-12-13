@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Nunito+Sans:wght@400;600&display=swap');
+:root { color-scheme: dark; --bg: #3A3A3A; --text: #F1ECE6; --muted: #B9B2AA; --accent: #E0703F; --line: rgba(255,255,255,.08); }
+@media (prefers-color-scheme: light) { :root { color-scheme: light; --bg: #F2F0ED; --text: #2A2420; --muted: #6A6058; --accent: #C0552E; --line: rgba(0,0,0,.08); } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.65 'Nunito Sans', system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 56px 20px 80px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 600 20px 'Newsreader', Georgia, serif; margin-bottom: 36px; }
+h1 { font: 600 30px/1.2 'Newsreader', Georgia, serif; margin: 0 0 8px; }
+.lead { color: var(--muted); margin: 0 0 28px; }
+h2 { font-size: 13px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; color: var(--muted); margin: 28px 0 6px; padding-top: 18px; border-top: 1px solid var(--line); }
+p { margin: 0 0 10px; }
+code { font-size: 12.5px; color: var(--accent); }
+a { color: var(--accent); }
+.legal-nav { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; }
+.placeholder { background: rgba(250,204,21,.18); border-radius: 3px; padding: 0 3px; }
+strong { font-weight: 600; }

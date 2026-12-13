@@ -1,0 +1,74 @@
+/* Settings — tabs + icon-header cards. Prefix cv-st-. */
+.cv-page-inner[data-page="settings"] { max-width: 760px; margin-left: auto; margin-right: auto; font-size: 13px; }
+
+.cv-st-lead { margin: 0 0 4px; font-size: 14px; color: var(--cv-muted); }
+.cv-st-panel { min-width: 0; }
+
+/* tabs (underline look) */
+.cv-st-tabs { margin: 14px 0 20px; gap: 26px; scrollbar-width: none; overflow-y: hidden; }
+.cv-st-tabs::-webkit-scrollbar { display: none; }
+.cv-st-tabs .cv-tab { height: 38px; font: inherit; font-size: 14px; background: none; border: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; color: var(--cv-muted); }
+.cv-st-tabs .cv-tab .cv-ico { width: 15px; height: 15px; opacity: .8; }
+.cv-st-tabs .cv-tab.is-active { color: var(--cv-text-strong); }
+.cv-st-tabs .cv-tab.is-active .cv-ico { color: var(--cv-accent); opacity: 1; }
+
+.cv-st-body { display: flex; flex-direction: column; gap: 16px; }
+
+/* card: icon tile + title + one line, then rows */
+.cv-st-card { background: var(--cv-card); border: 1px solid var(--cv-border); border-radius: 16px; padding: 16px 18px 6px; min-width: 0; }
+.cv-st-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 6px; }
+.cv-st-ico { width: 34px; height: 34px; flex: none; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; background: var(--cv-accent-soft); color: var(--cv-accent-bright); }
+.cv-st-ico .cv-ico { width: 17px; height: 17px; }
+.cv-st-title { margin: 1px 0 0; font-size: 15px; font-weight: 600; color: var(--cv-text-strong); }
+.cv-st-sub { margin: 2px 0 0; font-size: 12.5px; color: var(--cv-muted); }
+
+.cv-st-rows { display: flex; flex-direction: column; }
+.cv-st-row { display: flex; align-items: center; gap: 16px; min-height: 52px; padding: 10px 0; border-top: 1px solid var(--cv-border); }
+.cv-st-rows .cv-st-row:first-child { border-top: 0; }
+.cv-st-head + .cv-st-rows .cv-st-row:first-child { border-top: 1px solid var(--cv-border); }
+.cv-st-row-text { flex: 1; min-width: 0; }
+.cv-st-row-title { font-size: 13.5px; font-weight: 500; color: var(--cv-text); }
+.cv-st-row-hint { margin-top: 2px; font-size: 12px; color: var(--cv-muted); }
+.cv-st-row-ctl { flex: none; display: flex; align-items: center; gap: 12px; }
+.cv-st-row.is-off .cv-st-row-title { color: var(--cv-muted); }
+
+/* number stepper:  −  30 sec  +  */
+.cv-st-step { display: inline-flex; align-items: center; height: 32px; padding: 0 3px; border-radius: 999px; border: 1px solid var(--cv-border); background: var(--cv-bg, transparent); }
+.cv-st-step.is-invalid { border-color: var(--cv-danger); }
+.cv-st-stepbtn { width: 26px; height: 26px; border-radius: 50%; border: 0; background: transparent; color: var(--cv-muted); font: 600 16px/1 var(--cv-font-sans); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.cv-st-stepbtn:hover { background: var(--cv-accent-soft); color: var(--cv-accent-bright); }
+.cv-st-num { width: 64px; height: 26px; padding: 0 2px; border: 0; background: transparent; color: var(--cv-text-strong); text-align: right; font: 600 13.5px var(--cv-font-num, inherit); font-variant-numeric: tabular-nums; outline: none; -moz-appearance: textfield; appearance: textfield; }
+.cv-st-num::-webkit-outer-spin-button, .cv-st-num::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.cv-st-unit { padding: 0 4px 0 5px; font-size: 12px; color: var(--cv-muted); white-space: nowrap; }
+
+/* Gmail rules as sentences: Drop (warm) / Keep (green) */
+.cv-st-rules { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.cv-st-rules.is-off { opacity: .55; }
+.cv-st-rule { border-radius: 16px; padding: 14px 16px; border: 1px solid var(--cv-border); background: var(--cv-card); display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.cv-st-rule-head { display: flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 600; color: var(--cv-text-strong); }
+.cv-st-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--cv-accent); }
+.cv-st-rule.is-keep .cv-st-dot { background: #6CC39A; }
+.cv-st-rule.is-drop { border-top: 3px solid var(--cv-accent); }
+.cv-st-rule.is-keep { border-top: 3px solid #6CC39A; }
+.cv-st-sentence { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 13px; color: var(--cv-text); }
+
+.cv-st-ok { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 600; color: var(--cv-success); }
+.cv-st-ok .cv-ico { width: 14px; height: 14px; }
+.cv-st-row .cv-seg button { height: 28px; padding: 0 12px; font-size: 12.5px; font-weight: 600; }
+
+.cv-st-note { display: flex; align-items: center; gap: 6px; margin: 0 4px; font-size: 12px; color: var(--cv-dim); }
+.cv-st-note .cv-ico { width: 13px; height: 13px; }
+.cv-st-msg { display: flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 10px; font-size: 12.5px; background: var(--cv-card); color: var(--cv-muted); }
+.cv-st-msg[hidden] { display: none; }
+.cv-st-msg.is-ok .cv-ico { color: var(--cv-success); }
+.cv-st-msg.is-info .cv-ico { color: var(--cv-info); }
+
+@media (max-width: 760px) {
+  .cv-st-tabs { gap: 18px; }
+  .cv-st-rules { grid-template-columns: minmax(0, 1fr); }
+  .cv-st-row { flex-wrap: wrap; gap: 8px 12px; }
+  .cv-st-row-text { flex: 1 1 180px; }
+}
+
+/* the password dialog of a weaker security setting: what is about to change */
+.cv-st-weaker { margin: 0; padding: 0 0 0 18px; display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 600; color: var(--cv-text-strong); }

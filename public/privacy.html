@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- TEMPLATE privacy notice: a plain-language starting point for the company that runs this install, NOT legal advice. It states what the software does; replace the [bracketed] parts, add what your own business does, and have a lawyer review it before you rely on it. The names come from public/brand.js through js/legal.js; with JavaScript off the placeholders are shown. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy</title>
+<link rel="icon" href="img/favicon.ico?v=7" sizes="any">
+<link rel="apple-touch-icon" href="img/dex_icon_180.png?v=7">
+<link rel="stylesheet" href="css/legal.css">
+</head>
+<body>
+<main>
+  <a class="brand" href="/"><img data-brand-logo src="img/dex_icon_192.png?v=7" alt="" width="40" height="40"><span data-brand="name"></span></a>
+  <h1>Privacy notice</h1>
+  <p class="lead">This copy of <span data-brand="name">this app</span> is installed and run by <span data-brand="legalEntity" class="placeholder">[Your company]</span> (&ldquo;we&rdquo;) for our own team, on our own hosting and database accounts. This page says what the software stores, who else handles it, and how long it is kept. Last updated: <span class="placeholder">[date]</span>.</p>
+
+  <h2>What is stored</h2>
+  <p>Workspace and account details: the workspace name, the people who were invited, their names and e-mail addresses, password hashes (never the passwords) and access keys (kept only as hashes).</p>
+  <p>Channel records: channel names, links, teams, notes, statuses and public statistics.</p>
+  <p>Secrets the team chooses to store: logins, passwords, 2FA seeds and backup codes of channels and Gmail accounts. Nothing of this kind is stored unless somebody types or imports it.</p>
+  <p>Activity log: for sign-ins, views, copies and changes the app records the time, the person or key name, the action, the IP address, the approximate city and the browser.</p>
+  <p>Finance entries, research notes and review results that the team creates in the app.</p>
+  <p>API keys an admin adds in Settings: keys for Google Gemini and Anthropic (Claude), and a NexLev connection, if those features are used.</p>
+  <p>Assistant chats: the questions a person asks the built-in assistant and its answers. A person sees only their own chats in the app.</p>
+
+  <h2>How secrets are protected, and who can read them</h2>
+  <p>Stored secrets are encrypted at rest with AES-256-GCM. The encryption key is specific to the workspace and is derived from a master key (<code>MASTER_KEY</code>) that is held in the configuration of the server we run. This is encryption at rest, not end-to-end encryption: the server decrypts a secret when a signed-in person with the right permission asks to see it, and whoever administers our server and its configuration is technically able to decrypt stored secrets. The database enforces, with row-level security, that a request only reads the rows of the workspace it belongs to. Details are on the <a href="security.html">security page</a>.</p>
+
+  <h2>Who else handles data (sub-processors)</h2>
+  <p>The app runs on accounts that we hold with these providers: <strong>Vercel</strong> (application hosting) and <strong>Supabase</strong> (database). <span class="placeholder">[List the regions you chose and any other provider you use.]</span></p>
+  <p>Only when an admin has added the keys: <strong>Google (Gemini)</strong>, <strong>Anthropic (Claude)</strong> and <strong>NexLev</strong> are called with our own keys and receive the data needed for the feature that is used (for example a channel's public details for a review, or an assistant question).</p>
+  <p>The app also fetches public YouTube pages to read channel statistics. No stored secret is sent there.</p>
+
+  <h2>Cookies and tracking</h2>
+  <p>One strictly necessary session cookie keeps a person signed in. The software contains no analytics, no advertising trackers and no page-view counter.</p>
+
+  <h2>How long it is kept</h2>
+  <p>The activity log is kept for 180 days by default; a workspace admin can change this. Assistant chats are kept for 365 days by default. Everything else stays until it is deleted in the app. When the workspace is closed, all of its data is erased after 7 days. <span class="placeholder">[Say how long your own backups are kept.]</span></p>
+
+  <h2>Your choices</h2>
+  <p>A workspace admin can export the workspace's data and close the workspace. Removing a person's account or key ends their access at once. To see, correct or remove personal data held about you, write to <a data-brand-mail href="#" class="placeholder">[support e-mail]</a>.</p>
+
+  <h2>Contact</h2>
+  <p><span data-brand="legalEntity" class="placeholder">[Your company]</span>, <a data-brand-mail href="#" class="placeholder">[support e-mail]</a>.</p>
+
+  <nav class="legal-nav" aria-label="Legal">
+    <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="acceptable-use.html">Acceptable use</a> <a href="security.html">Security</a>
+  </nav>
+</main>
+<script src="brand.js"></script>
+<script src="js/legal.js"></script>
+</body>
+</html>

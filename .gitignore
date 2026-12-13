@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules
+.vercel
+data/
+*.log
+# data/ = local run data, in any folder. public/mock-data/ (the sample files of the mock preview) is not one: it stays tracked.
+!public/mock-data/
+
+.vercel
+.env*

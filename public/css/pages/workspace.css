@@ -1,0 +1,73 @@
+/* workspace: styles for this feature only. Prefix every class with cv-ws-. Colours, radii and fonts come from the tokens
+   (css/tokens.css + css/theme.css): use var(--cv-...) and never a new hex. Linked in index.html before css/theme.css. */
+
+/* usage bar */
+.cv-ws-bar { display: block; width: 160px; height: 6px; border-radius: 3px; background: var(--cv-meter-track); overflow: hidden; }
+.cv-ws-bar i { display: block; height: 100%; background: var(--cv-meter-fill); }
+
+/* ---------- shared by the Workspace and Team invites tabs ---------- */
+.cv-ws-callout { display: flex; align-items: flex-start; gap: 9px; padding: 10px 12px; border-radius: var(--cv-radius-sm); border: 1px solid var(--cv-border); background: var(--cv-card-alt); font-size: 12.5px; line-height: 1.45; color: var(--cv-text); }
+.cv-ws-callout .cv-ico { flex: none; margin-top: 1px; color: var(--cv-muted); }
+.cv-ws-callout.is-warn { border-color: var(--cv-warn-border); background: var(--cv-warn-bg); }
+.cv-ws-callout.is-warn .cv-ico { color: var(--cv-warn); }
+.cv-ws-callout.is-danger { border-color: var(--cv-danger-border); background: var(--cv-danger-bg); }
+.cv-ws-callout.is-danger .cv-ico { color: var(--cv-danger); }
+.cv-ws-callout.is-info .cv-ico { color: var(--cv-info); }
+.cv-ws-dialog p { margin: 0; font-size: 13px; line-height: 1.5; }
+.cv-ws-name { color: var(--cv-text-strong); font-weight: 600; }
+
+/* ---------- Workspace tab ---------- */
+.cv-ws-danger-sep { display: flex; align-items: center; gap: 12px; margin: 14px 0 -2px; font-size: 10.5px; font-weight: 600; letter-spacing: .9px; text-transform: uppercase; color: var(--cv-danger); }
+.cv-ws-danger-sep::before, .cv-ws-danger-sep::after { content: ""; flex: 1; height: 1px; background: var(--cv-danger-border); }
+.cv-st-card.cv-ws-danger { border-color: var(--cv-danger-border); }
+.cv-ws-danger .cv-st-ico { background: var(--cv-danger-bg); color: var(--cv-danger); }
+.cv-ws-purge { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 12px; border-radius: var(--cv-radius-md); border: 1px solid var(--cv-border); background: var(--cv-card-alt); }
+.cv-ws-purge-lbl { font-size: 12px; color: var(--cv-muted); }
+.cv-ws-purge-date { font-size: 24px; font-weight: 600; color: var(--cv-text-strong); }
+
+/* ---------- Team invites tab ---------- */
+.cv-st-card.cv-ws-card { padding-bottom: 14px; }
+.cv-ws-headtext { flex: 1; min-width: 0; }
+.cv-ws-count { flex: none; align-self: center; min-width: 26px; height: 24px; padding: 0 8px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; font-size: 12.5px; font-weight: 600; background: var(--cv-accent-soft); color: var(--cv-accent-bright); }
+.cv-ws-count:empty { display: none; }
+.cv-ws-form { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px 16px; padding-top: 12px; border-top: 1px solid var(--cv-border); }
+.cv-ws-span { grid-column: 1 / -1; }
+.cv-ws-seg { align-self: flex-start; }
+.cv-ws-seg button { height: 26px; font-size: 12.5px; font-weight: 600; }
+.cv-ws-perms { display: flex; flex-wrap: wrap; gap: 8px; }
+.cv-ws-perm { height: 30px; padding: 0 12px 0 9px; gap: 7px; border-radius: 999px; border: 1px solid var(--cv-border); background: var(--cv-input-bg); font-size: 12.5px; font-weight: 500; color: var(--cv-text); }
+.cv-ws-perm input { width: 15px; height: 15px; }
+.cv-ws-perm:has(input:checked) { border-color: var(--cv-border-accent); background: var(--cv-accent-soft); }
+.cv-ws-perm.is-off { opacity: .5; cursor: not-allowed; }
+.cv-ws-inline { display: flex; align-items: center; gap: 7px; margin: 0; font-size: 12.5px; color: var(--cv-muted); }
+.cv-ws-inline .cv-ico { color: var(--cv-accent-bright); flex: none; }
+.cv-ws-formfoot { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.cv-ws-formfoot .cv-error-text { flex: 1; min-width: 0; text-align: right; font-size: 12.5px; }
+.cv-ws-formfoot .cv-btn { margin-left: auto; }
+.cv-ws-formfoot .cv-error-text:not([hidden]) + .cv-btn { margin-left: 0; }
+.cv-ws-daysrow { display: inline-flex; align-items: center; gap: 8px; }
+.cv-ws-days { width: 64px; text-align: center; font-variant-numeric: tabular-nums; }
+
+.cv-ws-list { display: flex; flex-direction: column; border-top: 1px solid var(--cv-border); }
+.cv-ws-list > .cv-state { padding-top: 22px; padding-bottom: 12px; }
+.cv-ws-list > .cv-stack { padding-top: 12px; }
+.cv-ws-item { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 9px 0; }
+.cv-ws-item + .cv-ws-item { border-top: 1px solid var(--cv-border); }
+.cv-ws-item:last-child { padding-bottom: 0; min-height: 43px; }
+.cv-ws-item-main { flex: 1; min-width: 0; }
+.cv-ws-item-title { display: flex; align-items: center; gap: 8px; min-width: 0; font-size: 13.5px; font-weight: 500; color: var(--cv-text); }
+.cv-ws-item-title .cv-chip { flex: none; height: 20px; padding: 0 8px; }
+.cv-ws-item-sub { margin-top: 2px; font-size: 12px; color: var(--cv-muted); }
+.cv-ws-item-meta { flex: none; font-size: 12px; color: var(--cv-muted); white-space: nowrap; }
+.cv-ws-item-meta.is-warn { color: var(--cv-warn); font-weight: 600; }
+
+@media (max-width: 760px) {
+  .cv-ws-form { grid-template-columns: minmax(0, 1fr); }
+  .cv-ws-item { flex-wrap: wrap; }
+  .cv-ws-item-main { flex: 1 1 100%; }
+  .cv-ws-bar { width: 110px; }
+}
+
+/* People: two actions on one row (Make owner, Reset link) */
+.cv-ws-item-acts { flex: none; display: flex; align-items: center; gap: 8px; }
+@media (max-width: 640px) { .cv-ws-item-acts { flex-direction: column; align-items: stretch; gap: 6px; } }

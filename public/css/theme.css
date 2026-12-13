@@ -1,0 +1,163 @@
+/* ==========================================================================
+   Product theme layer. Loaded last of the static style sheets (after tokens.css / app.css / page CSS).
+   Dark = warm greys + brand orange and fonts; Light = white cards on warm paper.
+   Heroes/banners = grainy ember gradient. Sign-in = dim gradient + dark glass card.
+   The brand mark is drawn inline (CV.ui.brandMark) with --th-grad; the name comes from brand.js.
+   ========================================================================== */
+
+/* ---------- brand tokens (both themes) ---------- */
+:root, [data-theme="dark"], [data-theme="light"] {
+  --th-void: #050404; --th-plum: #39051A; --th-white: #F7F5F2; --th-orange: #FD7517; --th-ember: #FB3D06;
+  --th-amber: #FDA92B; --th-gold: #FED755; --th-peach: #FFD3A6;
+  --th-grad: linear-gradient(135deg, #FD7517 0%, #FB3D06 100%);
+  /* banner gradient (no light beam) */
+  --th-g:
+    radial-gradient(85% 140% at 0% 0%, #F7A12A 0%, #EE6A14 24%, rgba(200, 40, 12, .85) 46%, transparent 72%),
+    radial-gradient(70% 120% at 100% 10%, #B8170C 0%, transparent 60%),
+    linear-gradient(160deg, #C8340E 0%, #6E0A0A 45%, #2A0406 75%, #120203 100%);
+  --th-noise: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/><feComponentTransfer><feFuncR type='linear' slope='3' intercept='-1'/><feFuncG type='linear' slope='3' intercept='-1'/><feFuncB type='linear' slope='3' intercept='-1'/></feComponentTransfer></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+
+  /* fonts: Plus Jakarta Sans everywhere, the serif kept for banner/hero titles */
+  --cv-font-sans: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --cv-font-num: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --cv-font-mono: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --cv-font-serif: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --th-serif: 'Newsreader', 'Instrument Serif', Georgia, serif; /* banner + hero titles only */
+
+  /* accent */
+  --cv-accent: #FD7517; --cv-accent-bright: #FDA92B; --cv-accent-hover: #FF8A3A; --cv-accent-press: #E2460C;
+  --cv-accent-grad: var(--th-grad);
+  --cv-accent-soft: rgba(253, 117, 23, .14); --cv-accent-glow: rgba(253, 117, 23, .35);
+  --cv-border-accent: rgba(253, 117, 23, .5); --cv-focus: rgba(253, 117, 23, .6);
+  --cv-terracotta: #FD7517; --cv-amber: #FDA92B;
+  --cv-warn: #FDA92B; --cv-warn-bg: rgba(253, 169, 43, .14); --cv-warn-border: rgba(253, 169, 43, .32);
+  --cv-meter-fill: var(--th-grad);
+  --cv-hero-bg: var(--th-g); --cv-hero-team-bg: var(--th-g);
+
+  /* chart series (Overview "who uploads most", Finances shares) */
+  --cv-series-1: #FD7517; --cv-series-2: #FDA92B; --cv-series-3: #FFD3A6; --cv-series-4: #C77D9B; --cv-series-5: #8C8079;
+}
+
+/* ---------- dark (default) = warm greys, brand orange ---------- */
+:root, [data-theme="dark"] {
+  --cv-rail-bg: linear-gradient(155deg, rgba(253, 117, 23, .14) 0%, transparent 70%), #3C3938;
+  --cv-rail-glow: radial-gradient(circle at 48px 52px, rgba(253, 117, 23, .36) 0%, rgba(251, 61, 6, .12) 44%, transparent 72%);
+  --cv-heat-0: #463A34; --cv-heat-1: #7A4424; --cv-heat-2: #B5561C; --cv-heat-3: #E66A18; --cv-heat-4: #FD8A3A;
+  --cv-login-glow: radial-gradient(ellipse 58% 72% at 50% 46%, rgba(253, 117, 23, .40) 0%, rgba(251, 61, 6, .14) 46%, transparent 74%);
+}
+
+/* ---------- light = white cards on warm paper ---------- */
+[data-theme="light"] {
+  --cv-bg: #F7F5F2; --cv-bg-deep: #FFFFFF; --cv-bg-elevated: #FFFFFF;
+  --cv-card: #FFFFFF; --cv-card-hover: #FFF4EB; --cv-card-alt: #FBF9F6;
+  --cv-input-bg: #FFFFFF;
+  --cv-rail-bg: #FFFFFF; --cv-rail-glow: none; --cv-rail-border: #E7E0D8;
+  --cv-rail-item-color: #3B3330; --cv-rail-item-hover-bg: #FFF4EB; --cv-rail-item-active-bg: #FFE4CF; --cv-rail-item-active-text: #39051A;
+  --cv-rail-section-label: #7A706A; --cv-wordmark: #16100E;
+  --cv-text: #16100E; --cv-text-strong: #050404; --cv-muted: #7A706A; --cv-dim: #8E847E; --cv-faint: #B5ABA4;
+  --cv-border: #E7E0D8; --cv-border-subtle: #F0EAE3; --cv-border-strong: #D5CCC2;
+  --cv-accent: #F2650B; --cv-accent-bright: #E2550A; --cv-accent-hover: #E2550A; --cv-accent-soft: #FFF4EB;
+  --cv-success: #1E8E4E; --cv-success-bg: rgba(30, 142, 78, .10); --cv-success-border: rgba(30, 142, 78, .26);
+  --cv-danger: #D92D20; --cv-danger-text: #D92D20; --cv-danger-bg: rgba(217, 45, 32, .08); --cv-danger-border: rgba(217, 45, 32, .24);
+  --cv-warn: #B86A00; --cv-warn-bg: rgba(253, 169, 43, .16); --cv-warn-border: rgba(253, 169, 43, .4);
+  --cv-heat-0: #F2ECE5; --cv-heat-1: #FFE4CF; --cv-heat-2: #FFC9A1; --cv-heat-3: #FD9A52; --cv-heat-4: #FD7517;
+  --cv-hero-pill-bg: rgba(255, 255, 255, .2); --cv-hero-pill-border: rgba(255, 255, 255, .34);
+  --cv-tooltip-bg: #16100E; --cv-ring-track: rgba(22, 16, 14, .1); --cv-meter-track: rgba(22, 16, 14, .08);
+  --cv-shadow-md: 0 18px 50px -30px rgba(57, 5, 26, .35); --cv-shadow-lg: 0 30px 70px -30px rgba(57, 5, 26, .4);
+  --cv-toggle-off: #D5CCC2;
+  --cv-series-3: #39051A; --cv-series-4: #B8456F; --cv-series-5: #B5ABA4;
+}
+
+/* ---------- base ---------- */
+body { font-family: var(--cv-font-sans); }
+[data-theme="light"] .cv-card, [data-theme="light"] .cv-list { border-radius: 18px; box-shadow: 0 14px 40px -30px rgba(57, 5, 26, .35); }
+[data-theme="light"] .cv-rail { box-shadow: 1px 0 0 #E7E0D8; }
+[data-theme="light"] .cv-rail-search { background: #FBF9F6; border: 1px solid #E7E0D8; color: #7A706A; }
+[data-theme="light"] .cv-rail-search .cv-kbd { background: #fff; border-color: #E7E0D8; color: #8E847E; }
+.cv-rail-item.is-active .cv-ico { color: var(--th-orange); }
+[data-theme="light"] select option, [data-theme="light"] select optgroup { background-color: #fff; color: #16100E; }
+
+/* brand mark (inline SVG) + name */
+.cv-mark-stop-a { stop-color: var(--th-orange); }
+.cv-mark-stop-b { stop-color: var(--th-ember); }
+.cv-mark-ink { fill: none; stroke: #fff; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.cv-mark-dot { fill: #fff; }
+
+/* buttons, badges */
+.cv-btn-primary { background: var(--th-grad); color: #fff; border-color: transparent; font-weight: 700;
+  box-shadow: 0 10px 24px -12px rgba(251, 61, 6, .7), inset 0 1px 0 rgba(255, 255, 255, .25); }
+[data-theme="light"] .cv-btn-primary { border-radius: 999px; }
+.cv-rail-badge, .cv-badge { background: var(--th-grad); color: #fff; }
+
+/* status dots / heatmap use tokens instead of fixed hex */
+.cv-ovx-dot.is-ok { background: var(--cv-success); }
+.cv-ovu-cell.is-l1 { background: var(--cv-heat-1); }
+.cv-ovu-cell.is-l2 { background: var(--cv-heat-2); }
+.cv-ovu-cell.is-l3 { background: var(--cv-heat-3); }
+
+/* research chips in brand colours */
+.cv-rs-tab.is-on, .cv-rs-proven { background: var(--th-grad); color: #fff; }
+.cv-rs-tm, .cv-rs-nx { background: var(--cv-accent-soft); color: var(--cv-accent-bright); border: 1px solid var(--cv-border-accent); }
+[data-theme="light"] .cv-rs-tm, [data-theme="light"] .cv-rs-nx { background: #FFF4EB; color: #39051A; border: 1px solid #FFE4CF; }
+
+/* titles: serif kept on banners/heroes, body sans */
+.cv-banner-title, .cv-td-name, .cv-rs-hero-big b { font-family: var(--th-serif); font-weight: 500; letter-spacing: -.01em; }
+.cv-hero-title, .cv-ovx-title, .cv-tm3-name { font-family: var(--th-serif); font-weight: 400; letter-spacing: -.01em; }
+
+/* ---------- grainy gradient on every banner / hero ---------- */
+.cv-ovx-hero, .cv-banner, .cv-banner--dusk, .cv-banner--aurora, .cv-banner--teal, .cv-banner--terracotta,
+.cv-rs-hero, .cv-fin-hero, .cv-hero, .cv-hero-team { background: var(--th-g) !important; border: 0 !important; position: relative; }
+.cv-ovx-hero::after, .cv-banner::after, .cv-rs-hero::after, .cv-fin-hero::after, .cv-hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit; z-index: 0;
+  background: var(--th-noise); background-size: 240px 240px; opacity: .42; mix-blend-mode: overlay;
+}
+.cv-ovx-hero > *, .cv-banner > *, .cv-fin-hero > *, .cv-hero > * { position: relative; z-index: 1; }
+.cv-banner-title, .cv-banner-title em { color: #fff; }
+.cv-banner-sub { color: rgba(255, 255, 255, .7); font-family: var(--th-serif); }
+.cv-banner--sans .cv-banner-title, .cv-banner--sans .cv-banner-sub { font-family: var(--cv-font-sans); }
+.cv-banner-sub b { color: #fff; }
+
+/* ---------- lists use the full width ---------- */
+html .cv-col, html .cv-list, html .cv-ch-col, html .cv-gm-col { width: 100%; }
+html .cv-ch-row { grid-template-columns: 34px minmax(0, 1fr) 220px 190px; min-height: 52px; }
+@media (max-width: 640px) { html .cv-ch-row { grid-template-columns: 26px minmax(0, 1fr) 96px; min-height: 0; } }
+
+/* ---------- sign-in and the other signed-out pages: dim grainy gradient + dark glass card, white name ---------- */
+html .cv-lg, html[data-theme] .cv-lg {
+  --lg-sans: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --lg-text: #fff; --lg-sub: rgba(255, 255, 255, .72); --lg-dim: rgba(255, 255, 255, .55);
+  --lg-accent: #FD7517; --lg-accent-2: #FB3D06; --lg-ring: rgba(253, 169, 43, .4); --lg-err: #FFD3A6; --lg-warn: #FDA92B;
+  --lg-hover: rgba(255, 255, 255, .08); --lg-input: rgba(0, 0, 0, .28); --lg-input-line: rgba(255, 255, 255, .16);
+  background: linear-gradient(rgba(5, 4, 4, .58), rgba(5, 4, 4, .58)), var(--th-g) !important;
+  font-family: var(--lg-sans);
+}
+html .cv-lg::before { display: block; left: 0; top: 0; width: 100%; height: 100%; transform: none;
+  background: var(--th-noise); background-size: 240px; opacity: .38; mix-blend-mode: overlay; }
+html .cv-lg-theme { display: none; }
+html .cv-lg-stack {
+  max-width: 420px; padding: 44px 40px 36px; border-radius: 28px;
+  background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .16);
+  backdrop-filter: blur(26px) saturate(140%); -webkit-backdrop-filter: blur(26px) saturate(140%);
+  box-shadow: 0 50px 100px -40px rgba(0, 0, 0, .8), inset 0 1px 0 rgba(255, 255, 255, .12);
+}
+html .cv-lg-brand { display: inline-flex; align-items: center; justify-content: center; gap: 12px; max-width: 100%; }
+html .cv-lg-brand .cv-mark { width: 46px; height: 46px; }
+html .cv-lg-brand .cv-lg-word { margin: 0; }
+html .cv-lg-word, html .cv-lg-word .cv-wm { color: #fff; }
+html .cv-lg-word .cv-wm { font-size: 34px; font-weight: 700; letter-spacing: -.03em; }
+/* the sign-in card is dark in both themes: always the full logo (letters in the glow ring) there; the picture
+   carries its own transparent margin, pulled back in so the card does not grow by it */
+html .cv-lg-word .cv-wm-img img { height: 168px; margin: -30px auto -34px; }
+html .cv-lg-word .cv-wm-img .cv-wm-dark { display: block !important; }
+html .cv-lg-word .cv-wm-img .cv-wm-light { display: none !important; }
+html .cv-lg-sub { font-size: 14.5px; }
+html .cv-lg-field { height: 46px; border-radius: 12px; }
+html .cv-lg-field { background: rgba(0, 0, 0, .28); border: 1px solid rgba(255, 255, 255, .16); }
+html .cv-lg-field:focus-within { border-color: #FDA92B; box-shadow: 0 0 0 3px rgba(253, 169, 43, .22); }
+html .cv-lg-field input { color: #fff; }
+html .cv-lg-field input::placeholder { color: rgba(255, 255, 255, .5); }
+html .cv-lg-eye { color: rgba(255, 255, 255, .7); }
+html .cv-lg-btn { height: 46px; border-radius: 12px; font-size: 15px; font-weight: 700; color: #fff; background: var(--th-grad);
+  box-shadow: 0 10px 24px -12px rgba(251, 61, 6, .7), inset 0 1px 0 rgba(255, 255, 255, .25); }
+html .cv-lg-foot, .cv-lg-legal a { color: rgba(255, 255, 255, .7); }
+@media (max-width: 480px) { html .cv-lg-stack { padding: 34px 24px 28px; } }

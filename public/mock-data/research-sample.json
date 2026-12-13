@@ -1,0 +1,45 @@
+{
+  "key": "classic cars",
+  "label": "Classic cars",
+  "ai": true,
+  "admin": true,
+  "brief_at": null,
+  "brief": null,
+  "plan": null,
+  "own_niches": ["Classic cars"],
+  "own_suggest": [],
+  "own_all": ["Classic cars", "Chess", "Street food"],
+  "competitors": [
+    { "id": "c1", "title": "Oakline Garage", "subs": 412000, "url": "#", "avatar": null, "error": null },
+    { "id": "c2", "title": "Chrome and Canvas", "subs": 188000, "url": "#", "avatar": null, "error": null },
+    { "id": "c3", "title": "Shed Find Stories", "subs": 96000, "url": "#", "avatar": null, "error": null },
+    { "id": "c4", "title": "Old Iron Workshop", "subs": 54000, "url": "#", "avatar": null, "error": null },
+    { "id": "c5", "title": "Sunday Drive Memories", "subs": 23000, "url": "#", "avatar": null, "error": null }
+  ],
+  "stats": { "at": "2026-12-01T05:00:00Z", "totals": { "channels": 5, "scoredChannels": 5, "videos": 520, "scored": 488, "hits": 41, "flops": 37 }, "top": [] },
+  "compare": {
+    "totals": { "channels": 6, "videos": 240, "scored": 220, "hits": 18 },
+    "channels": [
+      { "id": "o1", "title": "Garage Legends", "median": 21000, "hits": 3, "perWeek": 2 },
+      { "id": "o2", "title": "Vintage Wheels Daily", "median": 9000, "hits": 2, "perWeek": 1.5 },
+      { "id": "o3", "title": "Piston Stories", "median": 14000, "hits": 4, "perWeek": 2 },
+      { "id": "o4", "title": "Muscle Car Minute", "median": 6000, "hits": 1, "perWeek": 1 },
+      { "id": "o5", "title": "Retro Ride Review", "median": 3000, "hits": 0, "perWeek": 0.5 },
+      { "id": "o6", "title": "Hubcap Hall", "median": 5000, "hits": 1, "perWeek": 1 }
+    ],
+    "top": [], "flops": []
+  },
+  "check": {
+    "score": 6,
+    "verdict": "Clear car and year, but no surprise. Hits here name a low price or a story the viewer did not expect.",
+    "good": ["Names the exact car and year"],
+    "fix": ["Add a price or a 'nobody knew' angle"],
+    "better": [
+      "This 1969 Camaro Sat in a Barn for 40 Years — Then It Started",
+      "We Bought the Cheapest 1969 Camaro We Could Find",
+      "Why Nobody Wants This $4,000 1969 Camaro",
+      "The 1969 Camaro Its Owner Forgot About",
+      "I Paid $3,500 for a 1969 Camaro. Here Is What I Got"
+    ]
+  }
+}

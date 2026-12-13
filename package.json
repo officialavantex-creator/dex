@@ -1,0 +1,23 @@
+{
+  "name": "dex",
+  "version": "1.0.0",
+  "description": "Dex: a private vault and dashboard for a team that runs YouTube channels. Self-host edition.",
+  "license": "MIT",
+  "author": "Avantex by Usama",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node scripts/setup.mjs",
+    "test": "node --test test/",
+    "gate": "node scripts/leak-gate.mjs",
+    "scan": "node scripts/scan-secrets.mjs",
+    "check": "node scripts/leak-gate.mjs && node scripts/scan-secrets.mjs && node --test test/",
+    "backup": "node scripts/backup.mjs",
+    "isolation": "node scripts/live-isolation.mjs",
+    "check:release": "node scripts/leak-gate.mjs --strict && node scripts/scan-secrets.mjs --strict && node --test test/"
+  }
+}

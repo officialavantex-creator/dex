@@ -1,0 +1,96 @@
+/* Teams list + team detail — sleek pass. Prefix cv-tm-. Shared by teams.js and team.js. */
+.cv-page-inner[data-page="teams"] { font-size: 13px; }
+/* the banner spans the page like on Channels / Gmails / Review; everything under it keeps the narrow column */
+.cv-page-inner[data-page="teams"] > :not(.cv-banner) { max-width: 1040px; margin-left: auto; margin-right: auto; }
+.cv-page-inner[data-page="team"] { max-width: 980px; margin-left: auto; margin-right: auto; font-size: 13px; }
+
+.cv-tm-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin: 0 0 22px; }
+.cv-tm-lead { margin: 0 0 18px; font-size: 14px; color: var(--cv-muted); }
+.cv-tm-top .cv-tm-lead { margin: 0; }
+
+/* ---------- team cards (flat, thin colour top edge) ---------- */
+.cv-tm-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.cv-tm-card {
+  position: relative; display: flex; flex-direction: column; gap: 4px; min-width: 0; overflow: hidden;
+  padding: 16px 18px; border-radius: 12px; background: var(--cv-card); border: 1px solid var(--cv-border);
+  color: inherit; text-decoration: none !important; transition: background .12s ease;
+}
+.cv-tm-card::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--tm-color, var(--cv-accent)); }
+.cv-tm-card:hover { background: var(--cv-card-hover); }
+.cv-tm-card:focus-visible { outline: 2px solid rgba(128, 128, 128, .45); outline-offset: 2px; }
+.cv-tm-card-top { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.cv-tm-card-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--tm-color, var(--cv-accent)); }
+.cv-tm-card-name { margin: 0; font-family: var(--cv-font-sans); font-size: 14px; font-weight: 600; color: var(--cv-text); }
+.cv-tm-card-facts { font-size: 12px; color: var(--cv-muted); }
+.cv-tm-card-subs { display: flex; align-items: baseline; gap: 6px; margin-top: 10px; }
+.cv-tm-card-num { font-family: var(--cv-font-sans); font-size: 20px; font-weight: 500; line-height: 1; color: var(--cv-text); }
+.cv-tm-card-label { font-size: 12px; color: var(--cv-dim); }
+.cv-tm-card-lead { font-size: 11.5px; color: var(--cv-dim); }
+.cv-tm-card-skel { height: 118px; border-radius: 12px; }
+
+/* ---------- create / edit form ---------- */
+.cv-tm-form { gap: 14px; }
+.cv-tm-swatches { display: flex; flex-wrap: wrap; gap: 8px; }
+.cv-tm-swatch { width: 24px; height: 24px; border-radius: 50%; border: 2px solid transparent; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .2); cursor: pointer; }
+.cv-tm-swatch[aria-checked="true"] { border-color: var(--cv-bg-elevated); box-shadow: 0 0 0 2px var(--cv-text); }
+.cv-tm-swatch:focus-visible { outline: 2px solid rgba(128, 128, 128, .45); outline-offset: 3px; }
+.cv-tm-emblem { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; flex: none; font-weight: 600; font-size: 20px; color: #FFF3E8; }
+
+/* ---------- team detail ---------- */
+.cv-tm-back { display: inline-flex; align-items: center; gap: 4px; margin-bottom: 8px; font-size: 12px; color: var(--cv-dim); text-decoration: none !important; }
+.cv-tm-back:hover { color: var(--cv-text); }
+.cv-tm-back .cv-ico { width: 14px; height: 14px; }
+
+/* the one "hero": a compact team card with a soft glow in the team colour */
+.cv-tm-teamcard {
+  position: relative; display: flex; align-items: flex-start; gap: 16px; padding: 18px 20px; margin-bottom: 20px; border-radius: 14px; overflow: visible;
+  background: radial-gradient(120% 140% at 100% 100%, color-mix(in srgb, var(--tm-color, #E0703F) 34%, transparent) 0%, transparent 60%), #232220;
+  border: 1px solid var(--cv-border); color: #FFF6EE;
+}
+[data-theme="light"] .cv-tm-teamcard { background: radial-gradient(120% 140% at 100% 100%, color-mix(in srgb, var(--tm-color, #C0552E) 22%, transparent) 0%, transparent 60%), var(--cv-card); color: var(--cv-text); }
+.cv-tm-teamcard-main { flex: 1; min-width: 0; }
+.cv-tm-teamcard-name { margin: 0; font-family: var(--cv-font-sans); font-size: 24px; font-weight: 400; line-height: 1.15; color: inherit; }
+.cv-tm-teamcard-facts { margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, .14); font-size: 12px; opacity: .85; }
+.cv-tm-teamcard-acts { flex: none; display: flex; align-items: center; gap: 4px; }
+.cv-tm-teamcard .cv-icon-btn { color: inherit; opacity: .85; }
+.cv-tm-more { position: relative; }
+.cv-tm-more .cv-menu { min-width: 180px; }
+
+.cv-tm-tabs { margin-bottom: 14px; }
+.cv-tm-tabcount { color: var(--cv-dim); margin-left: 2px; }
+
+/* one-line rows, inset hairlines, actions on hover */
+.cv-tm-list { padding: 4px 0; box-shadow: none; }
+.cv-tm-row { position: relative; display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 16px; min-width: 0; color: inherit; text-decoration: none !important; transition: background .12s ease; }
+.cv-tm-row + .cv-tm-row::before { content: ''; position: absolute; left: 16px; right: 16px; top: 0; border-top: 1px solid var(--cv-border); }
+a.cv-tm-row:hover, .cv-tm-keyrow:hover { background: var(--cv-card-hover); }
+.cv-tm-row .cv-avatar { flex: none; }
+.cv-tm-row-title { flex: 1; min-width: 0; font-weight: 500; color: var(--cv-text); }
+.cv-tm-row-num { flex: none; font-size: 12px; color: var(--cv-muted); }
+.cv-tm-row-dot { flex: none; }
+.cv-tm-row-end { flex: none; display: flex; align-items: center; justify-content: flex-end; min-width: 80px; }
+.cv-tm-row-fact, .cv-tm-row-state { font-size: 11.5px; color: var(--cv-dim); white-space: nowrap; }
+.cv-tm-row-state { margin-left: 8px; }
+.cv-tm-keyicon { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; color: var(--cv-muted); background: var(--cv-card); }
+.cv-tm-keyrow.is-dead { opacity: .55; }
+.cv-tm-revoke { display: none; }
+.cv-tm-keyrow:hover .cv-tm-revoke, .cv-tm-keyrow:focus-within .cv-tm-revoke { display: inline-flex; }
+.cv-tm-keyrow:hover .cv-tm-row-fact:has(+ .cv-tm-revoke), .cv-tm-keyrow:focus-within .cv-tm-row-fact:has(+ .cv-tm-revoke) { display: none; }
+@media (hover: none) { .cv-tm-revoke { display: inline-flex; margin-left: 8px; } }
+.cv-tm-listfoot { display: flex; justify-content: flex-end; margin: 10px 4px 0; font-size: 12px; }
+.cv-tm-listfoot .cv-link { display: inline-flex; align-items: center; gap: 5px; }
+.cv-tm-listfoot .cv-ico { width: 13px; height: 13px; }
+
+/* move dialog */
+.cv-tm-movesub { margin: 0; font-size: 13px; }
+.cv-tm-picklist { max-height: 300px; overflow-y: auto; display: flex; flex-direction: column; border: 1px solid var(--cv-border); border-radius: 10px; padding: 4px; }
+.cv-tm-pickrow { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 6px; cursor: pointer; min-width: 0; }
+.cv-tm-pickrow:hover { background: var(--cv-card-hover); }
+.cv-tm-pickrow input { width: 15px; height: 15px; accent-color: var(--cv-accent); flex: none; margin: 0; }
+.cv-tm-pickrow .cv-list-title, .cv-tm-pickrow .cv-list-sub { display: block; font-size: 13px; }
+.cv-tm-pickrow .cv-list-sub { font-size: 11px; }
+
+@media (max-width: 760px) {
+  .cv-tm-grid { grid-template-columns: 1fr; gap: 10px; }
+  .cv-tm-row { padding: 0 10px; }
+}

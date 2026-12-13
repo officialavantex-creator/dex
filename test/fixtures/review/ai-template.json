@@ -1,0 +1,1434 @@
+{
+ "input": {
+  "cid": "UCDEMOaitemplate_xyzABCD",
+  "channelTitle": "Celeb Truths",
+  "about": "",
+  "channelJson": {
+   "handle": "@celebtruths",
+   "subscribers": 45000
+  },
+  "recent": [
+   {
+    "id": "ai00",
+    "title": "The Dark Truth About Celebrity 0 Finally Revealed",
+    "publishedAt": "2026-11-01",
+    "publishedFull": "2026-11-01T14:00:00+00:00",
+    "description": "",
+    "views": 5000
+   },
+   {
+    "id": "ai01",
+    "title": "The Dark Truth About Celebrity 1 Finally Revealed",
+    "publishedAt": "2026-11-01",
+    "publishedFull": "2026-11-01T14:03:00+00:00",
+    "description": "",
+    "views": 5100
+   },
+   {
+    "id": "ai02",
+    "title": "The Dark Truth About Celebrity 2 Finally Revealed",
+    "publishedAt": "2026-11-01",
+    "publishedFull": "2026-11-01T14:06:00+00:00",
+    "description": "",
+    "views": 5200
+   },
+   {
+    "id": "ai03",
+    "title": "The Dark Truth About Celebrity 3 Finally Revealed",
+    "publishedAt": "2026-11-04",
+    "publishedFull": "2026-11-04T14:09:00+00:00",
+    "description": "",
+    "views": 5300
+   },
+   {
+    "id": "ai04",
+    "title": "The Dark Truth About Celebrity 4 Finally Revealed",
+    "publishedAt": "2026-11-04",
+    "publishedFull": "2026-11-04T14:02:00+00:00",
+    "description": "",
+    "views": 5400
+   },
+   {
+    "id": "ai05",
+    "title": "The Dark Truth About Celebrity 0 Finally Revealed",
+    "publishedAt": "2026-11-04",
+    "publishedFull": "2026-11-04T14:05:00+00:00",
+    "description": "",
+    "views": 5500
+   },
+   {
+    "id": "ai06",
+    "title": "The Dark Truth About Celebrity 1 Finally Revealed",
+    "publishedAt": "2026-11-06",
+    "publishedFull": "2026-11-06T14:08:00+00:00",
+    "description": "",
+    "views": 5600
+   },
+   {
+    "id": "ai07",
+    "title": "The Dark Truth About Celebrity 2 Finally Revealed",
+    "publishedAt": "2026-11-06",
+    "publishedFull": "2026-11-06T14:01:00+00:00",
+    "description": "",
+    "views": 5700
+   },
+   {
+    "id": "ai08",
+    "title": "The Dark Truth About Celebrity 3 Finally Revealed",
+    "publishedAt": "2026-11-06",
+    "publishedFull": "2026-11-06T14:04:00+00:00",
+    "description": "",
+    "views": 5800
+   },
+   {
+    "id": "ai09",
+    "title": "The Dark Truth About Celebrity 4 Finally Revealed",
+    "publishedAt": "2026-11-08",
+    "publishedFull": "2026-11-08T14:07:00+00:00",
+    "description": "",
+    "views": 5900
+   },
+   {
+    "id": "ai10",
+    "title": "The Dark Truth About Celebrity 0 Finally Revealed",
+    "publishedAt": "2026-11-08",
+    "publishedFull": "2026-11-08T14:00:00+00:00",
+    "description": "",
+    "views": 6000
+   },
+   {
+    "id": "ai11",
+    "title": "The Dark Truth About Celebrity 1 Finally Revealed",
+    "publishedAt": "2026-11-08",
+    "publishedFull": "2026-11-08T14:03:00+00:00",
+    "description": "",
+    "views": 6100
+   },
+   {
+    "id": "ai12",
+    "title": "The Dark Truth About Celebrity 2 Finally Revealed",
+    "publishedAt": "2026-11-10",
+    "publishedFull": "2026-11-10T14:06:00+00:00",
+    "description": "",
+    "views": 6200
+   },
+   {
+    "id": "ai13",
+    "title": "The Dark Truth About Celebrity 3 Finally Revealed",
+    "publishedAt": "2026-11-10",
+    "publishedFull": "2026-11-10T14:09:00+00:00",
+    "description": "",
+    "views": 6300
+   },
+   {
+    "id": "ai14",
+    "title": "The Dark Truth About Celebrity 4 Finally Revealed",
+    "publishedAt": "2026-11-10",
+    "publishedFull": "2026-11-10T14:02:00+00:00",
+    "description": "",
+    "views": 6400
+   }
+  ],
+  "popular": [
+   {
+    "id": "ai00",
+    "title": "The Dark Truth About Celebrity 0 Finally Revealed",
+    "publishedAt": "2026-11-01",
+    "publishedFull": "2026-11-01T14:00:00+00:00",
+    "description": "",
+    "views": 5000
+   },
+   {
+    "id": "ai05",
+    "title": "The Dark Truth About Celebrity 0 Finally Revealed",
+    "publishedAt": "2026-11-04",
+    "publishedFull": "2026-11-04T14:05:00+00:00",
+    "description": "",
+    "views": 5500
+   },
+   {
+    "id": "aiold1",
+    "title": "The Dark Truth About Celebrity 9 Finally Revealed",
+    "publishedAt": "2026-09-10",
+    "publishedFull": "2026-09-10T14:02:00+00:00",
+    "description": "",
+    "views": 400000
+   },
+   {
+    "id": "aiold2",
+    "title": "Shocking Secret Of Celebrity 8 Exposed",
+    "publishedAt": "2026-09-11",
+    "publishedFull": "2026-09-11T14:04:00+00:00",
+    "description": "",
+    "views": 300000
+   },
+   {
+    "id": "aiold3",
+    "title": "Shocking Secret Of Celebrity 7 Exposed",
+    "publishedAt": "2026-09-12",
+    "publishedFull": "2026-09-12T14:01:00+00:00",
+    "description": "",
+    "views": 250000
+   }
+  ],
+  "chan": {
+   "overlaps": [
+    {
+     "ids": [
+      "aiold1",
+      "ai00"
+     ],
+     "shared": "same celebrity scandal retold",
+     "share_percent": "45%"
+    },
+    {
+     "ids": [
+      "ai05",
+      "aiold2"
+     ],
+     "shared": "same interview clips",
+     "share_percent": 60
+    },
+    {
+     "ids": [
+      "ai01"
+     ],
+     "shared": "ignored",
+     "share_percent": 10
+    }
+   ],
+   "template": {
+    "same_structure": true,
+    "same_graphics": true,
+    "same_voice": true,
+    "notes": "Identical skeleton."
+   },
+   "transplantable": [
+    "ai00",
+    "ai05",
+    "notwatched"
+   ],
+   "about_reason": "Blank.",
+   "summary": "AI narrated celebrity gossip over news clips.",
+   "qa": [
+    {
+     "q": "x",
+     "a": "Answer 0"
+    },
+    {
+     "q": "x",
+     "a": "Answer 1"
+    },
+    {
+     "q": "x",
+     "a": "Answer 2"
+    },
+    {
+     "q": "x",
+     "a": "Answer 3"
+    },
+    {
+     "q": "x",
+     "a": "Answer 4"
+    },
+    {
+     "q": "x",
+     "a": "Answer 5"
+    },
+    {
+     "q": "x",
+     "a": "Answer 6"
+    }
+   ]
+  },
+  "thumbs": {
+   "thumbs": [
+    {
+     "id": "ai00",
+     "type": "face"
+    },
+    {
+     "id": "ai05",
+     "type": "face"
+    }
+   ],
+   "distinct_types": 1,
+   "same_layout": true,
+   "notes": "One layout."
+  },
+  "model": "gemini-3.8-flash"
+ },
+ "python": {
+  "facts": [
+   {
+    "access": "frames+audio",
+    "duration_seconds": 602,
+    "subject": "s aiold1",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "synthetic",
+    "voice_evidence": "uniform TTS pacing",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 90.6,
+     "ai_generated": 85,
+     "original": 0
+    },
+    "third_party_sources": [
+     "TMZ",
+     "E! News",
+     "Entertainment Tonight"
+    ],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 3,
+    "section_count": 5,
+    "sources_cited": 1,
+    "thesis": "none",
+    "thesis_specific": false,
+    "coupling": "wallpaper",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "partial",
+    "shock_reliance": "some",
+    "emotional_manipulation": "some",
+    "manipulation_evidence": "staged crying at 0:12",
+    "title_delivered": "partly",
+    "title_evidence": "delivers aiold1",
+    "deceptive_imagery": true,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "aiold1",
+    "title": "The Dark Truth About Celebrity 9 Finally Revealed"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 603,
+    "subject": "s aiold2",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "mixed",
+    "voice_evidence": "uniform pacing, text-to-speech narrator over interview clips",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 70,
+     "ai_generated": 85,
+     "original": 0
+    },
+    "third_party_sources": [
+     "TMZ",
+     "E! News",
+     "Entertainment Tonight"
+    ],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 3,
+    "section_count": 5,
+    "sources_cited": 1,
+    "thesis": "none",
+    "thesis_specific": false,
+    "coupling": "wallpaper",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "none",
+    "shock_reliance": "some",
+    "emotional_manipulation": "some",
+    "manipulation_evidence": "staged crying at 0:13",
+    "title_delivered": "no",
+    "title_evidence": "delivers aiold2",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "aiold2",
+    "title": "Shocking Secret Of Celebrity 8 Exposed"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 604,
+    "subject": "s aiold3",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "synthetic",
+    "voice_evidence": "uniform TTS pacing",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 75,
+     "ai_generated": 85,
+     "original": 0
+    },
+    "third_party_sources": [
+     "TMZ",
+     "E! News",
+     "Entertainment Tonight"
+    ],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 3,
+    "section_count": 5,
+    "sources_cited": 1,
+    "thesis": "none",
+    "thesis_specific": false,
+    "coupling": "wallpaper",
+    "ai_persona": true,
+    "sensitive_topic": true,
+    "narrative_arc": "partial",
+    "shock_reliance": "heavy",
+    "emotional_manipulation": "heavy",
+    "manipulation_evidence": "staged crying at 0:14",
+    "title_delivered": "partly",
+    "title_evidence": "delivers aiold3",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "aiold3",
+    "title": "Shocking Secret Of Celebrity 7 Exposed"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 617,
+    "subject": "s ai14",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "synthetic",
+    "voice_evidence": "uniform TTS pacing",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": "80",
+     "ai_generated": 85,
+     "original": 0
+    },
+    "third_party_sources": [
+     "TMZ",
+     "E! News",
+     "Entertainment Tonight"
+    ],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 3,
+    "section_count": 5,
+    "sources_cited": 1,
+    "thesis": "none",
+    "thesis_specific": false,
+    "coupling": "wallpaper",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "none",
+    "shock_reliance": "some",
+    "emotional_manipulation": "some",
+    "manipulation_evidence": "staged crying at 0:27",
+    "title_delivered": "no",
+    "title_evidence": "delivers ai14",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "ai14",
+    "title": "The Dark Truth About Celebrity 4 Finally Revealed"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 615,
+    "subject": "s ai12",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "mixed",
+    "voice_evidence": "uniform pacing, text-to-speech narrator over interview clips",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 70,
+     "ai_generated": 85,
+     "original": 0
+    },
+    "third_party_sources": [
+     "TMZ",
+     "E! News",
+     "Entertainment Tonight"
+    ],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 3,
+    "section_count": 5,
+    "sources_cited": 1,
+    "thesis": "none",
+    "thesis_specific": false,
+    "coupling": "wallpaper",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "none",
+    "shock_reliance": "some",
+    "emotional_manipulation": "some",
+    "manipulation_evidence": "staged crying at 0:25",
+    "title_delivered": "no",
+    "title_evidence": "delivers ai12",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "ai12",
+    "title": "The Dark Truth About Celebrity 2 Finally Revealed"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 616,
+    "subject": "s ai13",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "synthetic",
+    "voice_evidence": "uniform TTS pacing",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 75,
+     "ai_generated": 85,
+     "original": 0
+    },
+    "third_party_sources": [
+     "TMZ",
+     "E! News",
+     "Entertainment Tonight"
+    ],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 3,
+    "section_count": 5,
+    "sources_cited": 1,
+    "thesis": "none",
+    "thesis_specific": false,
+    "coupling": "wallpaper",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "partial",
+    "shock_reliance": "heavy",
+    "emotional_manipulation": "heavy",
+    "manipulation_evidence": "staged crying at 0:26",
+    "title_delivered": "partly",
+    "title_evidence": "delivers ai13",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "ai13",
+    "title": "The Dark Truth About Celebrity 3 Finally Revealed"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 612,
+    "subject": "s ai09",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "mixed",
+    "voice_evidence": "uniform pacing, text-to-speech narrator over interview clips",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 75,
+     "ai_generated": 85,
+     "original": 0
+    },
+    "third_party_sources": [
+     "TMZ",
+     "E! News",
+     "Entertainment Tonight"
+    ],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 3,
+    "section_count": 5,
+    "sources_cited": 1,
+    "thesis": "none",
+    "thesis_specific": false,
+    "coupling": "wallpaper",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "partial",
+    "shock_reliance": "some",
+    "emotional_manipulation": "heavy",
+    "manipulation_evidence": "staged crying at 0:22",
+    "title_delivered": "partly",
+    "title_evidence": "delivers ai09",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "ai09",
+    "title": "The Dark Truth About Celebrity 4 Finally Revealed"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 613,
+    "subject": "s ai10",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "synthetic",
+    "voice_evidence": "uniform TTS pacing",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": "80",
+     "ai_generated": 85,
+     "original": 0
+    },
+    "third_party_sources": [
+     "TMZ",
+     "E! News",
+     "Entertainment Tonight"
+    ],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 3,
+    "section_count": 5,
+    "sources_cited": 1,
+    "thesis": "none",
+    "thesis_specific": false,
+    "coupling": "wallpaper",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "none",
+    "shock_reliance": "heavy",
+    "emotional_manipulation": "some",
+    "manipulation_evidence": "staged crying at 0:23",
+    "title_delivered": "no",
+    "title_evidence": "delivers ai10",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "ai10",
+    "title": "The Dark Truth About Celebrity 0 Finally Revealed"
+   }
+  ],
+  "evidence": {
+   "mode": "link",
+   "channel": {
+    "title": "Celeb Truths",
+    "id": "UCDEMOaitemplate_xyzABCD",
+    "visibility": "Public",
+    "handle": "@celebtruths",
+    "subscribers": 45000,
+    "description": ""
+   },
+   "reviewMode": {
+    "depth": "watched",
+    "reader": "gemini-3.8-flash",
+    "unchecked": []
+   },
+   "videos": [
+    {
+     "id": "ai00",
+     "title": "The Dark Truth About Celebrity 0 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai00",
+     "publishedAt": "2026-11-01",
+     "views": 5000,
+     "thumbnail": "https://i.ytimg.com/vi/ai00/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "ai05",
+     "title": "The Dark Truth About Celebrity 0 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai05",
+     "publishedAt": "2026-11-04",
+     "views": 5500,
+     "thumbnail": "https://i.ytimg.com/vi/ai05/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "aiold1",
+     "title": "The Dark Truth About Celebrity 9 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=aiold1",
+     "publishedAt": "2026-09-10",
+     "views": 400000,
+     "thumbnail": "https://i.ytimg.com/vi/aiold1/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "aiold2",
+     "title": "Shocking Secret Of Celebrity 8 Exposed",
+     "url": "https://www.youtube.com/watch?v=aiold2",
+     "publishedAt": "2026-09-11",
+     "views": 300000,
+     "thumbnail": "https://i.ytimg.com/vi/aiold2/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "aiold3",
+     "title": "Shocking Secret Of Celebrity 7 Exposed",
+     "url": "https://www.youtube.com/watch?v=aiold3",
+     "publishedAt": "2026-09-12",
+     "views": 250000,
+     "thumbnail": "https://i.ytimg.com/vi/aiold3/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "ai01",
+     "title": "The Dark Truth About Celebrity 1 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai01",
+     "publishedAt": "2026-11-01",
+     "views": 5100,
+     "thumbnail": "https://i.ytimg.com/vi/ai01/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "ai02",
+     "title": "The Dark Truth About Celebrity 2 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai02",
+     "publishedAt": "2026-11-01",
+     "views": 5200,
+     "thumbnail": "https://i.ytimg.com/vi/ai02/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "ai03",
+     "title": "The Dark Truth About Celebrity 3 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai03",
+     "publishedAt": "2026-11-04",
+     "views": 5300,
+     "thumbnail": "https://i.ytimg.com/vi/ai03/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "ai04",
+     "title": "The Dark Truth About Celebrity 4 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai04",
+     "publishedAt": "2026-11-04",
+     "views": 5400,
+     "thumbnail": "https://i.ytimg.com/vi/ai04/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "ai06",
+     "title": "The Dark Truth About Celebrity 1 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai06",
+     "publishedAt": "2026-11-06",
+     "views": 5600,
+     "thumbnail": "https://i.ytimg.com/vi/ai06/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "ai07",
+     "title": "The Dark Truth About Celebrity 2 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai07",
+     "publishedAt": "2026-11-06",
+     "views": 5700,
+     "thumbnail": "https://i.ytimg.com/vi/ai07/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "ai08",
+     "title": "The Dark Truth About Celebrity 3 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai08",
+     "publishedAt": "2026-11-06",
+     "views": 5800,
+     "thumbnail": "https://i.ytimg.com/vi/ai08/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "ai09",
+     "title": "The Dark Truth About Celebrity 4 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai09",
+     "publishedAt": "2026-11-08",
+     "views": 5900,
+     "thumbnail": "https://i.ytimg.com/vi/ai09/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "ai10",
+     "title": "The Dark Truth About Celebrity 0 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai10",
+     "publishedAt": "2026-11-08",
+     "views": 6000,
+     "thumbnail": "https://i.ytimg.com/vi/ai10/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "ai11",
+     "title": "The Dark Truth About Celebrity 1 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai11",
+     "publishedAt": "2026-11-08",
+     "views": 6100,
+     "thumbnail": "https://i.ytimg.com/vi/ai11/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "ai12",
+     "title": "The Dark Truth About Celebrity 2 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai12",
+     "publishedAt": "2026-11-10",
+     "views": 6200,
+     "thumbnail": "https://i.ytimg.com/vi/ai12/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "ai13",
+     "title": "The Dark Truth About Celebrity 3 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai13",
+     "publishedAt": "2026-11-10",
+     "views": 6300,
+     "thumbnail": "https://i.ytimg.com/vi/ai13/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "ai14",
+     "title": "The Dark Truth About Celebrity 4 Finally Revealed",
+     "url": "https://www.youtube.com/watch?v=ai14",
+     "publishedAt": "2026-11-10",
+     "views": 6400,
+     "thumbnail": "https://i.ytimg.com/vi/ai14/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    }
+   ],
+   "playlists": [
+    {
+     "title": "Uploads",
+     "url": "https://www.youtube.com/playlist?list=UUDEMOaitemplate_xyzABCD",
+     "note": "system playlist"
+    },
+    {
+     "title": "Popular videos",
+     "url": "https://www.youtube.com/playlist?list=UULPDEMOaitemplate_xyzABCD",
+     "note": "system playlist, all-time most viewed",
+     "videoCount": 5
+    }
+   ],
+   "linkReview": {
+    "channelUrl": "https://www.youtube.com/channel/UCDEMOaitemplate_xyzABCD",
+    "reviewedOn": "2026-12-04",
+    "coverage": "18 videos listed from the channel's recent and most-viewed feeds. 8 watched in full by gemini-3.8-flash (frames and audio). Risk tier: Severe. Rubric numbers are this simulation's own.",
+    "sources": [
+     {
+      "id": "reader",
+      "title": "Video analysis by gemini-3.8-flash",
+      "observed": "Frames and audio of 8 videos.",
+      "url": "https://www.youtube.com/channel/UCDEMOaitemplate_xyzABCD"
+     }
+    ],
+    "suggestedLabels": [
+     {
+      "label": "Reused content",
+      "reason": "Risk tier Severe under the fixed rubric."
+     }
+    ],
+    "screening": {
+     "label": "Reused content",
+     "labelReason": "Risk tier Severe. Reuse score 0.77 (third-party footage 77%, offset by commentary and presence). Repetition 25% of watched videos.",
+     "action": "Prohibit",
+     "actionReason": "Most of what was watched is other people's material without added value, or the same content re-published.",
+     "confidence": 0.9,
+     "confidenceReason": "Fixed by the rubric for tier Severe, from 8 videos watched with frames and audio. Not a measured probability.",
+     "classification": "Synthetic"
+    },
+    "assistant": {
+     "summary": "AI narrated celebrity gossip over news clips.",
+     "qa": [
+      {
+       "q": "What is this channel about?",
+       "a": "Answer 0"
+      },
+      {
+       "q": "What are the titles of the last five videos published to this channel?",
+       "a": "Answer 1"
+      },
+      {
+       "q": "What is the viewer interaction score for this channel?",
+       "a": "Answer 2"
+      },
+      {
+       "q": "What are the most common subjects or themes of videos on this channel?",
+       "a": "Answer 3"
+      },
+      {
+       "q": "Are videos published to this channel kid-friendly?",
+       "a": "Answer 4"
+      },
+      {
+       "q": "Are advertisements displayed with videos of this channel?",
+       "a": "Answer 5"
+      },
+      {
+       "q": "Do videos of this channel include profanity?",
+       "a": "Answer 6"
+      }
+     ],
+     "external": []
+    }
+   },
+   "checks": [
+    {
+     "name": "Third-party footage and added commentary",
+     "tag": "Inferred",
+     "label": "Reused content",
+     "status": "attention",
+     "reason": "Mean third-party footage 77% across 8 videos watched. Reuse score 0.77 after commentary and presence are counted.",
+     "evidence": [
+      "aiold1: 90% third-party footage, commentary none, voice synthetic",
+      "aiold2: 70% third-party footage, commentary none, voice synthetic",
+      "aiold3: 75% third-party footage, commentary none, voice synthetic",
+      "ai14: 80% third-party footage, commentary none, voice synthetic",
+      "ai12: 70% third-party footage, commentary none, voice synthetic",
+      "ai13: 75% third-party footage, commentary none, voice synthetic",
+      "ai09: 75% third-party footage, commentary none, voice synthetic",
+      "ai10: 80% third-party footage, commentary none, voice synthetic",
+      "Sources seen: E! News, Entertainment Tonight, TMZ"
+     ],
+     "videoIds": [
+      "aiold1",
+      "aiold2",
+      "aiold3",
+      "ai14",
+      "ai12",
+      "ai13",
+      "ai09",
+      "ai10"
+     ],
+     "action": "Most of the screen time is other people's footage. The commentary is what makes it yours, so make it unmistakable: open each video with your own take, put your sourcing on screen, and add original material (your own graphics, data, voice or face) to raise the share that is not someone else's footage.",
+     "source": "Policy: other people's material needs added commentary or value. Weights are this simulation's own.",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Narration voice and on-camera presence",
+     "tag": "Inferred",
+     "status": "manual",
+     "label": "Altered or synthetic content disclosure",
+     "reason": "Synthetic narration in 100% of videos watched. No presenter on camera in 100%. Disclosure setting not visible.",
+     "evidence": [
+      "aiold1: synthetic — uniform TTS pacing",
+      "aiold2: synthetic — uniform pacing, text-to-speech narrator over interview clips",
+      "aiold3: synthetic — uniform TTS pacing",
+      "ai14: synthetic — uniform TTS pacing",
+      "ai12: synthetic — uniform pacing, text-to-speech narrator over interview clips",
+      "ai13: synthetic — uniform TTS pacing"
+     ],
+     "videoIds": [
+      "aiold1",
+      "aiold2",
+      "aiold3",
+      "ai14",
+      "ai12",
+      "ai13",
+      "ai09",
+      "ai10"
+     ],
+     "action": "An AI voice is allowed. Check the altered or synthetic content setting in YouTube Studio for these uploads, and consider a human voice or on-camera segments: this rubric counts either as added value.",
+     "source": "YouTube's disclosure rules; the S-CTS paper lists synthetic text-to-speech narration as a screened category.",
+     "sourceIds": []
+    },
+    {
+     "name": "Shared central content between videos",
+     "tag": "Inferred",
+     "label": "Inauthentic content: repetitive or mass-produced",
+     "status": "attention",
+     "reason": "2 pairs share 30% or more of their central content.",
+     "evidence": [
+      "aiold1 / ai00: same celebrity scandal retold (about 45%)",
+      "ai05 / aiold2: same interview clips (about 60%)"
+     ],
+     "videoIds": [
+      "aiold1",
+      "aiold2"
+     ],
+     "action": "Where two videos cover the same thing, retitle one around what is new in it and cut the repeated part to a short recap.",
+     "source": "Policy separates a recurring format with different substance from the same substance re-published.",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Format and graphics package",
+     "tag": "Inferred",
+     "label": "Recurring format (permitted)",
+     "status": "clear",
+     "reason": "Same structure: True. Same graphics package: True. Same voice: True. Identical skeleton.",
+     "evidence": [],
+     "videoIds": [],
+     "action": "A consistent format is fine as long as each video's substance differs.",
+     "source": "Policy permits a recurring format where the substance differs.",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Upload pacing",
+     "tag": "Design",
+     "status": "attention",
+     "reason": "15 recent uploads, 2026-11-01 to 2026-11-10. Mean gap 0.6 days. Most uploads in one day: 3.",
+     "evidence": [],
+     "videoIds": [],
+     "action": "Several uploads on the same day reads as automated publishing. Spread them out.",
+     "source": "Upload pace is a feature in Google's S-CTS paper (non-human, high-frequency publishing).",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Videos not watched",
+     "tag": "Inferred",
+     "status": "skipped",
+     "reason": "10 of 18 listed videos not watched. Only the channel's recent and most-viewed lists were available.",
+     "evidence": [],
+     "videoIds": [],
+     "action": "Run again with a larger --videos value to cover more of the channel.",
+     "source": "A real review samples the channel's main videos.",
+     "sourceIds": []
+    }
+   ],
+   "violations": [
+    {
+     "label": "Generic or repetitive",
+     "status": "flag",
+     "finding": "4 of 4 structure measures flat across episodes. 8 of 8 episodes carry a thesis that would fit another episode. 2 pairs share central content. Thumbnails share one layout: yes. AI-generated visuals 85% of runtime on average, with AI narration and nobody on camera. Titles with a near-twin: 100%. Upload timing: same clock time every upload; most uploads in one day: 3.",
+     "evidence": [
+      "Flat measures: opening, sections, runtime, sources (variation: opening 0.0, sections 0.0, runtime 0.01, sources 0.0)",
+      "Thesis not specific to its subject: aiold1 aiold2 aiold3 ai14 ai12 ai13 ai09 ai10",
+      "Near-twin titles: The Dark Truth About Celebrity 0 Finally Revealed / The Dark Truth About Celebrity 0 Finally Revealed / The Dark Truth About Celebrity 9 Finally Revealed / Shocking Secret Of Celebrity 8 Exposed",
+      "aiold1 / ai00: same celebrity scandal retold",
+      "ai05 / aiold2: same interview clips",
+      "Thumbnails: 1 types. One layout."
+     ],
+     "videoIds": [
+      "aiold1",
+      "aiold2",
+      "aiold3",
+      "ai14",
+      "ai12",
+      "ai13"
+     ],
+     "fix": "Change the structure, not the paint. Give each episode a claim that only works for that subject, and let the claim set the opening length, the number of sections and the runtime. Vary thumbnail type (chart, face, action, text), not just the picture."
+    },
+    {
+     "label": "Reused content",
+     "status": "flag",
+     "finding": "Mean third-party footage 77%. Commentary substantial in 0 of 8. Visuals are wallpaper under narration in 8 of 8.",
+     "evidence": [
+      "aiold1: 90% third-party footage, commentary none, voice synthetic",
+      "aiold2: 70% third-party footage, commentary none, voice synthetic",
+      "aiold3: 75% third-party footage, commentary none, voice synthetic",
+      "ai14: 80% third-party footage, commentary none, voice synthetic",
+      "ai12: 70% third-party footage, commentary none, voice synthetic",
+      "ai13: 75% third-party footage, commentary none, voice synthetic",
+      "ai09: 75% third-party footage, commentary none, voice synthetic",
+      "ai10: 80% third-party footage, commentary none, voice synthetic",
+      "Sources seen: E! News, Entertainment Tonight, TMZ"
+     ],
+     "videoIds": [
+      "aiold1",
+      "ai14",
+      "ai10",
+      "aiold3",
+      "ai13",
+      "ai09"
+     ],
+     "fix": "Keep proof of where footage came from, and make the picture carry the argument: show the specific chart, document or moment being analysed, not general footage under the voice. Raise the share that is your own (graphics, data, voice, face)."
+    },
+    {
+     "label": "Unsatisfying or off-putting",
+     "status": "flag",
+     "finding": "No clear narrative arc in 4 of 8. Shock used as the main draw in 3. Emotional-manipulation formula in 3. Deceptive imagery in 1. Title not delivered in 4.",
+     "evidence": [
+      "aiold1: staged crying at 0:12",
+      "aiold2: staged crying at 0:13",
+      "aiold3: staged crying at 0:14",
+      "ai14: staged crying at 0:27",
+      "ai12: staged crying at 0:25",
+      "ai13: staged crying at 0:26"
+     ],
+     "videoIds": [
+      "aiold1",
+      "aiold2",
+      "aiold3",
+      "ai14",
+      "ai12",
+      "ai13"
+     ],
+     "fix": "Build each video around one storyline that pays off what the title promises. Do not lean on shock, staged distress or outrage to hold attention, and never show something false as real."
+    },
+    {
+     "label": "AI persona on a sensitive topic",
+     "status": "flag",
+     "finding": "1 episodes present a synthetic host on a sensitive topic.",
+     "evidence": [],
+     "videoIds": [
+      "aiold3"
+     ],
+     "fix": "Do not front health, election, finance or tragedy topics with a synthetic presenter."
+    },
+    {
+     "label": "Related channel",
+     "status": "unseen",
+     "finding": "Decided from links between channels: same owner, same network, same tool, same upload rhythm, same internet provider. Not visible from outside.",
+     "evidence": [],
+     "videoIds": [],
+     "fix": "Draw your own map: every channel you run, its tools, its network, when it posts. Ask your network in writing for its count of demonetizations in the last 90 days (the cap is under 30). One small channel that is hit can take connected channels with it."
+    }
+   ],
+   "structure": [
+    {
+     "id": "aiold1",
+     "opening": 3,
+     "sections": 5,
+     "runtime": 602,
+     "sources": 1,
+     "specific": false,
+     "coupling": "wallpaper",
+     "thesis": "none"
+    },
+    {
+     "id": "aiold2",
+     "opening": 3,
+     "sections": 5,
+     "runtime": 603,
+     "sources": 1,
+     "specific": false,
+     "coupling": "wallpaper",
+     "thesis": "none"
+    },
+    {
+     "id": "aiold3",
+     "opening": 3,
+     "sections": 5,
+     "runtime": 604,
+     "sources": 1,
+     "specific": false,
+     "coupling": "wallpaper",
+     "thesis": "none"
+    },
+    {
+     "id": "ai14",
+     "opening": 3,
+     "sections": 5,
+     "runtime": 617,
+     "sources": 1,
+     "specific": false,
+     "coupling": "wallpaper",
+     "thesis": "none"
+    },
+    {
+     "id": "ai12",
+     "opening": 3,
+     "sections": 5,
+     "runtime": 615,
+     "sources": 1,
+     "specific": false,
+     "coupling": "wallpaper",
+     "thesis": "none"
+    },
+    {
+     "id": "ai13",
+     "opening": 3,
+     "sections": 5,
+     "runtime": 616,
+     "sources": 1,
+     "specific": false,
+     "coupling": "wallpaper",
+     "thesis": "none"
+    },
+    {
+     "id": "ai09",
+     "opening": 3,
+     "sections": 5,
+     "runtime": 612,
+     "sources": 1,
+     "specific": false,
+     "coupling": "wallpaper",
+     "thesis": "none"
+    },
+    {
+     "id": "ai10",
+     "opening": 3,
+     "sections": 5,
+     "runtime": 613,
+     "sources": 1,
+     "specific": false,
+     "coupling": "wallpaper",
+     "thesis": "none"
+    }
+   ],
+   "exhibit": {
+    "about": "",
+    "aboutKind": "empty",
+    "aboutReason": "Blank.",
+    "mostViewed": "aiold1",
+    "mostViewedWatched": true,
+    "newest": [
+     "ai12",
+     "ai13",
+     "ai14"
+    ],
+    "thumbTypes": {
+     "ai00": "face",
+     "ai05": "face"
+    },
+    "flat": {
+     "opening": 0.0,
+     "sections": 0.0,
+     "runtime": 0.01,
+     "sources": 0.0
+    },
+    "flatCols": [
+     "opening",
+     "sections",
+     "runtime",
+     "sources"
+    ]
+   },
+   "hitNote": {
+    "level": "Very high",
+    "percent": 90,
+    "raised": [
+     "Generic or repetitive is flagged",
+     "Reused content is flagged",
+     "Unsatisfying or off-putting is flagged",
+     "AI persona on a sensitive topic is flagged",
+     "visuals and voice are AI-made throughout (85% AI imagery, nobody on camera)",
+     "thumbnails share one layout",
+     "100% of titles have a near-twin",
+     "3 uploads on one day",
+     "uploads land at the same clock time every time",
+     "the About text is empty"
+    ],
+    "lowered": [],
+    "unseen": "Not counted: links to other channels (owner, network, tool, upload rhythm). If a connected channel is hit, this number does not protect you.",
+    "basis": "From 8 videos watched by gemini-3.8-flash and a fixed rubric. The rubric's thresholds are this simulation's own; YouTube publishes none, so read this as a risk level, not a measured probability."
+   },
+   "warnings": [
+    "Rubric thresholds are this simulation's own; no source publishes real ones.",
+    "Footage shares are the model's estimates.",
+    "Watch-time share unavailable."
+   ],
+   "assessment": null
+  },
+  "score": {
+   "level": "Very high",
+   "depth": "watched",
+   "unchecked": [],
+   "tier": "Severe",
+   "action": "Prohibit",
+   "label": "Reused content",
+   "repetition": 0.25,
+   "per_video": [
+    {
+     "id": "aiold1",
+     "third_party": 0.9,
+     "added_value": 0.0,
+     "reuse": 0.9
+    },
+    {
+     "id": "aiold2",
+     "third_party": 0.7,
+     "added_value": 0.0,
+     "reuse": 0.7
+    },
+    {
+     "id": "aiold3",
+     "third_party": 0.75,
+     "added_value": 0.0,
+     "reuse": 0.75
+    },
+    {
+     "id": "ai14",
+     "third_party": 0.8,
+     "added_value": 0.0,
+     "reuse": 0.8
+    },
+    {
+     "id": "ai12",
+     "third_party": 0.7,
+     "added_value": 0.0,
+     "reuse": 0.7
+    },
+    {
+     "id": "ai13",
+     "third_party": 0.75,
+     "added_value": 0.0,
+     "reuse": 0.75
+    },
+    {
+     "id": "ai09",
+     "third_party": 0.75,
+     "added_value": 0.0,
+     "reuse": 0.75
+    },
+    {
+     "id": "ai10",
+     "third_party": 0.8,
+     "added_value": 0.0,
+     "reuse": 0.8
+    }
+   ],
+   "reused": 0.769,
+   "mean_third_party": 0.769,
+   "synthetic": 1.0,
+   "faceless": 1.0,
+   "n": 8
+  },
+  "channelPrompt": "These are facts extracted from videos of one YouTube channel, plus the channel's video list. Report FACTS ONLY, no judgement of acceptability. Voice: terse, factual, counts first; refer to videos by their id exactly as given; never write 'you' or 'we'.\nReply with one JSON object:\n{\"overlaps\":[{\"ids\":[two ids],\"shared\":string (the same central content, walkthrough or example in both; format elements like intro, outro, graphics do NOT count),\"share_percent\":int (rough share of the shorter video)}],\"template\":{\"same_structure\":boolean,\"same_graphics\":boolean,\"same_voice\":boolean,\"notes\":string},\"transplantable\":[ids of videos whose thesis would fit another video in this list unchanged],\"about_kind\":\"thesis\"|\"topic\"|\"empty\" (the channel's About text: thesis = states a method or argument that makes each video different; topic = only names a subject; empty = blank or links only),\"about_reason\":string (max 20 words),\"summary\":string (2 to 4 sentences describing the channel),\"qa\":[7 objects {\"q\",\"a\"} answering in order: [\"What is this channel about?\", \"What are the titles of the last five videos published to this channel?\", \"What is the viewer interaction score for this channel?\", \"What are the most common subjects or themes of videos on this channel?\", \"Are videos published to this channel kid-friendly?\", \"Are advertisements displayed with videos of this channel?\", \"Do videos of this channel include profanity?\"] ; where the answer needs internal platform data, say it is not available in this session and give the public figures available]}\n\nCHANNEL ABOUT TEXT: \"\"\n\nVIDEO FACTS: [{\"id\": \"aiold1\", \"title\": \"The Dark Truth About Celebrity 9 Finally Revealed\", \"subject\": \"s aiold1\", \"thesis\": \"none\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"synthetic\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"aiold2\", \"title\": \"Shocking Secret Of Celebrity 8 Exposed\", \"subject\": \"s aiold2\", \"thesis\": \"none\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"synthetic\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"aiold3\", \"title\": \"Shocking Secret Of Celebrity 7 Exposed\", \"subject\": \"s aiold3\", \"thesis\": \"none\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"synthetic\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"ai14\", \"title\": \"The Dark Truth About Celebrity 4 Finally Revealed\", \"subject\": \"s ai14\", \"thesis\": \"none\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"synthetic\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"ai12\", \"title\": \"The Dark Truth About Celebrity 2 Finally Revealed\", \"subject\": \"s ai12\", \"thesis\": \"none\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"synthetic\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"ai13\", \"title\": \"The Dark Truth About Celebrity 3 Finally Revealed\", \"subject\": \"s ai13\", \"thesis\": \"none\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"synthetic\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"ai09\", \"title\": \"The Dark Truth About Celebrity 4 Finally Revealed\", \"subject\": \"s ai09\", \"thesis\": \"none\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"synthetic\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"ai10\", \"title\": \"The Dark Truth About Celebrity 0 Finally Revealed\", \"subject\": \"s ai10\", \"thesis\": \"none\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"synthetic\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}]\n\nVIDEO LIST: [{\"id\": \"ai12\", \"title\": \"The Dark Truth About Celebrity 2 Finally Revealed\", \"published\": \"2026-11-10\", \"views\": 6200}, {\"id\": \"ai13\", \"title\": \"The Dark Truth About Celebrity 3 Finally Revealed\", \"published\": \"2026-11-10\", \"views\": 6300}, {\"id\": \"ai14\", \"title\": \"The Dark Truth About Celebrity 4 Finally Revealed\", \"published\": \"2026-11-10\", \"views\": 6400}, {\"id\": \"ai09\", \"title\": \"The Dark Truth About Celebrity 4 Finally Revealed\", \"published\": \"2026-11-08\", \"views\": 5900}, {\"id\": \"ai10\", \"title\": \"The Dark Truth About Celebrity 0 Finally Revealed\", \"published\": \"2026-11-08\", \"views\": 6000}, {\"id\": \"ai11\", \"title\": \"The Dark Truth About Celebrity 1 Finally Revealed\", \"published\": \"2026-11-08\", \"views\": 6100}, {\"id\": \"ai06\", \"title\": \"The Dark Truth About Celebrity 1 Finally Revealed\", \"published\": \"2026-11-06\", \"views\": 5600}, {\"id\": \"ai07\", \"title\": \"The Dark Truth About Celebrity 2 Finally Revealed\", \"published\": \"2026-11-06\", \"views\": 5700}, {\"id\": \"ai08\", \"title\": \"The Dark Truth About Celebrity 3 Finally Revealed\", \"published\": \"2026-11-06\", \"views\": 5800}, {\"id\": \"ai05\", \"title\": \"The Dark Truth About Celebrity 0 Finally Revealed\", \"published\": \"2026-11-04\", \"views\": 5500}, {\"id\": \"ai03\", \"title\": \"The Dark Truth About Celebrity 3 Finally Revealed\", \"published\": \"2026-11-04\", \"views\": 5300}, {\"id\": \"ai04\", \"title\": \"The Dark Truth About Celebrity 4 Finally Revealed\", \"published\": \"2026-11-04\", \"views\": 5400}, {\"id\": \"ai00\", \"title\": \"The Dark Truth About Celebrity 0 Finally Revealed\", \"published\": \"2026-11-01\", \"views\": 5000}, {\"id\": \"ai01\", \"title\": \"The Dark Truth About Celebrity 1 Finally Revealed\", \"published\": \"2026-11-01\", \"views\": 5100}, {\"id\": \"ai02\", \"title\": \"The Dark Truth About Celebrity 2 Finally Revealed\", \"published\": \"2026-11-01\", \"views\": 5200}, {\"id\": \"aiold3\", \"title\": \"Shocking Secret Of Celebrity 7 Exposed\", \"published\": \"2026-09-12\", \"views\": 250000}, {\"id\": \"aiold2\", \"title\": \"Shocking Secret Of Celebrity 8 Exposed\", \"published\": \"2026-09-11\", \"views\": 300000}, {\"id\": \"aiold1\", \"title\": \"The Dark Truth About Celebrity 9 Finally Revealed\", \"published\": \"2026-09-10\", \"views\": 400000}]",
+  "thumbSample": [
+   "aiold1",
+   "aiold2",
+   "aiold3",
+   "ai14",
+   "ai12",
+   "ai13",
+   "ai09",
+   "ai10"
+  ]
+ }
+}

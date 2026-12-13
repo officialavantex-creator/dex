@@ -1,0 +1,1081 @@
+{
+ "input": {
+  "cid": "UCDEMOmixed_channel_0001",
+  "channelTitle": "Transit Notes",
+  "about": null,
+  "channelJson": null,
+  "recent": [
+   {
+    "id": "mx00",
+    "title": "Budget airline economics explained",
+    "publishedAt": "2026-11-20",
+    "publishedFull": "2026-11-20T09:00:00+00:00",
+    "description": "",
+    "views": 5000
+   },
+   {
+    "id": "mx01",
+    "title": "Why trains beat planes in Europe",
+    "publishedAt": "2026-11-20",
+    "publishedFull": "2026-11-20T18:30:00+00:00",
+    "description": "",
+    "views": 5000
+   },
+   {
+    "id": "mx02",
+    "title": "The cargo ship that blocked a canal",
+    "publishedAt": "2026-11-12",
+    "publishedFull": "2026-11-12T11:11:00+00:00",
+    "description": "",
+    "views": 7000
+   },
+   {
+    "id": "mx03",
+    "title": "Inside a container port at night",
+    "publishedAt": "2026-11-05",
+    "publishedFull": "2026-11-05T07:45:00+00:00",
+    "description": "",
+    "views": 7000
+   },
+   {
+    "id": "mx04",
+    "title": "How pilots train for engine failure",
+    "publishedAt": "2026-10-29",
+    "publishedFull": "2026-10-29T20:00:00+00:00",
+    "description": "",
+    "views": 2000
+   },
+   {
+    "id": "mx05",
+    "title": "A bus route that pays for itself",
+    "publishedAt": "2026-10-22",
+    "publishedFull": "2026-10-22T13:05:00+00:00",
+    "description": "",
+    "views": 9000
+   },
+   {
+    "id": "mx06",
+    "title": "What happened to the supersonic dream",
+    "publishedAt": "2026-10-15",
+    "publishedFull": "2026-10-15T16:40:00+00:00",
+    "description": "",
+    "views": 3000
+   }
+  ],
+  "popular": [
+   {
+    "id": "mx05",
+    "title": "A bus route that pays for itself",
+    "publishedAt": "2026-10-22",
+    "publishedFull": "2026-10-22T13:05:00+00:00",
+    "description": "",
+    "views": 9000
+   },
+   {
+    "id": "mxold1",
+    "title": "The airport built for nobody",
+    "publishedAt": "2025-12-01",
+    "publishedFull": "2025-12-01T10:00:00+00:00",
+    "description": "",
+    "views": 9000
+   },
+   {
+    "id": "mxold2",
+    "title": "Night trains are back",
+    "publishedAt": "2025-11-01",
+    "publishedFull": "2025-11-01T10:00:00+00:00",
+    "description": "",
+    "views": 9000
+   },
+   {
+    "id": "mxold3",
+    "title": "Ferries of the fjords",
+    "publishedAt": "2025-10-01",
+    "publishedFull": "2025-10-01T10:00:00+00:00",
+    "description": "",
+    "views": 100
+   }
+  ],
+  "chan": {
+   "overlaps": [
+    {
+     "ids": [
+      "mx02",
+      "zzoutside"
+     ],
+     "shared": "the canal blockage",
+     "share_percent": 35
+    }
+   ],
+   "template": {
+    "same_structure": true,
+    "same_graphics": false,
+    "notes": "Partly shared look."
+   },
+   "transplantable": [
+    "mx04"
+   ]
+  },
+  "thumbs": null,
+  "model": "gemini-3.8-flash"
+ },
+ "python": {
+  "facts": [
+   {
+    "access": "frames+audio",
+    "duration_seconds": 1200,
+    "subject": "s mx05",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "mixed",
+    "voice_evidence": "host plus some synthetic segments",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 25,
+     "ai_generated": 50
+    },
+    "third_party_sources": [],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 10,
+    "section_count": 4,
+    "sources_cited": 0,
+    "thesis": "Claim about mx05",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "partly",
+    "title_evidence": "delivers mx05",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "mx05",
+    "title": "A bus route that pays for itself"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 500,
+    "subject": "s mxold1",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "mixed",
+    "voice_evidence": "host plus some synthetic segments",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 0,
+     "ai_generated": 10
+    },
+    "third_party_sources": [],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 0,
+    "section_count": 4,
+    "sources_cited": 0,
+    "thesis": "Claim about mxold1",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "yes",
+    "title_evidence": "delivers mxold1",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "mxold1",
+    "title": "The airport built for nobody"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 900,
+    "subject": "s mxold2",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "mixed",
+    "voice_evidence": "host plus some synthetic segments",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 0,
+     "ai_generated": 33.7
+    },
+    "third_party_sources": [],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 12,
+    "section_count": 4,
+    "sources_cited": 0,
+    "thesis": "Claim about mxold2",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "partial",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "partly",
+    "title_evidence": "delivers mxold2",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "mxold2",
+    "title": "Night trains are back"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 700,
+    "subject": "s mx02",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "mixed",
+    "voice_evidence": "host plus some synthetic segments",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 0,
+     "ai_generated": 0
+    },
+    "third_party_sources": [],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 10,
+    "section_count": 5,
+    "sources_cited": 3,
+    "thesis": "Claim about mx02",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "yes",
+    "title_evidence": "delivers mx02",
+    "deceptive_imagery": true,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "mx02",
+    "title": "The cargo ship that blocked a canal"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 500,
+    "subject": "s mx00",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "mixed",
+    "voice_evidence": "host plus some synthetic segments",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 0,
+     "ai_generated": 10
+    },
+    "third_party_sources": [],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 10,
+    "section_count": 4,
+    "sources_cited": 0,
+    "thesis": "Claim about mx00",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "yes",
+    "title_evidence": "delivers mx00",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "mx00",
+    "title": "Budget airline economics explained"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 900,
+    "subject": "s mx01",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice_evidence": "host plus some synthetic segments",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 0,
+     "ai_generated": 33.7
+    },
+    "third_party_sources": [],
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 11,
+    "section_count": 4,
+    "sources_cited": 0,
+    "thesis": "Claim about mx01",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "partial",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "partly",
+    "title_evidence": "delivers mx01",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "mx01",
+    "title": "Why trains beat planes in Europe"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 1200,
+    "subject": "s mx03",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "mixed",
+    "voice_evidence": "host plus some synthetic segments",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 0,
+     "ai_generated": 50
+    },
+    "third_party_sources": [],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 0,
+    "section_count": 4,
+    "sources_cited": 0,
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "partly",
+    "title_evidence": "delivers mx03",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "mx03",
+    "title": "Inside a container port at night"
+   },
+   {
+    "access": "frames+audio",
+    "duration_seconds": 500,
+    "subject": "s mx04",
+    "central_points": [
+     "a",
+     "b",
+     "c"
+    ],
+    "voice": "mixed",
+    "voice_evidence": "host plus some synthetic segments",
+    "on_camera": false,
+    "presence_evidence": "host at desk",
+    "footage": {
+     "third_party": 25,
+     "ai_generated": 10
+    },
+    "third_party_sources": [],
+    "commentary": "none",
+    "commentary_evidence": [
+     "q1",
+     "q2"
+    ],
+    "cold_open_seconds": 12,
+    "section_count": 4,
+    "sources_cited": 0,
+    "thesis": "Claim about mx04",
+    "thesis_specific": true,
+    "coupling": "argument",
+    "ai_persona": false,
+    "sensitive_topic": false,
+    "narrative_arc": "clear",
+    "shock_reliance": "none",
+    "emotional_manipulation": "none",
+    "manipulation_evidence": "none",
+    "title_delivered": "yes",
+    "title_evidence": "delivers mx04",
+    "deceptive_imagery": false,
+    "intro": "cold open",
+    "outro": "end card",
+    "graphics_package": "blue cards",
+    "repeated_lines": [],
+    "pitch_seconds": 0,
+    "ai_statements": "none",
+    "profanity": false,
+    "id": "mx04",
+    "title": "How pilots train for engine failure"
+   }
+  ],
+  "evidence": {
+   "mode": "link",
+   "channel": {
+    "title": "Transit Notes",
+    "id": "UCDEMOmixed_channel_0001",
+    "visibility": "Public"
+   },
+   "reviewMode": {
+    "depth": "watched",
+    "reader": "gemini-3.8-flash",
+    "unchecked": []
+   },
+   "videos": [
+    {
+     "id": "mx05",
+     "title": "A bus route that pays for itself",
+     "url": "https://www.youtube.com/watch?v=mx05",
+     "publishedAt": "2026-10-22",
+     "views": 9000,
+     "thumbnail": "https://i.ytimg.com/vi/mx05/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "mxold1",
+     "title": "The airport built for nobody",
+     "url": "https://www.youtube.com/watch?v=mxold1",
+     "publishedAt": "2025-12-01",
+     "views": 9000,
+     "thumbnail": "https://i.ytimg.com/vi/mxold1/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "mxold2",
+     "title": "Night trains are back",
+     "url": "https://www.youtube.com/watch?v=mxold2",
+     "publishedAt": "2025-11-01",
+     "views": 9000,
+     "thumbnail": "https://i.ytimg.com/vi/mxold2/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "mxold3",
+     "title": "Ferries of the fjords",
+     "url": "https://www.youtube.com/watch?v=mxold3",
+     "publishedAt": "2025-10-01",
+     "views": 100,
+     "thumbnail": "https://i.ytimg.com/vi/mxold3/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    },
+    {
+     "id": "mx00",
+     "title": "Budget airline economics explained",
+     "url": "https://www.youtube.com/watch?v=mx00",
+     "publishedAt": "2026-11-20",
+     "views": 5000,
+     "thumbnail": "https://i.ytimg.com/vi/mx00/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "mx01",
+     "title": "Why trains beat planes in Europe",
+     "url": "https://www.youtube.com/watch?v=mx01",
+     "publishedAt": "2026-11-20",
+     "views": 5000,
+     "thumbnail": "https://i.ytimg.com/vi/mx01/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "mx02",
+     "title": "The cargo ship that blocked a canal",
+     "url": "https://www.youtube.com/watch?v=mx02",
+     "publishedAt": "2026-11-12",
+     "views": 7000,
+     "thumbnail": "https://i.ytimg.com/vi/mx02/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "mx03",
+     "title": "Inside a container port at night",
+     "url": "https://www.youtube.com/watch?v=mx03",
+     "publishedAt": "2026-11-05",
+     "views": 7000,
+     "thumbnail": "https://i.ytimg.com/vi/mx03/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "mx04",
+     "title": "How pilots train for engine failure",
+     "url": "https://www.youtube.com/watch?v=mx04",
+     "publishedAt": "2026-10-29",
+     "views": 2000,
+     "thumbnail": "https://i.ytimg.com/vi/mx04/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description",
+      "thumbnail",
+      "transcript"
+     ]
+    },
+    {
+     "id": "mx06",
+     "title": "What happened to the supersonic dream",
+     "url": "https://www.youtube.com/watch?v=mx06",
+     "publishedAt": "2026-10-15",
+     "views": 3000,
+     "thumbnail": "https://i.ytimg.com/vi/mx06/mqdefault.jpg",
+     "inspected": [
+      "title",
+      "description"
+     ]
+    }
+   ],
+   "playlists": [
+    {
+     "title": "Uploads",
+     "url": "https://www.youtube.com/playlist?list=UUDEMOmixed_channel_0001",
+     "note": "system playlist"
+    },
+    {
+     "title": "Popular videos",
+     "url": "https://www.youtube.com/playlist?list=UULPDEMOmixed_channel_0001",
+     "note": "system playlist, all-time most viewed",
+     "videoCount": 4
+    }
+   ],
+   "linkReview": {
+    "channelUrl": "https://www.youtube.com/channel/UCDEMOmixed_channel_0001",
+    "reviewedOn": "2026-12-04",
+    "coverage": "10 videos listed from the channel's recent and most-viewed feeds. 8 watched in full by gemini-3.8-flash (frames and audio). Risk tier: Elevated. Rubric numbers are this simulation's own.",
+    "sources": [
+     {
+      "id": "reader",
+      "title": "Video analysis by gemini-3.8-flash",
+      "observed": "Frames and audio of 8 videos.",
+      "url": "https://www.youtube.com/channel/UCDEMOmixed_channel_0001"
+     }
+    ],
+    "suggestedLabels": [],
+    "screening": {
+     "label": "No policy label",
+     "labelReason": "Risk tier Elevated. Reuse score 0.06 (third-party footage 6%, offset by commentary and presence). Repetition 12% of watched videos.",
+     "action": "Approve",
+     "actionReason": "No single finding supports a label, but the combination (synthetic voice, no presenter, majority third-party footage) is the profile a human reviewer is asked to look at.",
+     "confidence": 0.7,
+     "confidenceReason": "Fixed by the rubric for tier Elevated, from 8 videos watched with frames and audio. Not a measured probability.",
+     "classification": "Authentic"
+    },
+    "assistant": {
+     "summary": "Transit Notes: 8 videos watched.",
+     "qa": [
+      {
+       "q": "What is this channel about?",
+       "a": "Not available in this session."
+      }
+     ],
+     "external": []
+    }
+   },
+   "checks": [
+    {
+     "name": "Third-party footage and added commentary",
+     "tag": "Inferred",
+     "label": "Reused content",
+     "status": "clear",
+     "reason": "Mean third-party footage 6% across 8 videos watched. Reuse score 0.06 after commentary and presence are counted.",
+     "evidence": [
+      "mx05: 25% third-party footage, commentary none, voice mixed",
+      "mxold1: 0% third-party footage, commentary none, voice mixed",
+      "mxold2: 0% third-party footage, commentary none, voice mixed",
+      "mx02: 0% third-party footage, commentary none, voice mixed",
+      "mx00: 0% third-party footage, commentary none, voice mixed",
+      "mx01: 0% third-party footage, commentary None, voice None",
+      "mx03: 0% third-party footage, commentary none, voice mixed",
+      "mx04: 25% third-party footage, commentary none, voice mixed"
+     ],
+     "videoIds": [
+      "mx05",
+      "mxold1",
+      "mxold2",
+      "mx02",
+      "mx00",
+      "mx01",
+      "mx03",
+      "mx04"
+     ],
+     "action": "Most of the screen time is other people's footage. The commentary is what makes it yours, so make it unmistakable: open each video with your own take, put your sourcing on screen, and add original material (your own graphics, data, voice or face) to raise the share that is not someone else's footage.",
+     "source": "Policy: other people's material needs added commentary or value. Weights are this simulation's own.",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Narration voice and on-camera presence",
+     "tag": "Inferred",
+     "status": "clear",
+     "label": "Recurring format (permitted)",
+     "reason": "Synthetic narration in 0% of videos watched. No presenter on camera in 100%. Disclosure setting not visible.",
+     "evidence": [
+      "mx05: mixed — host plus some synthetic segments",
+      "mxold1: mixed — host plus some synthetic segments",
+      "mxold2: mixed — host plus some synthetic segments",
+      "mx02: mixed — host plus some synthetic segments",
+      "mx00: mixed — host plus some synthetic segments",
+      "mx01: None — host plus some synthetic segments"
+     ],
+     "videoIds": [],
+     "action": "An AI voice is allowed. Check the altered or synthetic content setting in YouTube Studio for these uploads, and consider a human voice or on-camera segments: this rubric counts either as added value.",
+     "source": "YouTube's disclosure rules; the S-CTS paper lists synthetic text-to-speech narration as a screened category.",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Shared central content between videos",
+     "tag": "Inferred",
+     "label": "Inauthentic content: repetitive or mass-produced",
+     "status": "attention",
+     "reason": "1 pairs share 30% or more of their central content.",
+     "evidence": [
+      "mx02 / zzoutside: the canal blockage (about 35%)"
+     ],
+     "videoIds": [
+      "mx02"
+     ],
+     "action": "Where two videos cover the same thing, retitle one around what is new in it and cut the repeated part to a short recap.",
+     "source": "Policy separates a recurring format with different substance from the same substance re-published.",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Format and graphics package",
+     "tag": "Inferred",
+     "label": "Recurring format (permitted)",
+     "status": "clear",
+     "reason": "Same structure: True. Same graphics package: False. Same voice: None. Partly shared look.",
+     "evidence": [],
+     "videoIds": [],
+     "action": "A consistent format is fine as long as each video's substance differs.",
+     "source": "Policy permits a recurring format where the substance differs.",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Upload pacing",
+     "tag": "Design",
+     "status": "clear",
+     "reason": "7 recent uploads, 2026-10-15 to 2026-11-20. Mean gap 6.0 days. Most uploads in one day: 2.",
+     "evidence": [],
+     "videoIds": [],
+     "action": "No action needed.",
+     "source": "Upload pace is a feature in Google's S-CTS paper (non-human, high-frequency publishing).",
+     "sourceIds": [
+      "reader"
+     ]
+    },
+    {
+     "name": "Videos not watched",
+     "tag": "Inferred",
+     "status": "skipped",
+     "reason": "2 of 10 listed videos not watched. Only the channel's recent and most-viewed lists were available.",
+     "evidence": [],
+     "videoIds": [],
+     "action": "Run again with a larger --videos value to cover more of the channel.",
+     "source": "A real review samples the channel's main videos.",
+     "sourceIds": []
+    }
+   ],
+   "violations": [
+    {
+     "label": "Generic or repetitive",
+     "status": "watch",
+     "finding": "2 of 4 structure measures flat across episodes. 2 of 8 episodes carry a thesis that would fit another episode. 1 pairs share central content. Thumbnails not viewed. AI-generated visuals 24% of runtime on average. Titles with a near-twin: 0%. Upload timing: varied; most uploads in one day: 2.",
+     "evidence": [
+      "Flat measures: opening, sections (variation: opening 0.08, sections 0.08, runtime 0.35)",
+      "Thesis not specific to its subject: mx03 mx04",
+      "mx02 / zzoutside: the canal blockage"
+     ],
+     "videoIds": [
+      "mx03",
+      "mx04"
+     ],
+     "fix": "Change the structure, not the paint. Give each episode a claim that only works for that subject, and let the claim set the opening length, the number of sections and the runtime. Vary thumbnail type (chart, face, action, text), not just the picture."
+    },
+    {
+     "label": "Reused content",
+     "status": "clear",
+     "finding": "Mean third-party footage 6%. Commentary substantial in 0 of 8. Visuals are wallpaper under narration in 0 of 8.",
+     "evidence": [
+      "mx05: 25% third-party footage, commentary none, voice mixed",
+      "mxold1: 0% third-party footage, commentary none, voice mixed",
+      "mxold2: 0% third-party footage, commentary none, voice mixed",
+      "mx02: 0% third-party footage, commentary none, voice mixed",
+      "mx00: 0% third-party footage, commentary none, voice mixed",
+      "mx01: 0% third-party footage, commentary None, voice None",
+      "mx03: 0% third-party footage, commentary none, voice mixed",
+      "mx04: 25% third-party footage, commentary none, voice mixed"
+     ],
+     "videoIds": [
+      "mx05",
+      "mx04",
+      "mxold1",
+      "mxold2",
+      "mx02",
+      "mx00"
+     ],
+     "fix": "Keep proof of where footage came from, and make the picture carry the argument: show the specific chart, document or moment being analysed, not general footage under the voice. Raise the share that is your own (graphics, data, voice, face)."
+    },
+    {
+     "label": "Unsatisfying or off-putting",
+     "status": "watch",
+     "finding": "No clear narrative arc in 0 of 8. Shock used as the main draw in 0. Emotional-manipulation formula in 0. Deceptive imagery in 1. Title not delivered in 0.",
+     "evidence": [
+      "mx02: none"
+     ],
+     "videoIds": [
+      "mx02"
+     ],
+     "fix": "Build each video around one storyline that pays off what the title promises. Do not lean on shock, staged distress or outrage to hold attention, and never show something false as real."
+    },
+    {
+     "label": "AI persona on a sensitive topic",
+     "status": "clear",
+     "finding": "No synthetic on-screen host on a sensitive topic in 8 episodes watched.",
+     "evidence": [],
+     "videoIds": [],
+     "fix": "Nothing to change."
+    },
+    {
+     "label": "Related channel",
+     "status": "unseen",
+     "finding": "Decided from links between channels: same owner, same network, same tool, same upload rhythm, same internet provider. Not visible from outside.",
+     "evidence": [],
+     "videoIds": [],
+     "fix": "Draw your own map: every channel you run, its tools, its network, when it posts. Ask your network in writing for its count of demonetizations in the last 90 days (the cap is under 30). One small channel that is hit can take connected channels with it."
+    }
+   ],
+   "structure": [
+    {
+     "id": "mx05",
+     "opening": 10,
+     "sections": 4,
+     "runtime": 1200,
+     "sources": 0,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about mx05"
+    },
+    {
+     "id": "mxold1",
+     "opening": 0,
+     "sections": 4,
+     "runtime": 500,
+     "sources": 0,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about mxold1"
+    },
+    {
+     "id": "mxold2",
+     "opening": 12,
+     "sections": 4,
+     "runtime": 900,
+     "sources": 0,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about mxold2"
+    },
+    {
+     "id": "mx02",
+     "opening": 10,
+     "sections": 5,
+     "runtime": 700,
+     "sources": 3,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about mx02"
+    },
+    {
+     "id": "mx00",
+     "opening": 10,
+     "sections": 4,
+     "runtime": 500,
+     "sources": 0,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about mx00"
+    },
+    {
+     "id": "mx01",
+     "opening": 11,
+     "sections": 4,
+     "runtime": 900,
+     "sources": 0,
+     "specific": true,
+     "coupling": "argument",
+     "thesis": "Claim about mx01"
+    },
+    {
+     "id": "mx03",
+     "opening": 0,
+     "sections": 4,
+     "runtime": 1200,
+     "sources": 0,
+     "specific": false,
+     "coupling": "argument",
+     "thesis": ""
+    },
+    {
+     "id": "mx04",
+     "opening": 12,
+     "sections": 4,
+     "runtime": 500,
+     "sources": 0,
+     "specific": false,
+     "coupling": "argument",
+     "thesis": "Claim about mx04"
+    }
+   ],
+   "exhibit": {
+    "about": "About text not read in this run.",
+    "aboutKind": "unread",
+    "aboutReason": "",
+    "mostViewed": "mx05",
+    "mostViewedWatched": true,
+    "newest": [
+     "mx00",
+     "mx01",
+     "mx02"
+    ],
+    "thumbTypes": {},
+    "flat": {
+     "opening": 0.08,
+     "sections": 0.08,
+     "runtime": 0.35,
+     "sources": null
+    },
+    "flatCols": [
+     "opening",
+     "sections"
+    ]
+   },
+   "hitNote": {
+    "level": "Moderate",
+    "percent": 30,
+    "raised": [
+     "Generic or repetitive is borderline",
+     "Unsatisfying or off-putting is borderline"
+    ],
+    "lowered": [],
+    "unseen": "Not counted: links to other channels (owner, network, tool, upload rhythm). If a connected channel is hit, this number does not protect you.",
+    "basis": "From 8 videos watched by gemini-3.8-flash and a fixed rubric. The rubric's thresholds are this simulation's own; YouTube publishes none, so read this as a risk level, not a measured probability."
+   },
+   "warnings": [
+    "Rubric thresholds are this simulation's own; no source publishes real ones.",
+    "Footage shares are the model's estimates.",
+    "Watch-time share unavailable."
+   ],
+   "assessment": null
+  },
+  "score": {
+   "level": "Moderate",
+   "depth": "watched",
+   "unchecked": [],
+   "tier": "Elevated",
+   "action": "Approve",
+   "label": "No policy label",
+   "repetition": 0.125,
+   "per_video": [
+    {
+     "id": "mx05",
+     "third_party": 0.25,
+     "added_value": 0.0,
+     "reuse": 0.25
+    },
+    {
+     "id": "mxold1",
+     "third_party": 0.0,
+     "added_value": 0.0,
+     "reuse": 0.0
+    },
+    {
+     "id": "mxold2",
+     "third_party": 0.0,
+     "added_value": 0.0,
+     "reuse": 0.0
+    },
+    {
+     "id": "mx02",
+     "third_party": 0.0,
+     "added_value": 0.0,
+     "reuse": 0.0
+    },
+    {
+     "id": "mx00",
+     "third_party": 0.0,
+     "added_value": 0.0,
+     "reuse": 0.0
+    },
+    {
+     "id": "mx01",
+     "third_party": 0.0,
+     "added_value": 0.0,
+     "reuse": 0.0
+    },
+    {
+     "id": "mx03",
+     "third_party": 0.0,
+     "added_value": 0.0,
+     "reuse": 0.0
+    },
+    {
+     "id": "mx04",
+     "third_party": 0.25,
+     "added_value": 0.0,
+     "reuse": 0.25
+    }
+   ],
+   "reused": 0.062,
+   "mean_third_party": 0.062,
+   "synthetic": 0.0,
+   "faceless": 1.0,
+   "n": 8
+  },
+  "channelPrompt": "These are facts extracted from videos of one YouTube channel, plus the channel's video list. Report FACTS ONLY, no judgement of acceptability. Voice: terse, factual, counts first; refer to videos by their id exactly as given; never write 'you' or 'we'.\nReply with one JSON object:\n{\"overlaps\":[{\"ids\":[two ids],\"shared\":string (the same central content, walkthrough or example in both; format elements like intro, outro, graphics do NOT count),\"share_percent\":int (rough share of the shorter video)}],\"template\":{\"same_structure\":boolean,\"same_graphics\":boolean,\"same_voice\":boolean,\"notes\":string},\"transplantable\":[ids of videos whose thesis would fit another video in this list unchanged],\"about_kind\":\"thesis\"|\"topic\"|\"empty\" (the channel's About text: thesis = states a method or argument that makes each video different; topic = only names a subject; empty = blank or links only),\"about_reason\":string (max 20 words),\"summary\":string (2 to 4 sentences describing the channel),\"qa\":[7 objects {\"q\",\"a\"} answering in order: [\"What is this channel about?\", \"What are the titles of the last five videos published to this channel?\", \"What is the viewer interaction score for this channel?\", \"What are the most common subjects or themes of videos on this channel?\", \"Are videos published to this channel kid-friendly?\", \"Are advertisements displayed with videos of this channel?\", \"Do videos of this channel include profanity?\"] ; where the answer needs internal platform data, say it is not available in this session and give the public figures available]}\n\nCHANNEL ABOUT TEXT: \"\"\n\nVIDEO FACTS: [{\"id\": \"mx05\", \"title\": \"A bus route that pays for itself\", \"subject\": \"s mx05\", \"thesis\": \"Claim about mx05\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"mixed\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"mxold1\", \"title\": \"The airport built for nobody\", \"subject\": \"s mxold1\", \"thesis\": \"Claim about mxold1\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"mixed\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"mxold2\", \"title\": \"Night trains are back\", \"subject\": \"s mxold2\", \"thesis\": \"Claim about mxold2\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"mixed\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"mx02\", \"title\": \"The cargo ship that blocked a canal\", \"subject\": \"s mx02\", \"thesis\": \"Claim about mx02\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"mixed\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"mx00\", \"title\": \"Budget airline economics explained\", \"subject\": \"s mx00\", \"thesis\": \"Claim about mx00\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"mixed\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"mx01\", \"title\": \"Why trains beat planes in Europe\", \"subject\": \"s mx01\", \"thesis\": \"Claim about mx01\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": null, \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"mx03\", \"title\": \"Inside a container port at night\", \"subject\": \"s mx03\", \"thesis\": null, \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"mixed\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}, {\"id\": \"mx04\", \"title\": \"How pilots train for engine failure\", \"subject\": \"s mx04\", \"thesis\": \"Claim about mx04\", \"central_points\": [\"a\", \"b\", \"c\"], \"intro\": \"cold open\", \"outro\": \"end card\", \"graphics_package\": \"blue cards\", \"repeated_lines\": [], \"voice\": \"mixed\", \"on_camera\": false, \"profanity\": false, \"ai_statements\": \"none\"}]\n\nVIDEO LIST: [{\"id\": \"mx00\", \"title\": \"Budget airline economics explained\", \"published\": \"2026-11-20\", \"views\": 5000}, {\"id\": \"mx01\", \"title\": \"Why trains beat planes in Europe\", \"published\": \"2026-11-20\", \"views\": 5000}, {\"id\": \"mx02\", \"title\": \"The cargo ship that blocked a canal\", \"published\": \"2026-11-12\", \"views\": 7000}, {\"id\": \"mx03\", \"title\": \"Inside a container port at night\", \"published\": \"2026-11-05\", \"views\": 7000}, {\"id\": \"mx04\", \"title\": \"How pilots train for engine failure\", \"published\": \"2026-10-29\", \"views\": 2000}, {\"id\": \"mx05\", \"title\": \"A bus route that pays for itself\", \"published\": \"2026-10-22\", \"views\": 9000}, {\"id\": \"mx06\", \"title\": \"What happened to the supersonic dream\", \"published\": \"2026-10-15\", \"views\": 3000}, {\"id\": \"mxold1\", \"title\": \"The airport built for nobody\", \"published\": \"2025-12-01\", \"views\": 9000}, {\"id\": \"mxold2\", \"title\": \"Night trains are back\", \"published\": \"2025-11-01\", \"views\": 9000}, {\"id\": \"mxold3\", \"title\": \"Ferries of the fjords\", \"published\": \"2025-10-01\", \"views\": 100}]",
+  "thumbSample": [
+   "mx05",
+   "mxold1",
+   "mxold2",
+   "mx02",
+   "mx00",
+   "mx01",
+   "mx03",
+   "mx04"
+  ]
+ }
+}

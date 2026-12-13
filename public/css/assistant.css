@@ -1,0 +1,105 @@
+/* assistant: the floating button and its chat panel (js/assistant.js). Prefix cv-as-. Tokens only: the root element
+   carries data-theme="light", so the light tokens apply inside it and the panel is white in both themes.
+   Linked in index.html before css/theme.css. Layers: above the page and the rail, below drawers and dialogs. */
+
+.cv-as[hidden] { display: none; }
+.cv-as { font-family: var(--cv-font-sans); color: var(--cv-text); }
+
+/* ---------- button ---------- */
+.cv-as-toggle { position: fixed; right: 22px; bottom: 22px; z-index: 140; width: 54px; height: 54px; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; }
+.cv-as-toggle-face { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--th-grad); color: var(--th-white); box-shadow: 0 14px 30px -10px color-mix(in srgb, var(--th-ember) 80%, transparent); animation: cv-as-bob 3s ease-in-out infinite; }
+@keyframes cv-as-bob { 50% { transform: translateY(-4px); } }
+@keyframes cv-as-blink { 0%, 93%, 100% { scale: 1 1; } 95% { scale: 1 .15; } }
+.cv-as-toggle:focus-visible { outline: 3px solid var(--cv-focus); outline-offset: 3px; }
+.cv-as-toggle svg { grid-area: 1 / 1; }
+.cv-as-face { width: 30px; fill: var(--th-white); overflow: visible; }
+.cv-as-eyes { transition: transform .12s ease-out; transform-box: fill-box; transform-origin: center; animation: cv-as-blink 5s infinite; }
+/* the face stays on the button while the panel is open (owner, 2026-12-12); the panel's header has the Close control */
+
+/* ---------- panel ---------- */
+.cv-as-panel { position: fixed; right: 22px; bottom: 90px; z-index: 141; width: 380px; max-width: calc(100vw - 24px); height: min(620px, calc(100vh - 116px)); height: min(620px, calc(100dvh - 116px)); display: flex; flex-direction: column; overflow: hidden;
+  background: var(--cv-bg-elevated); border: 0; border-radius: 22px; box-shadow: var(--cv-shadow-lg), 0 30px 80px -34px var(--th-void); font-size: 14px; line-height: 1.5; animation: cv-as-pop .28s cubic-bezier(.2, .9, .3, 1.15); }
+.cv-as-panel[hidden] { display: none; }
+@keyframes cv-as-pop { from { opacity: 0; transform: translateY(14px) scale(.97); } }
+
+.cv-as-head { flex: none; display: flex; align-items: center; gap: 10px; padding: 13px 12px 13px 16px; background: linear-gradient(135deg, var(--th-plum), var(--th-void)); color: var(--th-white); }
+.cv-as-av { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: radial-gradient(circle at 50% 40%, var(--th-plum), color-mix(in srgb, var(--th-plum) 25%, var(--th-void)));
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--th-orange) 55%, transparent), 0 6px 16px -6px color-mix(in srgb, var(--th-ember) 70%, transparent); }
+.cv-as-screen { width: 28px; filter: drop-shadow(0 0 4px color-mix(in srgb, var(--th-orange) 45%, transparent)); }
+.cv-as-screen-line { fill: none; stroke: var(--th-orange); stroke-width: 1.6; stroke-linecap: round; }
+.cv-as-screen-body { fill: var(--th-orange); }
+.cv-as-screen-glass { fill: color-mix(in srgb, var(--th-plum) 33%, var(--th-void)); }
+.cv-as-screen-face { fill: color-mix(in srgb, var(--th-peach) 62%, var(--th-orange)); }
+.cv-as-who { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.cv-as-name { font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cv-as-sub { font-size: 11.5px; font-weight: 500; opacity: .72; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cv-as-hbtn { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-width: 30px; height: 30px; padding: 0 7px; border: 0; border-radius: 999px; background: color-mix(in srgb, var(--th-white) 12%, transparent); color: inherit; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
+.cv-as-hbtn[hidden] { display: none; }
+.cv-as-hbtn:hover { background: color-mix(in srgb, var(--th-white) 24%, transparent); }
+.cv-as-hbtn:focus-visible { outline: 2px solid var(--th-amber); outline-offset: 1px; }
+.cv-as-new { padding: 0 11px 0 8px; }
+
+/* ---------- conversation ---------- */
+.cv-as-log { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; padding: 16px; background: var(--cv-bg); outline: none; overscroll-behavior: contain; }
+.cv-as-msg { max-width: 86%; padding: 9px 13px; border-radius: 16px; overflow-wrap: anywhere; animation: cv-as-msg .26s ease-out; }
+@keyframes cv-as-msg { from { opacity: 0; transform: translateY(6px); } }
+.cv-as-msg.is-bot { align-self: flex-start; background: var(--cv-card); border: 1px solid var(--cv-border); border-bottom-left-radius: 5px; color: var(--cv-text); }
+.cv-as-msg.is-me { align-self: flex-end; background: var(--th-grad); color: var(--th-white); border-bottom-right-radius: 5px; white-space: pre-wrap; }
+.cv-as-p { margin: 0 0 8px; }
+.cv-as-list { margin: 0 0 8px; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+.cv-as-msg > :last-child { margin-bottom: 0; }
+.cv-as-msg.is-typing { display: flex; gap: 5px; padding: 14px 15px; }
+.cv-as-msg.is-typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--cv-muted); animation: cv-as-dot 1s infinite; }
+.cv-as-msg.is-typing i:nth-child(2) { animation-delay: .15s; }
+.cv-as-msg.is-typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes cv-as-dot { 0%, 60%, 100% { transform: none; opacity: .45; } 30% { transform: translateY(-4px); opacity: 1; } }
+
+.cv-as-hello { padding: 6px 2px 2px; }
+.cv-as-hello-title { font-size: 17px; font-weight: 700; color: var(--cv-text-strong); letter-spacing: -.01em; }
+.cv-as-hello-text { margin-top: 3px; font-size: 13px; color: var(--cv-muted); }
+.cv-as-examples { display: flex; flex-direction: column; gap: 7px; }
+.cv-as-example { display: block; width: 100%; padding: 10px 13px; border-radius: 12px; border: 1px solid var(--cv-heat-2); background: var(--cv-card); color: var(--cv-text); font: inherit; font-size: 13.5px; font-weight: 500; text-align: left; cursor: pointer; }
+.cv-as-example:hover:not(:disabled) { border-color: var(--cv-accent); background: var(--cv-card-hover); }
+.cv-as-example:disabled { opacity: .55; cursor: default; }
+.cv-as-example:focus-visible, .cv-as-btn:focus-visible, .cv-as-link:focus-visible, .cv-as-send:focus-visible { outline: 2px solid var(--cv-focus); outline-offset: 2px; }
+
+.cv-as-card { display: flex; align-items: flex-start; gap: 10px; padding: 12px 13px; border-radius: 14px; border: 1px solid var(--cv-border); background: var(--cv-card); }
+.cv-as-card-ico { flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 10px; background: var(--cv-accent-soft); color: var(--cv-accent); }
+.cv-as-card-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+.cv-as-card-title { font-weight: 700; color: var(--cv-text-strong); }
+.cv-as-card-text { font-size: 13px; color: var(--cv-text); overflow-wrap: anywhere; }
+.cv-as-card.is-warn { border-color: var(--cv-warn-border); }
+.cv-as-card.is-warn .cv-as-card-ico { background: var(--cv-warn-bg); color: var(--cv-warn); }
+.cv-as-card.is-danger { border-color: var(--cv-danger-border); }
+.cv-as-card.is-danger .cv-as-card-ico { background: var(--cv-danger-bg); color: var(--cv-danger); }
+.cv-as-btn { margin-top: 4px; height: 30px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--cv-border-strong); background: var(--cv-card); color: var(--cv-text); font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+.cv-as-btn:hover { border-color: var(--cv-accent); color: var(--cv-accent-bright); }
+.cv-as-link { margin-top: 2px; font-size: 13px; font-weight: 600; color: var(--cv-accent-bright); text-decoration: underline; text-underline-offset: 2px; }
+
+/* ---------- input ---------- */
+.cv-as-form { flex: none; padding: 10px 12px 0; border-top: 1px solid var(--cv-border); background: var(--cv-bg-elevated); }
+.cv-as-form[hidden] { display: none; }
+.cv-as-row { display: flex; align-items: flex-end; gap: 8px; }
+.cv-as-input { flex: 1; min-width: 0; height: 42px; min-height: 42px; max-height: 120px; resize: none; padding: 10px 15px; border-radius: 21px; border: 1px solid var(--cv-border); background: var(--cv-bg); color: var(--cv-text); font: inherit; font-size: 14px; line-height: 20px; outline: none; }
+.cv-as-input::placeholder { color: var(--cv-dim); }
+.cv-as-input:focus { border-color: var(--cv-accent); }
+.cv-as-input:disabled { opacity: .6; }
+.cv-as-send { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border: 0; border-radius: 50%; background: var(--th-grad); color: var(--th-white); cursor: pointer; }
+.cv-as-send svg { width: 18px; height: 18px; fill: currentColor; }
+.cv-as-send:disabled { opacity: .45; cursor: default; }
+.cv-as-meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 18px; padding: 4px 4px 0; font-size: 11.5px; color: var(--cv-muted); }
+.cv-as-counter[hidden] { display: none; }
+.cv-as-counter { margin-left: auto; }
+.cv-as-counter.is-full { color: var(--cv-danger); font-weight: 700; }
+.cv-as-notice[hidden] { display: none; }
+.cv-as-notice { flex: none; margin: 0; padding: 4px 16px 10px; background: var(--cv-bg-elevated); font-size: 11px; line-height: 1.4; color: var(--cv-dim); }
+
+/* toasts sit bottom right too: they go above the button while it is on the page */
+body.cv-as-on .cv-toasts { bottom: 88px; }
+
+@media (max-width: 760px) {
+  .cv-as-toggle { right: 14px; bottom: 14px; }
+  .cv-as-panel { right: 8px; left: 8px; bottom: 78px; width: auto; max-width: none; height: calc(100vh - 92px); height: calc(100dvh - 92px); border-radius: 18px; }
+  .cv-as-input { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .cv-as-panel, .cv-as-msg, .cv-as-msg.is-typing i, .cv-as-toggle-face, .cv-as-eyes { animation: none; } }

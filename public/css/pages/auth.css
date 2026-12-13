@@ -1,0 +1,113 @@
+/* auth: styles for this feature only. Prefix every class with cv-au-. Colours, radii and fonts come from the tokens
+   (css/tokens.css + css/theme.css): use var(--cv-...) and never a new hex. Linked in index.html before css/theme.css.
+   Three parts: (1) sign-up / join / reset inside CV.ui.authCard (the --lg-* variables of the sign-in look),
+   (2) Settings > Account, (3) the onboarding card on the admin Overview (cv-au-ob-). */
+
+/* ---------- 1. signed-out pages ---------- */
+.cv-au-holder { width: 100%; display: flex; flex-direction: column; align-items: center; }
+.cv-au-form { margin-top: 26px; }
+.cv-au-holder > .cv-au-where + .cv-au-form, .cv-au-holder > .cv-au-signed + .cv-au-form { margin-top: 18px; }
+.cv-au-wait { margin: 34px 0 18px; }
+.cv-au-signed, .cv-au-help { margin-top: 16px; font-size: 12.5px; }
+.cv-au-note { margin-top: 10px; }
+.cv-au-title { margin-top: 14px; }
+
+/* "Invite accepted" / "Reset link accepted": the link was read, nothing to type for it */
+.cv-au-badge {
+  align-self: center; display: inline-flex; align-items: center; gap: 7px; height: 28px; padding: 0 12px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 600; color: var(--lg-text);
+  background: color-mix(in srgb, var(--cv-success) 20%, transparent); border: 1px solid color-mix(in srgb, var(--cv-success) 45%, transparent);
+}
+.cv-au-badge .cv-ico { width: 14px; height: 14px; color: var(--cv-success); }
+
+/* strength bars inside the dark card: css/app.css dims all four bars for .is-auth after its score rules, so the
+   score colours are repeated here (same tokens) */
+.cv-au-form .cv-pw.is-auth .cv-pw-hint[data-score="1"] .cv-pw-bars i:nth-child(-n+1) { background: var(--cv-danger); }
+.cv-au-form .cv-pw.is-auth .cv-pw-hint[data-score="2"] .cv-pw-bars i:nth-child(-n+2) { background: var(--cv-warn); }
+.cv-au-form .cv-pw.is-auth .cv-pw-hint[data-score="3"] .cv-pw-bars i:nth-child(-n+3) { background: var(--cv-success); }
+.cv-au-form .cv-pw.is-auth .cv-pw-hint[data-score="4"] .cv-pw-bars i { background: var(--cv-success); }
+
+/* a box the person cannot change (an invite made for one address) */
+.cv-lg-field.cv-au-readonly { border-style: dashed; }
+.cv-lg-field.cv-au-readonly input { color: var(--lg-sub); cursor: default; }
+
+/* join: where the person is going */
+.cv-au-where { width: 100%; margin-top: 22px; padding: 16px 16px 14px; border-radius: 16px; text-align: center;
+  background: var(--lg-input); border: 1px solid var(--lg-input-line); }
+.cv-au-where-label { font-size: 12px; letter-spacing: .04em; color: var(--lg-sub); }
+.cv-au-where-name { margin-top: 4px; font: 700 22px/1.2 var(--lg-sans); letter-spacing: -.02em; color: var(--lg-text); overflow-wrap: anywhere; }
+.cv-au-chips { margin-top: 10px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.cv-au-chips:empty { display: none; }
+.cv-au-chip { display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 600;
+  color: var(--lg-text); background: color-mix(in srgb, var(--lg-accent) 26%, transparent); border: 1px solid color-mix(in srgb, var(--lg-accent) 55%, transparent); }
+.cv-au-chip.is-quiet { font-weight: 500; color: var(--lg-sub); background: var(--lg-hover); border-color: var(--lg-input-line); }
+
+/* notice inside the card (dead link, no link, locked) */
+.cv-au-ico { margin-top: 26px; width: 48px; height: 48px; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center;
+  color: var(--lg-warn); background: color-mix(in srgb, var(--lg-warn) 16%, transparent); border: 1px solid color-mix(in srgb, var(--lg-warn) 36%, transparent); }
+.cv-au-ico.is-info { color: var(--lg-text); background: var(--lg-hover); border-color: var(--lg-input-line); }
+.cv-au-ico .cv-ico { width: 22px; height: 22px; }
+
+/* the lock countdown must stay readable on the dimmed button */
+.cv-au-form .cv-lg-btn:disabled:not(.is-loading) { opacity: .75; font-variant-numeric: tabular-nums; }
+
+/* ---------- 2. Settings > Account ---------- */
+.cv-au-me { padding-top: 18px; }
+.cv-au-me-top { display: flex; align-items: center; gap: 14px; padding-bottom: 14px; }
+.cv-au-avatar { flex: none; width: 52px; height: 52px; border-radius: 16px; display: inline-flex; align-items: center; justify-content: center;
+  font: 700 19px/1 var(--cv-font-sans); letter-spacing: .01em; color: var(--cv-accent-bright); background: var(--cv-accent-soft); border: 1px solid var(--cv-border-accent); }
+.cv-au-me-text { flex: 1; min-width: 0; }
+.cv-au-me-name { font-size: 20px; font-weight: 700; line-height: 1.2; letter-spacing: -.02em; color: var(--cv-text-strong); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cv-au-me-mail { margin-top: 3px; font-size: 13px; color: var(--cv-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cv-au-me-chips { flex: none; display: flex; gap: 6px; }
+.cv-au-me .cv-st-rows .cv-st-row:first-child { border-top: 1px solid var(--cv-border); }
+.cv-au-val { font-size: 13.5px; font-weight: 600; color: var(--cv-text-strong); max-width: 320px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cv-au-dialog { min-width: 0; }
+.cv-au-formmsg { min-height: 16px; font-size: 12.5px; font-weight: 600; color: var(--cv-danger); }
+.cv-au-formmsg:empty { display: none; }
+@media (max-width: 640px) {
+  .cv-au-me-top { flex-wrap: wrap; }
+  .cv-au-val { max-width: 180px; }
+}
+
+/* ---------- 3. onboarding card (admin Overview slot) ---------- */
+.cv-au-ob { padding: 14px 18px 16px; }
+.cv-au-ob-head { display: flex; align-items: center; gap: 14px; min-height: 26px; }
+.cv-au-ob-title { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: -.01em; color: var(--cv-text-strong); white-space: nowrap; }
+.cv-au-ob-count { font-size: 12.5px; color: var(--cv-muted); white-space: nowrap; }
+.cv-au-ob-count b { font-size: 15px; font-weight: 700; color: var(--cv-text-strong); font-variant-numeric: tabular-nums; }
+.cv-au-ob-bar { flex: 1; min-width: 60px; max-width: 260px; height: 6px; border-radius: 99px; background: var(--cv-meter-track); overflow: hidden; }
+.cv-au-ob-bar i { display: block; height: 100%; border-radius: inherit; background: var(--cv-meter-fill); }
+.cv-au-ob-hide { margin-left: auto; border: 0; background: none; padding: 4px 0; font: inherit; font-size: 12.5px; color: var(--cv-muted); cursor: pointer; white-space: nowrap; }
+.cv-au-ob-hide:hover { color: var(--cv-text); text-decoration: underline; text-underline-offset: 3px; }
+.cv-au-ob-hide:focus-visible { outline: 2px solid var(--cv-accent); outline-offset: 2px; border-radius: 4px; }
+
+.cv-au-ob-steps { margin-top: 12px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.cv-au-ob-step { display: flex; align-items: center; gap: 11px; min-height: 60px; padding: 9px 12px; border-radius: var(--cv-radius-md);
+  border: 1px solid var(--cv-border); background: var(--cv-card-hover); color: var(--cv-text); text-decoration: none !important; min-width: 0;
+  transition: border-color .15s ease, background .15s ease; }
+a.cv-au-ob-step:hover { border-color: var(--cv-border-accent); background: var(--cv-accent-soft); }
+a.cv-au-ob-step:focus-visible { outline: 2px solid var(--cv-accent); outline-offset: 2px; }
+.cv-au-ob-step.is-next { border-color: var(--cv-border-accent); }
+.cv-au-ob-mark { flex: none; width: 26px; height: 26px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+  font: 700 12.5px/1 var(--cv-font-num); color: var(--cv-muted); border: 1.5px solid var(--cv-border-strong); }
+.cv-au-ob-step.is-next .cv-au-ob-mark { color: var(--cv-accent-bright); border-color: var(--cv-accent); background: var(--cv-accent-soft); }
+.cv-au-ob-step.is-done .cv-au-ob-mark { color: var(--cv-success); border-color: var(--cv-success-border); background: var(--cv-success-bg); }
+.cv-au-ob-mark .cv-ico { width: 14px; height: 14px; }
+.cv-au-ob-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.cv-au-ob-label { font-size: 13.5px; font-weight: 600; line-height: 1.25; color: var(--cv-text-strong); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cv-au-ob-sub { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--cv-muted); }
+.cv-au-ob-act { font-weight: 600; color: var(--cv-accent); }
+.cv-au-ob-opt { font-size: 11px; color: var(--cv-muted); }
+.cv-au-ob-step.is-done { background: transparent; }
+.cv-au-ob-step.is-done .cv-au-ob-label { font-weight: 500; color: var(--cv-muted); }
+.cv-au-ob-step.is-done .cv-au-ob-sub { color: var(--cv-success); font-weight: 600; }
+.cv-au-ob-go { flex: none; display: inline-flex; color: var(--cv-muted); }
+.cv-au-ob-go .cv-ico { width: 15px; height: 15px; }
+a.cv-au-ob-step:hover .cv-au-ob-go { color: var(--cv-accent); }
+@media (max-width: 1100px) { .cv-au-ob-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .cv-au-ob-steps { grid-template-columns: 1fr; }
+  .cv-au-ob-head { flex-wrap: wrap; gap: 8px 12px; }
+  .cv-au-ob-bar { order: 5; flex-basis: 100%; max-width: none; }
+}

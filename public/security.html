@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- TEMPLATE security overview: a plain-language starting point for the company that runs this install, NOT legal advice. It states what the software does; replace the [bracketed] parts, add what your own business does, and have a lawyer review it before you rely on it. The names come from public/brand.js through js/legal.js; with JavaScript off the placeholders are shown. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security</title>
+<link rel="icon" href="img/favicon.ico?v=7" sizes="any">
+<link rel="apple-touch-icon" href="img/dex_icon_180.png?v=7">
+<link rel="stylesheet" href="css/legal.css">
+</head>
+<body>
+<main>
+  <a class="brand" href="/"><img data-brand-logo src="img/dex_icon_192.png?v=7" alt="" width="40" height="40"><span data-brand="name"></span></a>
+  <h1>Security</h1>
+  <p class="lead">A plain description of how <span data-brand="name">this app</span> protects what is stored in it. This copy is run by <span data-brand="legalEntity" class="placeholder">[Your company]</span> on its own hosting and database accounts. Last updated: <span class="placeholder">[date]</span>.</p>
+
+  <h2>Separation enforced by the database</h2>
+  <p>Every record belongs to a workspace. The database itself separates the rows with row-level security: it answers a request only when the request carries the server's database secret and says which workspace it is for, and then it returns only that workspace's rows. The application adds its own second check on top. The software ships with a script that attacks a real database to prove this, and with tests of the same rules.</p>
+
+  <h2>Encryption at rest</h2>
+  <p>Passwords, 2FA seeds, backup codes and API keys that are stored in the app are encrypted at rest with AES-256-GCM. The key is specific to the workspace: it is derived from the server's master key (<code>MASTER_KEY</code>), and the workspace is bound into every encrypted value, so a value copied elsewhere cannot be opened. Connections use HTTPS.</p>
+  <p>This is not end-to-end encryption. The server decrypts a secret when a signed-in person with the right permission asks for it, and whoever administers the server and holds its master key is technically able to decrypt stored secrets.</p>
+
+  <h2>Passwords, keys and sessions</h2>
+  <p>Account passwords are stored as scrypt hashes; access keys, one-time links and recovery codes are stored as keyed hashes, never in readable form. The session cookie is HttpOnly (scripts cannot read it) and SameSite=Strict (other sites cannot use it), and it is marked Secure over HTTPS. Requests that change data must come from the app's own pages. Repeated wrong sign-ins are slowed down and then blocked for a while, and there are request rate limits.</p>
+
+  <h2>What the software does not have</h2>
+  <p>There is no multi-factor sign-in for the app's own accounts yet. There is one master key for the install. Use a strong, unique password and keep your recovery code somewhere safe.</p>
+
+  <h2>Activity log</h2>
+  <p>Sign-ins, views and copies of secrets, and changes are written to the workspace's activity log, which its admins can read.</p>
+
+  <h2>Reporting a vulnerability</h2>
+  <p>Write to <a data-brand-mail href="#" class="placeholder">[support e-mail]</a>. Please give us time to fix a problem before you tell anybody else, and do not use it to read or change data.</p>
+
+  <nav class="legal-nav" aria-label="Legal">
+    <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="acceptable-use.html">Acceptable use</a> <a href="security.html">Security</a>
+  </nav>
+</main>
+<script src="brand.js"></script>
+<script src="js/legal.js"></script>
+</body>
+</html>
