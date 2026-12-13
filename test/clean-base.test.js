@@ -141,7 +141,7 @@ describe('removed modules stay removed', () => {
     assert.equal(vercel.regions, undefined, 'no region is pinned: the installer picks the one next to their database');
     assert.ok(vercel.crons.length && vercel.headers.length && vercel.functions);
     const pkg = JSON.parse(read('package.json'));
-    assert.deepEqual([pkg.name, pkg.version, pkg.license], ['dex', '1.0.0', 'MIT']);
+    assert.deepEqual([pkg.name, pkg.version, pkg.license], ['dex', '1.0.0', 'SEE LICENSE IN LICENSE']);
     assert.equal(pkg.scripts.gate, 'node scripts/leak-gate.mjs');
     assert.equal(pkg.scripts.scan, 'node scripts/scan-secrets.mjs');
     assert.equal(pkg.scripts.check, 'node scripts/leak-gate.mjs && node scripts/scan-secrets.mjs && node --test test/');

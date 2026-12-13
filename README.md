@@ -104,4 +104,5 @@ offline) and never commit `.env`. The app's own accounts have no MFA yet. Read [
 
 ## Licence
 
-MIT. See [`LICENSE`](LICENSE). The software comes without warranty of any kind.
+For Emerge X course students with their own license key. One copy per key, for your own agency. Do not share it,
+publish it or remove the license check. See [`LICENSE`](LICENSE). The software comes without warranty of any kind.

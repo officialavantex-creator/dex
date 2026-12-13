@@ -2,7 +2,7 @@
   "name": "dex",
   "version": "1.0.0",
   "description": "Dex: a private vault and dashboard for a team that runs YouTube channels. Self-host edition.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "Avantex by Usama",
   "private": true,
   "type": "module",

@@ -563,7 +563,7 @@ describe('no operator layer: this install has one owner, the agency that runs it
 
   test('the package: name, licence, scripts, no dependency, no region, crons at most once a day each', () => {
     const pkg = JSON.parse(read('package.json'));
-    assert.deepEqual([pkg.name, pkg.version, pkg.license, pkg.type], ['dex', '1.0.0', 'MIT', 'module']);
+    assert.deepEqual([pkg.name, pkg.version, pkg.license, pkg.type], ['dex', '1.0.0', 'SEE LICENSE IN LICENSE', 'module']);
     assert.equal(typeof pkg.author, 'string');
     assert.deepEqual([pkg.dependencies, pkg.devDependencies], [undefined, undefined]);
     for (const s of ['start', 'setup', 'test', 'gate', 'scan', 'check', 'backup', 'isolation']) assert.ok(pkg.scripts[s], s);
@@ -572,8 +572,9 @@ describe('no operator layer: this install has one owner, the agency that runs it
     assert.equal(vercel.redirects, undefined);
     for (const c of vercel.crons) assert.match(c.schedule, /^\d{1,2} \d{1,2} \* \* \*$/, `${c.path}: once a day (the Hobby plan allows no more)`);
     const license = read('LICENSE');
-    assert.match(license, /^MIT License\r?\n/);
-    assert.match(license, /Permission is hereby granted, free of charge/);
+    assert.match(license, /^Dex licence\r?\n/);
+    assert.match(license, /remove, disable, change or get around the license key check/);
+    assert.match(read('CLAUDE.md'), /Never edit, remove, disable, stub or get around the license key check/);
     assert.equal(license.split(/\r?\n/).filter((l) => /^Copyright \(c\) /.test(l)).length, 1);
     // the knowledge base ships empty: no notes file in the package, the loader documents the format
     assert.ok(!fs.readdirSync(ROOT).some((f) => /\.jsonl$/.test(f)));
@@ -587,7 +588,7 @@ describe('no operator layer: this install has one owner, the agency that runs it
     const security = read('SECURITY.md');
     for (const must of ['row-level security', 'MASTER_KEY', 'no MFA', 'not end-to-end', 'DB_APP_SECRET', 'service_role']) assert.ok(security.toLowerCase().includes(must.toLowerCase()), `SECURITY.md does not mention ${must}`);
     const readme = read('README.md');
-    for (const must of ['public/brand.js', 'lib/brand.js', 'SETUP-FOR-CLAUDE.md', 'MIT', 'npm run check']) assert.ok(readme.includes(must), `README.md does not mention ${must}`);
+    for (const must of ['public/brand.js', 'lib/brand.js', 'SETUP-FOR-CLAUDE.md', 'license key', 'npm run check']) assert.ok(readme.includes(must), `README.md does not mention ${must}`);
     for (const doc of [setup, security, readme]) assert.ok(!/\bvendor console\b|operator console/i.test(doc));
   });
 });
