@@ -23,6 +23,24 @@ There is one workspace per install (your agency). There is no operator behind it
 included AI key: the Gemini and Claude keys and the NexLev connection are the ones your admin adds in
 Settings > Integrations.
 
+## Setting it up: what YOU do (Claude does the rest)
+
+You do not need to know any code. Claude Code does all the technical work. You only do these few clicks:
+
+1. **Sign up** (free) at [supabase.com](https://supabase.com) and [vercel.com](https://vercel.com).
+2. **Download this repo** (green "Code" button, then "Download ZIP"), unzip it, and open the folder in **Claude Code**.
+3. **Type this to Claude:** `Read SETUP-FOR-CLAUDE.md and set this up with me.`
+4. **Do what Claude asks.** Claude tells you each click, one at a time. It will ask you to:
+   - create a new project in Supabase,
+   - paste a piece of text it gives you into the Supabase **SQL Editor** and press **Run** (twice),
+   - copy your project's address and its "publishable" key from Supabase and paste them to Claude,
+   - sign in to Vercel when the window opens, so Claude can put the site online.
+5. **Make your account.** Claude gives you your site's link. Open it and type your own name, e-mail and
+   password. Save the recovery code it shows. Done.
+
+About 10 to 15 minutes. Claude never types your passwords: you sign in and choose your password yourself.
+Your data stays in your own Supabase account. Nobody else, including the makers of Dex, can see it.
+
 ## What you need
 
 - A computer with **Node.js 18 or newer** (nothing to `npm install`: the app has no dependencies).
